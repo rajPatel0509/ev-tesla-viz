@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Has the EV industry caught up to Tesla?</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <header>
+      <h1 id="headline">Rivals now beat Tesla's best. They still don't beat its average.</h1>
+      <p class="dek">
+        Every electric car trim rated by the EPA, 2012–2026. Each dot is one trim;
+        lines show the <strong>median</strong> trim each year for
+        <span class="tesla-text">Tesla</span> and <span class="other-text">everyone else</span>.
+      </p>
+    </header>
+
+    <div class="controls" role="group" aria-label="Chart controls">
+      <div class="control">
+        <span class="control-label" id="metric-label">Show</span>
+        <div class="seg" role="radiogroup" aria-labelledby="metric-label" id="metric-buttons">
+          <button type="button" data-metric="rangeMi" aria-pressed="true">Range (miles)</button>
+          <button type="button" data-metric="mpge" aria-pressed="false">Efficiency (MPGe)</button>
+        </div>
+      </div>
+      <div class="control">
+        <span class="control-label" id="class-label">Vehicle type</span>
+        <div class="seg" role="radiogroup" aria-labelledby="class-label" id="class-buttons">
+          <button type="button" data-class="All" aria-pressed="true">All</button>
+          <button type="button" data-class="Car" aria-pressed="false">Cars</button>
+          <button type="button" data-class="SUV/Van" aria-pressed="false">SUVs &amp; vans</button>
+          <button type="button" data-class="Truck" aria-pressed="false">Trucks</button>
+        </div>
+      </div>
+    </div>
+
+    <div id="chart" aria-label="Scatter plot of EV trims by model year"></div>
+    <p id="counts" class="note"></p>
+
+    <p class="note">
+      Hover or tab to a dot for details; all trims of that model light up across years.
+      MPGe = miles per gallon-equivalent (EPA combined), higher is more efficient.
+    </p>
+    <footer class="note">
+      Source: U.S. EPA / DOE, <a href="https://www.fueleconomy.gov/feg/download.shtml">fueleconomy.gov vehicle data</a>.
+      All-electric vehicles only; 2027 excluded as a partial model year.
+    </footer>
+  </main>
+
+  <div id="tooltip" role="tooltip" hidden></div>
+
+  <script src="https://cdn.jsdelivr.net/npm/d3@7/dist/d3.min.js"></script>
+  <script src="main.js"></script>
+</body>
+</html>

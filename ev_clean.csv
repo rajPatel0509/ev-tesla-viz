@@ -1,0 +1,1425 @@
+id,year,make,model,baseModel,VClass,classGroup,drive,isTesla,rangeMi,mpge,mpgeCity,mpgeHwy,kwhPer100mi,annualCost
+31893,2012,Azure Dynamics,Transit Connect Electric Van/Wagon,Transit Connect Electric Van/Wagon,Special Purpose Vehicle 2WD,SUV/Van,Front-Wheel Drive,False,56,62,62,62,54.0,1200
+33383,2012,BYD,e6,e6,Sport Utility Vehicle - 2WD,SUV/Van,Front-Wheel Drive,False,122,62,60,64,54.0,1200
+32277,2012,CODA Automotive,CODA,CODA,Subcompact Cars,Car,Front-Wheel Drive,False,88,73,77,68,46.0,1050
+32278,2012,Ford,Focus Electric,Focus,Compact Cars,Car,Front-Wheel Drive,False,76,105,110,99,32.0,700
+31673,2012,Mitsubishi,i-MiEV,i-MiEV,Subcompact Cars,Car,Rear-Wheel Drive,False,62,112,126,99,30.0,700
+32154,2012,Nissan,Leaf,Leaf,Midsize Cars,Car,Front-Wheel Drive,False,73,99,106,92,34.0,750
+32557,2012,Tesla,Model S,Model S,Large Cars,Car,Rear-Wheel Drive,True,265,89,88,90,38.0,850
+33308,2012,Toyota,RAV4 EV,RAV4,Sport Utility Vehicle - 2WD,SUV/Van,Front-Wheel Drive,False,103,76,78,74,44.0,1000
+34860,2013,BYD,e6,e6,Small Sport Utility Vehicle 2WD,SUV/Van,Front-Wheel Drive,False,127,63,61,65,54.0,1200
+33337,2013,CODA Automotive,CODA,CODA,Subcompact Cars,Car,Front-Wheel Drive,False,88,73,77,68,46.0,1050
+33396,2013,Fiat,500e,500e,Minicompact Cars,Car,Front-Wheel Drive,False,87,116,122,108,29.0,650
+33024,2013,Ford,Focus Electric,Focus,Compact Cars,Car,Front-Wheel Drive,False,76,105,110,99,32.0,700
+33265,2013,Honda,Fit EV,Fit,Small Station Wagons,Car,Front-Wheel Drive,False,82,118,132,105,29.0,650
+33358,2013,Mitsubishi,i-MiEV,i-MiEV,Subcompact Cars,Car,Rear-Wheel Drive,False,62,112,126,99,30.0,700
+33558,2013,Nissan,Leaf,Leaf,Midsize Cars,Car,Front-Wheel Drive,False,75,115,129,102,29.0,650
+33307,2013,Scion,iQ EV,iQ,Minicompact Cars,Car,Front-Wheel Drive,False,38,121,138,105,28.0,650
+33612,2013,Tesla,Model S (40 kW-hr battery pack),Model S,Large Cars,Car,Rear-Wheel Drive,True,139,94,93,96,36.0,800
+33367,2013,Tesla,Model S (60 kW-hr battery pack),Model S,Large Cars,Car,Rear-Wheel Drive,True,208,95,94,97,35.0,800
+33368,2013,Tesla,Model S (85 kW-hr battery pack),Model S,Large Cars,Car,Rear-Wheel Drive,True,265,89,88,90,38.0,850
+33397,2013,Toyota,RAV4 EV,RAV4,Small Sport Utility Vehicle 2WD,SUV/Van,Front-Wheel Drive,False,103,76,78,74,44.0,1000
+33305,2013,smart,fortwo electric drive convertible,fortwo,Two Seaters,Car,Rear-Wheel Drive,False,68,107,122,93,32.0,700
+33306,2013,smart,fortwo electric drive coupe,fortwo,Two Seaters,Car,Rear-Wheel Drive,False,68,107,122,93,32.0,700
+35207,2014,BMW,i3 BEV,i3,Subcompact Cars,Car,Rear-Wheel Drive,False,81,124,137,111,27.0,600
+34859,2014,BYD,e6,e6,Small Sport Utility Vehicle 2WD,SUV/Van,Front-Wheel Drive,False,127,63,61,65,54.0,1200
+33640,2014,Chevrolet,Spark EV,Spark,Subcompact Cars,Car,Front-Wheel Drive,False,82,119,128,109,28.0,650
+34392,2014,Fiat,500e,500e,Minicompact Cars,Car,Front-Wheel Drive,False,87,116,122,108,29.0,650
+34130,2014,Ford,Focus Electric,Focus,Compact Cars,Car,Front-Wheel Drive,False,76,105,110,99,32.0,700
+33905,2014,Honda,Fit EV,Fit,Small Station Wagons,Car,Front-Wheel Drive,False,82,118,132,105,29.0,650
+35247,2014,Mercedes-Benz,B-Class Electric Drive,B-Class Electric Drive,Midsize Cars,Car,Front-Wheel Drive,False,87,84,85,83,40.0,900
+34901,2014,Mitsubishi,i-MiEV,i-MiEV,Subcompact Cars,Car,Rear-Wheel Drive,False,62,112,126,99,30.0,700
+34699,2014,Nissan,Leaf,Leaf,Midsize Cars,Car,Front-Wheel Drive,False,84,114,126,101,30.0,700
+34776,2014,Tesla,Model S (60 kW-hr battery pack),Model S,Large Cars,Car,Rear-Wheel Drive,True,208,95,94,97,35.0,800
+34775,2014,Tesla,Model S (85 kW-hr battery pack),Model S,Large Cars,Car,Rear-Wheel Drive,True,265,89,88,90,38.0,850
+35994,2014,Tesla,Model S AWD (85 kW-hr battery pack),Model S,Large Cars,Car,4-Wheel Drive,True,242,89,86,94,38.0,850
+34425,2014,Toyota,RAV4 EV,RAV4,Small Sport Utility Vehicle 2WD,SUV/Van,Front-Wheel Drive,False,103,76,78,74,44.0,1000
+34393,2014,smart,fortwo electric drive convertible,fortwo,Two Seaters,Car,Rear-Wheel Drive,False,68,107,122,93,32.0,700
+34394,2014,smart,fortwo electric drive coupe,fortwo,Two Seaters,Car,Rear-Wheel Drive,False,68,107,122,93,32.0,700
+36016,2015,BMW,i3 BEV,i3,Subcompact Cars,Car,Rear-Wheel Drive,False,81,124,137,111,27.0,600
+35120,2015,Chevrolet,Spark EV,Spark,Subcompact Cars,Car,Front-Wheel Drive,False,82,119,128,109,28.3449,650
+35206,2015,Fiat,500e,500e,Minicompact Cars,Car,Front-Wheel Drive,False,87,116,122,108,29.1733,650
+35970,2015,Ford,Focus Electric,Focus,Compact Cars,Car,Front-Wheel Drive,False,76,105,110,99,32.0,700
+35601,2015,Kia,Soul Electric,Soul,Small Station Wagons,Car,Front-Wheel Drive,False,93,105,120,92,31.9856,700
+35960,2015,Mercedes-Benz,B-Class Electric Drive,B-Class Electric Drive,Midsize Cars,Car,Front-Wheel Drive,False,87,84,85,82,40.0,900
+34918,2015,Nissan,Leaf,Leaf,Midsize Cars,Car,Front-Wheel Drive,False,84,114,126,101,29.6225,650
+36017,2015,Tesla,Model S (60 kW-hr battery pack),Model S,Large Cars,Car,Rear-Wheel Drive,True,208,95,94,97,35.0,800
+35980,2015,Tesla,Model S (85 kW-hr battery pack),Model S,Large Cars,Car,Rear-Wheel Drive,True,265,89,88,90,38.0,850
+37236,2015,Tesla,Model S (90 kW-hr battery pack),Model S,Large Cars,Car,Rear-Wheel Drive,True,265,89,88,90,38.0,850
+36126,2015,Tesla,Model S AWD - 70D,Model S,Large Cars,Car,All-Wheel Drive,True,240,101,101,102,33.0,750
+36009,2015,Tesla,Model S AWD - 85D,Model S,Large Cars,Car,All-Wheel Drive,True,270,100,95,106,34.0,750
+36786,2015,Tesla,Model S AWD - 90D,Model S,Large Cars,Car,All-Wheel Drive,True,270,100,95,106,34.0,750
+36008,2015,Tesla,Model S AWD - P85D,Model S,Large Cars,Car,All-Wheel Drive,True,253,93,89,98,36.0,800
+36787,2015,Tesla,Model S AWD - P90D,Model S,Large Cars,Car,All-Wheel Drive,True,253,93,89,98,36.0,800
+35849,2015,Volkswagen,e-Golf,Golf/GTI,Compact Cars,Car,Front-Wheel Drive,False,83,116,126,105,29.1683,650
+35858,2015,smart,fortwo electric drive convertible,fortwo,Two Seaters,Car,Rear-Wheel Drive,False,68,107,122,93,31.5042,700
+35859,2015,smart,fortwo electric drive coupe,fortwo,Two Seaters,Car,Rear-Wheel Drive,False,68,107,122,93,31.5042,700
+37216,2016,BMW,i3 BEV,i3,Subcompact Cars,Car,Rear-Wheel Drive,False,81,124,137,111,27.0,600
+37800,2016,BYD,e6,e6,Small Sport Utility Vehicle 2WD,SUV/Van,Front-Wheel Drive,False,187,72,73,71,47.0,1050
+36996,2016,Chevrolet,Spark EV,Spark,Subcompact Cars,Car,Front-Wheel Drive,False,82,119,128,109,28.3449,650
+37156,2016,Fiat,500e,500e,Minicompact Cars,Car,Front-Wheel Drive,False,84,112,121,103,29.9767,650
+36978,2016,Ford,Focus Electric,Focus,Compact Cars,Car,Front-Wheel Drive,False,76,105,110,99,32.0,700
+36553,2016,Kia,Soul Electric,Soul,Small Station Wagons,Car,Front-Wheel Drive,False,93,105,120,92,31.9856,700
+36997,2016,Mercedes-Benz,B250e,B-Class Electric Drive,Midsize Cars,Car,Front-Wheel Drive,False,87,84,85,82,40.2262,900
+36023,2016,Mitsubishi,i-MiEV,i-MiEV,Subcompact Cars,Car,Rear-Wheel Drive,False,62,112,126,99,30.0,700
+37066,2016,Nissan,Leaf (24 kW-hr battery pack),Leaf,Midsize Cars,Car,Front-Wheel Drive,False,84,114,126,101,29.6496,650
+37067,2016,Nissan,Leaf (30 kW-hr battery pack),Leaf,Midsize Cars,Car,Front-Wheel Drive,False,107,112,124,101,29.9829,650
+38170,2016,Tesla,Model S (60 kW-hr battery pack),Model S,Large Cars,Car,Rear-Wheel Drive,True,210,99,98,101,34.0,750
+37233,2016,Tesla,Model S (70 kW-hr battery pack),Model S,Large Cars,Car,Rear-Wheel Drive,True,234,89,88,90,38.0,850
+37421,2016,Tesla,Model S (75 kW-hr battery pack),Model S,Large Cars,Car,Rear-Wheel Drive,True,249,98,97,100,34.0,750
+37234,2016,Tesla,Model S (85 kW-hr battery pack),Model S,Large Cars,Car,Rear-Wheel Drive,True,265,89,88,90,38.0,850
+37235,2016,Tesla,Model S (90 kW-hr battery pack),Model S,Large Cars,Car,Rear-Wheel Drive,True,265,89,88,90,38.0,850
+38171,2016,Tesla,Model S AWD - 60D,Model S,Large Cars,Car,All-Wheel Drive,True,218,104,101,107,32.0,700
+37238,2016,Tesla,Model S AWD - 70D,Model S,Large Cars,Car,All-Wheel Drive,True,240,101,101,102,33.0,750
+37422,2016,Tesla,Model S AWD - 75D,Model S,Large Cars,Car,All-Wheel Drive,True,259,103,102,105,33.0,750
+37239,2016,Tesla,Model S AWD - 85D,Model S,Large Cars,Car,All-Wheel Drive,True,270,100,95,106,34.0,750
+37240,2016,Tesla,Model S AWD - 90D,Model S,Large Cars,Car,All-Wheel Drive,True,294,103,101,107,33.0,750
+38172,2016,Tesla,Model S AWD - P100D,Model S,Large Cars,Car,All-Wheel Drive,True,315,98,92,105,35.0,800
+37241,2016,Tesla,Model S AWD - P85D,Model S,Large Cars,Car,All-Wheel Drive,True,253,93,89,98,36.0,800
+37242,2016,Tesla,Model S AWD - P90D,Model S,Large Cars,Car,All-Wheel Drive,True,270,95,91,100,35.0,800
+38173,2016,Tesla,Model X AWD - 60D,Model X,Standard Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,True,200,93,91,94,36.0,800
+37423,2016,Tesla,Model X AWD - 75D,Model X,Standard Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,True,238,93,91,95,36.0,800
+36979,2016,Tesla,Model X AWD - 90D,Model X,Standard Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,True,257,92,90,94,37.0,850
+38500,2016,Tesla,Model X AWD - P100D,Model X,Standard Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,True,289,86,81,92,39.0,900
+36980,2016,Tesla,Model X AWD - P90D,Model X,Standard Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,True,250,89,89,90,38.0,850
+36834,2016,Volkswagen,e-Golf,Golf/GTI,Compact Cars,Car,Front-Wheel Drive,False,83,116,126,105,29.1765,650
+36860,2016,smart,fortwo electric drive convertible,fortwo,Two Seaters,Car,Rear-Wheel Drive,False,68,107,122,93,31.5042,700
+36861,2016,smart,fortwo electric drive coupe,fortwo,Two Seaters,Car,Rear-Wheel Drive,False,68,107,122,93,31.5042,700
+38000,2017,BMW,i3 BEV (60  Amp-hour battery),i3,Subcompact Cars,Car,Rear-Wheel Drive,False,81,124,137,111,27.0,600
+38001,2017,BMW,i3 BEV (94 Amp-hour battery),i3,Subcompact Cars,Car,Rear-Wheel Drive,False,114,118,129,106,29.0,650
+38591,2017,BYD,e6,e6,Small Sport Utility Vehicle 2WD,SUV/Van,Front-Wheel Drive,False,187,72,73,71,47.0,1050
+38187,2017,Chevrolet,Bolt EV,Bolt EV,Small Station Wagons,Car,Front-Wheel Drive,False,238,119,128,110,28.3007,650
+37798,2017,Fiat,500e,500e,Minicompact Cars,Car,Front-Wheel Drive,False,84,112,121,103,29.9767,650
+38505,2017,Ford,Focus Electric,Focus,Compact Cars,Car,Front-Wheel Drive,False,115,107,118,96,31.0,700
+39191,2017,Honda,Clarity EV,Clarity,Midsize Cars,Car,Front-Wheel Drive,False,89,114,126,103,30.0,700
+38431,2017,Hyundai,Ioniq Electric,Ioniq,Midsize Cars,Car,Front-Wheel Drive,False,124,136,150,122,25.0,550
+38168,2017,Kia,Soul Electric,Soul,Small Station Wagons,Car,Front-Wheel Drive,False,93,105,120,92,31.9856,700
+38002,2017,Mercedes-Benz,B250e,B-Class Electric Drive,Midsize Cars,Car,Front-Wheel Drive,False,87,84,85,82,40.2262,900
+37293,2017,Mitsubishi,i-MiEV,i-MiEV,Subcompact Cars,Car,Rear-Wheel Drive,False,59,112,121,102,30.0,700
+38428,2017,Nissan,Leaf,Leaf,Midsize Cars,Car,Front-Wheel Drive,False,107,112,124,101,29.9887,650
+39769,2017,Tesla,Model 3 Long Range,Model 3,Midsize Cars,Car,Rear-Wheel Drive,True,310,126,131,120,26.826,600
+38557,2017,Tesla,Model S (60 kW-hr battery pack),Model S,Large Cars,Car,Rear-Wheel Drive,True,210,99,98,101,34.0,750
+38558,2017,Tesla,Model S (75 kW-hr battery pack),Model S,Large Cars,Car,Rear-Wheel Drive,True,249,98,97,100,34.0,750
+38640,2017,Tesla,Model S AWD - 100D,Model S,Large Cars,Car,All-Wheel Drive,True,335,102,101,102,33.0,750
+38523,2017,Tesla,Model S AWD - 60D,Model S,Large Cars,Car,All-Wheel Drive,True,218,104,101,107,32.0,700
+38524,2017,Tesla,Model S AWD - 75D,Model S,Large Cars,Car,All-Wheel Drive,True,259,103,102,105,33.0,750
+38569,2017,Tesla,Model S AWD - 90D,Model S,Large Cars,Car,All-Wheel Drive,True,294,104,102,107,32.0,700
+38525,2017,Tesla,Model S AWD - P100D,Model S,Large Cars,Car,All-Wheel Drive,True,315,98,92,105,35.0,800
+38537,2017,Tesla,Model S AWD - P90D,Model S,Large Cars,Car,All-Wheel Drive,True,270,95,92,100,35.0,800
+39831,2017,Tesla,Model X AWD - 100D,Model X,Standard Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,True,295,87,86,89,38.6651,850
+38526,2017,Tesla,Model X AWD - 60D,Model X,Standard Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,True,200,93,91,94,36.0,800
+38527,2017,Tesla,Model X AWD - 75D,Model X,Standard Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,True,238,93,91,95,36.0,800
+38528,2017,Tesla,Model X AWD - 90D,Model X,Standard Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,True,257,92,90,94,37.0,850
+38530,2017,Tesla,Model X AWD - P100D,Model X,Standard Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,True,289,86,81,92,39.0,900
+38529,2017,Tesla,Model X AWD - P90D,Model X,Standard Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,True,250,89,89,90,38.0,850
+38549,2017,Volkswagen,e-Golf,Golf/GTI,Compact Cars,Car,Front-Wheel Drive,False,125,119,126,111,28.4186,650
+39603,2017,smart,fortwo electric drive convertible,fortwo,Two Seaters,Car,Rear-Wheel Drive,False,57,102,112,91,33.0,750
+39192,2017,smart,fortwo electric drive coupe,fortwo,Two Seaters,Car,Rear-Wheel Drive,False,58,108,124,94,31.0,700
+39854,2018,BMW,i3 (94Ah),i3,Subcompact Cars,Car,Rear-Wheel Drive,False,114,118,129,106,28.6352,650
+39855,2018,BMW,i3s (94Ah),i3,Subcompact Cars,Car,Rear-Wheel Drive,False,107,112,126,99,29.9713,650
+39880,2018,BYD,e6,e6,Small Sport Utility Vehicle 2WD,SUV/Van,Front-Wheel Drive,False,187,72,73,71,46.6265,1050
+39786,2018,Chevrolet,Bolt EV,Bolt EV,Small Station Wagons,Car,Front-Wheel Drive,False,238,119,128,110,28.3007,650
+39959,2018,Fiat,500e,500e,Minicompact Cars,Car,Front-Wheel Drive,False,84,112,121,103,29.9767,650
+39640,2018,Ford,Focus Electric,Focus,Compact Cars,Car,Front-Wheel Drive,False,115,107,118,96,31.4904,700
+40044,2018,Honda,Clarity EV,Clarity,Midsize Cars,Car,Front-Wheel Drive,False,89,114,126,103,29.5354,650
+39641,2018,Hyundai,Ioniq Electric,Ioniq,Midsize Cars,Car,Front-Wheel Drive,False,124,136,150,122,25.0,550
+39322,2018,Kia,Soul Electric,Soul,Small Station Wagons,Car,Front-Wheel Drive,False,111,108,124,93,31.2261,700
+39860,2018,Nissan,Leaf,Leaf,Midsize Cars,Car,Front-Wheel Drive,False,151,112,125,100,30.0011,700
+39836,2018,Tesla,Model 3 Long Range,Model 3,Midsize Cars,Car,Rear-Wheel Drive,True,310,130,136,123,25.8779,600
+40385,2018,Tesla,Model 3 Long Range  AWD,Model 3,Midsize Cars,Car,All-Wheel Drive,True,310,116,120,112,28.9462,650
+40386,2018,Tesla,Model 3 Long Range  AWD Performance,Model 3,Midsize Cars,Car,All-Wheel Drive,True,310,116,120,112,28.9462,650
+41056,2018,Tesla,Model 3 Mid Range,Model 3,Midsize Cars,Car,Rear-Wheel Drive,True,260,123,128,117,27.4857,600
+39839,2018,Tesla,Model S 100D,Model S,Large Cars,Car,All-Wheel Drive,True,335,102,101,102,33.196,750
+39838,2018,Tesla,Model S 75D,Model S,Large Cars,Car,All-Wheel Drive,True,259,103,102,105,32.6174,750
+39837,2018,Tesla,Model S 75kWh,Model S,Large Cars,Car,Rear-Wheel Drive,True,249,98,97,100,34.2499,750
+39840,2018,Tesla,Model S P100D,Model S,Large Cars,Car,All-Wheel Drive,True,315,98,92,105,34.561,800
+39842,2018,Tesla,Model X 100D,Model X,Standard Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,True,295,87,86,89,38.6651,850
+39841,2018,Tesla,Model X 75D,Model X,Standard Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,True,238,93,91,95,36.23,800
+39843,2018,Tesla,Model X P100D,Model X,Standard Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,True,289,85,83,89,39.5413,900
+39871,2018,Volkswagen,e-Golf,Golf/GTI,Compact Cars,Car,Front-Wheel Drive,False,125,119,126,111,28.4186,650
+39785,2018,smart,fortwo electric drive convertible,fortwo,Two Seaters,Car,Rear-Wheel Drive,False,57,102,112,91,33.0,750
+39784,2018,smart,fortwo electric drive coupe,fortwo,Two Seaters,Car,Rear-Wheel Drive,False,58,108,124,94,31.0,700
+41393,2019,Audi,e-tron,e-tron,Standard Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,False,204,74,74,73,45.5672,1050
+41054,2019,BMW,i3,i3,Subcompact Cars,Car,Rear-Wheel Drive,False,153,113,124,102,29.7947,650
+41055,2019,BMW,i3s,i3,Subcompact Cars,Car,Rear-Wheel Drive,False,153,113,124,102,29.7947,650
+40520,2019,Chevrolet,Bolt EV,Bolt EV,Small Station Wagons,Car,Front-Wheel Drive,False,238,119,128,110,28.3007,650
+41143,2019,Fiat,500e,500e,Minicompact Cars,Car,Front-Wheel Drive,False,84,112,121,103,29.9767,650
+41185,2019,Honda,Clarity EV,Clarity,Midsize Cars,Car,Front-Wheel Drive,False,89,114,126,103,29.5354,650
+40384,2019,Hyundai,Ioniq Electric,Ioniq,Midsize Cars,Car,Front-Wheel Drive,False,124,136,150,122,25.0,550
+40585,2019,Hyundai,Kona Electric,Kona,Small Sport Utility Vehicle 2WD,SUV/Van,Front-Wheel Drive,False,258,120,132,108,28.0,650
+40986,2019,Jaguar,I-Pace,I-Pace,Small Sport Utility Vehicle 4WD,SUV/Van,4-Wheel Drive,False,234,76,80,72,44.275,1000
+41060,2019,Kia,Niro Electric,Niro,Small Station Wagons,Car,Front-Wheel Drive,False,239,112,123,102,30.0071,700
+40768,2019,Kia,Soul Electric,Soul,Small Station Wagons,Car,Front-Wheel Drive,False,111,108,124,93,31.2261,700
+40812,2019,Nissan,Leaf (40 kW-hr battery pack),Leaf,Midsize Cars,Car,Front-Wheel Drive,False,150,112,124,99,30.1816,700
+41276,2019,Nissan,Leaf (62 kW-hr battery pack),Leaf,Midsize Cars,Car,Front-Wheel Drive,False,226,108,118,97,31.0,700
+41277,2019,Nissan,Leaf SV/SL (62 kW-hr battery pack),Leaf,Midsize Cars,Car,Front-Wheel Drive,False,215,104,114,94,32.283,750
+41189,2019,Tesla,Model 3 Long Range,Model 3,Midsize Cars,Car,Rear-Wheel Drive,True,310,130,136,123,25.8779,600
+41190,2019,Tesla,Model 3 Long Range AWD,Model 3,Midsize Cars,Car,All-Wheel Drive,True,310,116,120,112,28.9462,650
+41191,2019,Tesla,Model 3 Long Range AWD Performance,Model 3,Midsize Cars,Car,All-Wheel Drive,True,310,116,120,112,28.9462,650
+41188,2019,Tesla,Model 3 Mid Range,Model 3,Midsize Cars,Car,Rear-Wheel Drive,True,264,123,128,117,27.4857,600
+41415,2019,Tesla,Model 3 Standard Range,Model 3,Midsize Cars,Car,Rear-Wheel Drive,True,220,131,138,124,25.6917,600
+41416,2019,Tesla,Model 3 Standard Range Plus,Model 3,Midsize Cars,Car,Rear-Wheel Drive,True,240,133,140,124,25.3881,550
+41193,2019,Tesla,Model S 100D,Model S,Large Cars,Car,All-Wheel Drive,True,335,102,101,102,33.196,750
+41192,2019,Tesla,Model S 75D,Model S,Large Cars,Car,All-Wheel Drive,True,259,103,102,105,32.6174,750
+41417,2019,Tesla,Model S Long Range,Model S,Large Cars,Car,All-Wheel Drive,True,370,111,115,107,30.2726,700
+41194,2019,Tesla,Model S P100D,Model S,Large Cars,Car,All-Wheel Drive,True,315,98,92,105,34.561,800
+41418,2019,Tesla,Model S Performance (19in Wheels),Model S,Large Cars,Car,All-Wheel Drive,True,345,104,104,104,32.4322,750
+41419,2019,Tesla,Model S Performance (21in Wheels),Model S,Large Cars,Car,All-Wheel Drive,True,325,97,98,96,34.731,800
+41513,2019,Tesla,Model S Standard Range,Model S,Large Cars,Car,All-Wheel Drive,True,285,109,113,105,30.8184,700
+41196,2019,Tesla,Model X 100D,Model X,Standard Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,True,295,87,86,89,38.6651,850
+41195,2019,Tesla,Model X 75D,Model X,Standard Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,True,238,93,91,95,36.23,800
+41514,2019,Tesla,Model X Long Range,Model X,Standard Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,True,325,96,99,93,35.0319,800
+41197,2019,Tesla,Model X P100D,Model X,Standard Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,True,289,85,83,89,39.5413,900
+41515,2019,Tesla,Model X Performance (22in Wheels),Model X,Standard Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,True,270,79,80,77,42.8103,950
+40769,2019,Volkswagen,e-Golf,Golf/GTI,Compact Cars,Car,Front-Wheel Drive,False,125,119,126,111,28.4186,650
+41187,2019,smart,EQ fortwo (convertible),fortwo,Two Seaters,Car,Rear-Wheel Drive,False,57,102,112,91,33.0,750
+41186,2019,smart,EQ fortwo (coupe),fortwo,Two Seaters,Car,Rear-Wheel Drive,False,58,108,124,94,31.0,700
+42674,2020,Audi,e-tron Sportback,e-tron,Standard Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,False,218,77,76,78,43.9849,1000
+42512,2020,BMW,i3,i3,Subcompact Cars,Car,Rear-Wheel Drive,False,153,113,124,102,29.7947,650
+42513,2020,BMW,i3s,i3,Subcompact Cars,Car,Rear-Wheel Drive,False,153,113,124,102,29.7947,650
+42088,2020,BYD,e6,e6,Small Sport Utility Vehicle 2WD,SUV/Van,Front-Wheel Drive,False,187,72,73,71,46.6265,1050
+42191,2020,Chevrolet,Bolt EV,Bolt EV,Small Station Wagons,Car,Front-Wheel Drive,False,259,118,127,108,28.6629,650
+42273,2020,Hyundai,Ioniq Electric,Ioniq,Midsize Cars,Car,Front-Wheel Drive,False,170,133,145,121,25.3864,550
+42089,2020,Hyundai,Kona Electric,Kona,Small Sport Utility Vehicle 2WD,SUV/Van,Front-Wheel Drive,False,258,120,132,108,27.4801,600
+41413,2020,Jaguar,I-Pace,I-Pace,Small Sport Utility Vehicle 4WD,SUV/Van,4-Wheel Drive,False,234,76,80,72,44.3076,1000
+42514,2020,Kia,Niro Electric,Niro,Small Station Wagons,Car,Front-Wheel Drive,False,239,112,123,102,30.0071,700
+43412,2020,Kia,Soul Electric,Soul,Small Station Wagons,Car,Front-Wheel Drive,False,243,114,127,101,29.1732,650
+42508,2020,MINI,Cooper SE Hardtop 2 door,Cooper,Subcompact Cars,Car,Front-Wheel Drive,False,110,108,115,100,31.2795,700
+42561,2020,Nissan,Leaf (40 kW-hr battery pack),Leaf,Midsize Cars,Car,Front-Wheel Drive,False,149,111,123,99,30.4264,700
+42562,2020,Nissan,Leaf (62 kW-hr battery pack),Leaf,Midsize Cars,Car,Front-Wheel Drive,False,226,108,118,97,31.3048,700
+42563,2020,Nissan,Leaf SV/SL (62 kW-hr battery pack),Leaf,Midsize Cars,Car,Front-Wheel Drive,False,215,104,114,94,32.283,750
+42590,2020,Porsche,Taycan 4S Perf Battery Plus,Taycan,Large Cars,Car,All-Wheel Drive,False,203,69,68,71,48.8109,1100
+42383,2020,Porsche,Taycan Turbo,Taycan,Large Cars,Car,All-Wheel Drive,False,201,69,68,71,48.677,1100
+42427,2020,Porsche,Taycan Turbo S,Taycan,Large Cars,Car,All-Wheel Drive,False,192,68,67,68,49.9016,1100
+42274,2020,Tesla,Model 3 Long Range,Model 3,Midsize Cars,Car,Rear-Wheel Drive,True,330,130,136,123,25.8779,600
+42275,2020,Tesla,Model 3 Long Range AWD,Model 3,Midsize Cars,Car,All-Wheel Drive,True,322,121,124,116,27.9607,650
+42279,2020,Tesla,Model 3 Long Range Performance AWD (18in),Model 3,Midsize Cars,Car,All-Wheel Drive,True,322,121,124,116,28.0,650
+42280,2020,Tesla,Model 3 Long Range Performance AWD (19in),Model 3,Midsize Cars,Car,All-Wheel Drive,True,304,116,119,112,29.1267,650
+42281,2020,Tesla,Model 3 Long Range Performance AWD (20in),Model 3,Midsize Cars,Car,All-Wheel Drive,True,299,113,118,107,29.8797,650
+42276,2020,Tesla,Model 3 Mid Range,Model 3,Midsize Cars,Car,Rear-Wheel Drive,True,264,123,128,117,27.4857,600
+42277,2020,Tesla,Model 3 Standard Range,Model 3,Midsize Cars,Car,Rear-Wheel Drive,True,220,131,138,124,25.6917,600
+42278,2020,Tesla,Model 3 Standard Range Plus,Model 3,Midsize Cars,Car,Rear-Wheel Drive,True,250,141,148,132,23.979,550
+42282,2020,Tesla,Model S Long Range,Model S,Large Cars,Car,All-Wheel Drive,True,373,111,115,107,30.2726,700
+42755,2020,Tesla,Model S Long Range Plus,Model S,Large Cars,Car,All-Wheel Drive,True,402,117,121,112,28.9,650
+42283,2020,Tesla,Model S Performance (19in Wheels),Model S,Large Cars,Car,All-Wheel Drive,True,348,104,104,104,32.4322,750
+42284,2020,Tesla,Model S Performance (21in Wheels),Model S,Large Cars,Car,All-Wheel Drive,True,326,97,98,96,34.731,800
+42285,2020,Tesla,Model S Standard Range,Model S,Large Cars,Car,All-Wheel Drive,True,287,109,113,105,30.8184,700
+42286,2020,Tesla,Model X Long Range,Model X,Standard Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,True,328,96,99,93,35.0319,800
+43413,2020,Tesla,Model X Long Range Plus,Model X,Standard Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,True,351,105,108,101,32.1566,700
+42287,2020,Tesla,Model X Performance (20in Wheels),Model X,Standard Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,True,305,90,90,89,37.569,850
+42288,2020,Tesla,Model X Performance (22in Wheels),Model X,Standard Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,True,272,79,80,77,42.8103,950
+42289,2020,Tesla,Model X Standard Range,Model X,Standard Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,True,258,101,105,98,33.2624,750
+42916,2020,Tesla,Model Y Long Range AWD,Model Y,Small Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,True,316,121,127,114,27.8558,650
+42474,2020,Tesla,Model Y Performance AWD,Model Y,Small Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,True,315,121,129,112,27.9706,650
+42816,2020,Tesla,Model Y Performance AWD (21in Wheels),Model Y,Small Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,True,291,111,116,106,30.3534,700
+43498,2021,Audi,e-tron,e-tron,Standard Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,False,222,78,78,77,43.4088,1000
+43499,2021,Audi,e-tron Sportback,e-tron,Standard Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,False,218,77,76,78,43.9807,1000
+43819,2021,BMW,i3,i3,Subcompact Cars,Car,Rear-Wheel Drive,False,153,113,124,102,29.7947,650
+43662,2021,BMW,i3s,i3,Subcompact Cars,Car,Rear-Wheel Drive,False,153,113,124,102,29.7947,650
+43663,2021,Chevrolet,Bolt EV,Bolt EV,Small Station Wagons,Car,Front-Wheel Drive,False,259,118,127,108,28.6629,650
+43602,2021,Ford,Mustang Mach-E AWD,Mustang Mach-E,Small Station Wagons,Car,All-Wheel Drive,False,211,93,100,86,36.3643,800
+43603,2021,Ford,Mustang Mach-E AWD Extended,Mustang Mach-E,Small Station Wagons,Car,All-Wheel Drive,False,270,90,96,84,37.2743,850
+44797,2021,Ford,Mustang Mach-E GT,Mustang Mach-E,Small Station Wagons,Car,All-Wheel Drive,False,270,84,90,77,40.1838,900
+44798,2021,Ford,Mustang Mach-E GT Performance,Mustang Mach-E,Small Station Wagons,Car,All-Wheel Drive,False,260,82,88,75,41.1883,950
+43604,2021,Ford,Mustang Mach-E RWD,Mustang Mach-E,Small Station Wagons,Car,Rear-Wheel Drive,False,230,100,105,93,33.8643,750
+43683,2021,Ford,Mustang Mach-E RWD California Route 1,Mustang Mach-E,Small Station Wagons,Car,Rear-Wheel Drive,False,305,101,108,94,33.3429,750
+43605,2021,Ford,Mustang Mach-E RWD Extended,Mustang Mach-E,Small Station Wagons,Car,Rear-Wheel Drive,False,300,97,104,90,34.6143,800
+43879,2021,Hyundai,Ioniq Electric,Ioniq,Midsize Cars,Car,Front-Wheel Drive,False,170,133,145,121,25.3864,550
+43747,2021,Hyundai,Kona Electric,Kona,Small Sport Utility Vehicle 2WD,SUV/Van,Front-Wheel Drive,False,258,120,132,108,27.0,600
+43889,2021,Jaguar,I-Pace EV400,I-Pace,Small Sport Utility Vehicle 4WD,SUV/Van,4-Wheel Drive,False,234,76,80,72,44.3076,1000
+43640,2021,Kandi,K27,K27,Compact Cars,Car,Front-Wheel Drive,False,59,114,127,102,29.5376,650
+43820,2021,Kia,Niro Electric,Niro,Small Station Wagons,Car,Front-Wheel Drive,False,239,112,123,102,30.0071,700
+42634,2021,MINI,Cooper SE Hardtop 2 door,Cooper,Subcompact Cars,Car,Front-Wheel Drive,False,110,108,115,100,31.2795,700
+43664,2021,Nissan,Leaf (40 kW-hr battery pack),Leaf,Midsize Cars,Car,Front-Wheel Drive,False,149,111,123,99,30.4264,700
+43665,2021,Nissan,Leaf (62 kW-hr battery pack),Leaf,Midsize Cars,Car,Front-Wheel Drive,False,226,108,118,97,31.3048,700
+43666,2021,Nissan,Leaf SV/SL (62 kW-hr battery pack),Leaf,Midsize Cars,Car,Front-Wheel Drive,False,215,104,114,94,32.283,750
+43294,2021,Polestar,2,2,Midsize Cars,Car,All-Wheel Drive,False,233,92,96,88,36.6656,800
+44721,2021,Porsche,Taycan 4 Cross Turismo,Taycan,Midsize Cars,Car,All-Wheel Drive,False,215,76,76,77,44.0965,1000
+44722,2021,Porsche,Taycan 4S Cross Turismo,Taycan,Midsize Cars,Car,All-Wheel Drive,False,215,75,75,75,45.0,1000
+43684,2021,Porsche,Taycan 4S Perf Battery,Taycan,Large Cars,Car,All-Wheel Drive,False,199,79,79,80,42.4471,950
+43685,2021,Porsche,Taycan 4S Perf Battery Plus,Taycan,Large Cars,Car,All-Wheel Drive,False,227,77,75,81,43.4913,1000
+43802,2021,Porsche,Taycan Perf Battery,Taycan,Compact Cars,Car,Rear-Wheel Drive,False,200,79,76,84,41.0,900
+43803,2021,Porsche,Taycan Perf Battery Plus,Taycan,Compact Cars,Car,Rear-Wheel Drive,False,225,75,71,80,44.9454,1000
+43910,2021,Porsche,Taycan Turbo,Taycan,Large Cars,Car,All-Wheel Drive,False,212,73,71,75,45.0,1000
+44724,2021,Porsche,Taycan Turbo Cross Turismo,Taycan,Midsize Cars,Car,All-Wheel Drive,False,204,72,72,72,46.8796,1050
+43911,2021,Porsche,Taycan Turbo S,Taycan,Large Cars,Car,All-Wheel Drive,False,201,70,69,71,48.0973,1100
+44723,2021,Porsche,Taycan Turbo S Cross Turismo,Taycan,Midsize Cars,Car,All-Wheel Drive,False,202,73,74,73,46.0355,1050
+43401,2021,Tesla,Model 3 Long Range AWD,Model 3,Midsize Cars,Car,All-Wheel Drive,True,353,134,141,127,25.109,550
+43402,2021,Tesla,Model 3 Performance AWD,Model 3,Midsize Cars,Car,All-Wheel Drive,True,315,113,118,107,29.9572,650
+43821,2021,Tesla,Model 3 Standard Range Plus RWD,Model 3,Midsize Cars,Car,Rear-Wheel Drive,True,263,142,150,133,23.7441,550
+44051,2021,Tesla,Model S Long Range,Model S,Large Cars,Car,All-Wheel Drive,True,405,120,124,115,28.1799,650
+43516,2021,Tesla,Model S Performance (19in Wheels),Model S,Large Cars,Car,All-Wheel Drive,True,387,110,114,106,30.569,700
+43517,2021,Tesla,Model S Performance (21in Wheels),Model S,Large Cars,Car,All-Wheel Drive,True,334,96,98,93,35.2475,800
+44069,2021,Tesla,Model S Plaid (21inch wheels),Model S,Large Cars,Car,All-Wheel Drive,True,348,101,102,99,33.4451,750
+43403,2021,Tesla,Model X Long Range Plus,Model X,Standard Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,True,371,105,109,101,32.0033,700
+43404,2021,Tesla,Model X Performance (20in Wheels),Model X,Standard Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,True,341,97,100,95,34.5954,800
+43405,2021,Tesla,Model X Performance (22in Wheels),Model X,Standard Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,True,300,86,89,83,39.2815,900
+43406,2021,Tesla,Model Y Long Range AWD,Model Y,Small Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,True,326,125,131,117,27.0455,600
+43407,2021,Tesla,Model Y Performance AWD,Model Y,Small Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,True,303,111,115,106,30.4938,700
+43880,2021,Tesla,Model Y Standard Range RWD,Model Y,Small Sport Utility Vehicle 2WD,SUV/Van,Rear-Wheel Drive,True,244,129,140,119,26.0277,600
+43557,2021,Volkswagen,ID.4 1st,ID.4,Small Sport Utility Vehicle 2WD,SUV/Van,Rear-Wheel Drive,False,250,97,104,89,35.0,800
+44725,2021,Volkswagen,ID.4 AWD Pro,ID.4,Small Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,False,249,97,102,90,34.9117,800
+44726,2021,Volkswagen,ID.4 AWD Pro S,ID.4,Small Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,False,240,93,98,88,36.2762,800
+44052,2021,Volkswagen,ID.4 Pro,ID.4,Small Sport Utility Vehicle 2WD,SUV/Van,Rear-Wheel Drive,False,260,99,107,91,34.0,750
+43558,2021,Volkswagen,ID.4 Pro S,ID.4,Small Sport Utility Vehicle 2WD,SUV/Van,Rear-Wheel Drive,False,250,97,104,89,35.0,800
+43295,2021,Volvo,XC40 AWD BEV,XC40,Small Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,False,208,79,85,72,42.8076,950
+44782,2022,Audi,Q4 e-tron Sportback quattro,Q4 e-tron,Standard Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,False,241,95,100,89,35.6322,800
+44781,2022,Audi,Q4 e-tron quattro,Q4 e-tron,Standard Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,False,241,95,100,89,35.6322,800
+44783,2022,Audi,RS e-tron GT,RS e-tron GT,Midsize Cars,Car,All-Wheel Drive,False,232,81,79,82,41.8433,950
+44776,2022,Audi,e-tron GT,e-tron GT,Midsize Cars,Car,All-Wheel Drive,False,238,82,81,83,41.2589,950
+44777,2022,Audi,e-tron S (20in wheels),e-tron S,Standard Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,False,208,73,72,75,45.8922,1050
+44778,2022,Audi,e-tron S (21/22 inch wheels),e-tron S,Standard Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,False,181,63,62,64,53.3095,1200
+44779,2022,Audi,e-tron S Sportback (20 inch wheels),e-tron S,Standard Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,False,212,75,73,78,44.9152,1000
+44780,2022,Audi,e-tron S Sportback (21/22 inch wheels),e-tron S,Standard Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,False,185,65,64,66,52.0787,1150
+44921,2022,Audi,e-tron Sportback quattro,e-tron,Standard Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,False,218,77,76,78,43.9841,1000
+44920,2022,Audi,e-tron quattro,e-tron,Standard Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,False,222,78,78,77,43.4116,1000
+45131,2022,BMW,i4 M50 Gran Coupe (19 inch wheels),i4,Subcompact Cars,Car,All-Wheel Drive,False,270,96,94,98,35.2367,800
+45132,2022,BMW,i4 M50 Gran Coupe (20 inch wheels),i4,Subcompact Cars,Car,All-Wheel Drive,False,227,80,79,80,42.3096,950
+45133,2022,BMW,i4 eDrive40 Gran Coupe (18 inch wheels),i4,Subcompact Cars,Car,Rear-Wheel Drive,False,301,109,109,108,30.9281,700
+45134,2022,BMW,i4 eDrive40 Gran Coupe (19 inch wheels),i4,Subcompact Cars,Car,Rear-Wheel Drive,False,282,99,100,98,33.9513,750
+45135,2022,BMW,iX xDrive50 (20 inch wheels),iX,Standard Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,False,324,86,86,87,38.9911,900
+45136,2022,BMW,iX xDrive50 (21 inch wheels),iX,Standard Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,False,305,83,82,84,40.6757,900
+45137,2022,BMW,iX xDrive50 (22 inch wheels),iX,Standard Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,False,315,86,86,85,39.2692,900
+43954,2022,Chevrolet,Bolt EUV,Bolt EUV,Small Station Wagons,Car,Front-Wheel Drive,False,247,115,125,104,29.4031,650
+43955,2022,Chevrolet,Bolt EV,Bolt EV,Small Station Wagons,Car,Front-Wheel Drive,False,259,120,131,109,28.1083,650
+45318,2022,Ford,F-150 Lightning 4WD,F-150 Lightning,Standard Pickup Trucks 4WD,Truck,All-Wheel Drive,False,230,68,76,61,49.3643,1100
+45317,2022,Ford,F-150 Lightning 4WD Extended Range,F-150 Lightning,Standard Pickup Trucks 4WD,Truck,All-Wheel Drive,False,320,70,78,63,47.9143,1100
+45316,2022,Ford,F-150 Lightning Platinum 4WD,F-150 Lightning,Standard Pickup Trucks 4WD,Truck,All-Wheel Drive,False,300,66,73,60,50.7071,1150
+45138,2022,Ford,Mustang Mach-E AWD,Mustang Mach-E,Small Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,False,224,93,99,86,36.3143,800
+45139,2022,Ford,Mustang Mach-E AWD Extended,Mustang Mach-E,Small Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,False,277,91,97,84,37.0929,850
+45140,2022,Ford,Mustang Mach-E CAL RT 1 ER AWD,Mustang Mach-E,Small Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,False,312,98,105,91,34.3429,750
+45141,2022,Ford,Mustang Mach-E CAL RT 1 ER RWD,Mustang Mach-E,Small Sport Utility Vehicle 2WD,SUV/Van,Rear-Wheel Drive,False,314,101,108,94,33.3429,750
+45142,2022,Ford,Mustang Mach-E GT,Mustang Mach-E,Small Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,False,270,84,90,77,40.1929,900
+45143,2022,Ford,Mustang Mach-E GT Performance,Mustang Mach-E,Small Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,False,260,82,88,75,41.1786,950
+45144,2022,Ford,Mustang Mach-E RWD,Mustang Mach-E,Small Sport Utility Vehicle 2WD,SUV/Van,Rear-Wheel Drive,False,247,103,110,96,32.6286,750
+45145,2022,Ford,Mustang Mach-E RWD Extended,Mustang Mach-E,Small Sport Utility Vehicle 2WD,SUV/Van,Rear-Wheel Drive,False,303,97,104,90,34.6143,800
+44922,2022,Hyundai,Ioniq 5 AWD (Long Range),Ioniq 5,Large Cars,Car,All-Wheel Drive,False,256,98,110,87,34.3285,750
+44923,2022,Hyundai,Ioniq 5 RWD (Long Range),Ioniq 5,Large Cars,Car,Rear-Wheel Drive,False,303,114,132,98,30.0,700
+44924,2022,Hyundai,Ioniq 5 RWD (Standard Range),Ioniq 5,Large Cars,Car,Rear-Wheel Drive,False,220,110,127,94,31.0,700
+44444,2022,Hyundai,Kona Electric,Kona,Small Sport Utility Vehicle 2WD,SUV/Van,Front-Wheel Drive,False,258,120,132,108,28.0,650
+44925,2022,Kia,EV6 AWD (Long Range),EV6,Small Station Wagons,Car,All-Wheel Drive,False,274,105,116,94,31.7188,700
+44926,2022,Kia,EV6 RWD (Long Range),EV6,Small Station Wagons,Car,Rear-Wheel Drive,False,310,117,134,101,29.0,650
+44927,2022,Kia,EV6 RWD (Standard Range),EV6,Small Station Wagons,Car,Rear-Wheel Drive,False,232,117,136,100,29.0,650
+44445,2022,Kia,Niro Electric,Niro,Small Station Wagons,Car,Front-Wheel Drive,False,239,112,123,102,30.0071,700
+44491,2022,Lucid,Air Dream P AWD w/19 inch wheels,Air,Large Cars,Car,All-Wheel Drive,False,471,116,117,114,29.1655,650
+44492,2022,Lucid,Air Dream P AWD w/21 inch wheels,Air,Large Cars,Car,All-Wheel Drive,False,451,111,110,111,30.4704,700
+44493,2022,Lucid,Air Dream R AWD w/19 inch wheels,Air,Large Cars,Car,All-Wheel Drive,False,520,125,126,125,26.8675,600
+44494,2022,Lucid,Air Dream R AWD w/21 inch wheels,Air,Large Cars,Car,All-Wheel Drive,False,481,116,115,117,29.1656,650
+44495,2022,Lucid,Air G Touring AWD w/19 inch wheels,Air,Large Cars,Car,All-Wheel Drive,False,516,131,130,132,25.709,600
+44496,2022,Lucid,Air G Touring AWD w/21 inch wheels,Air,Large Cars,Car,All-Wheel Drive,False,469,121,121,122,27.793,650
+43953,2022,MINI,Cooper SE Hardtop 2 door,Cooper,Subcompact Cars,Car,Front-Wheel Drive,False,114,110,119,100,30.714,700
+44784,2022,Mazda,MX-30,MX-30,Midsize Cars,Car,Front-Wheel Drive,False,100,92,98,85,36.7506,850
+46330,2022,Mercedes-Benz,AMG EQS 4matic Plus,EQS,Large Cars,Car,All-Wheel Drive,False,277,77,76,78,43.9782,1000
+46331,2022,Mercedes-Benz,EQB 300 4matic,EQB,Small Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,False,243,101,104,98,33.3166,750
+46332,2022,Mercedes-Benz,EQB 350 4matic,EQB,Small Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,False,227,96,98,93,35.0,800
+44785,2022,Mercedes-Benz,EQS 450 Plus,EQS,Large Cars,Car,Rear-Wheel Drive,False,350,97,97,97,35.0,800
+45023,2022,Mercedes-Benz,EQS 580 4matic,EQS,Large Cars,Car,All-Wheel Drive,False,340,95,92,99,35.5155,800
+44446,2022,Nissan,Leaf (40 kW-hr battery pack),Leaf,Midsize Cars,Car,Front-Wheel Drive,False,149,111,123,99,30.4264,700
+44447,2022,Nissan,Leaf (62 kW-hr battery pack),Leaf,Midsize Cars,Car,Front-Wheel Drive,False,226,108,118,97,31.3048,700
+44448,2022,Nissan,Leaf SV/SL (62 kW-hr battery pack),Leaf,Midsize Cars,Car,Front-Wheel Drive,False,215,104,114,94,32.283,750
+44449,2022,Polestar,2 Dual Motor,2,Midsize Cars,Car,All-Wheel Drive,False,249,89,94,84,37.8103,850
+44928,2022,Polestar,2 Single Motor,2,Midsize Cars,Car,Front-Wheel Drive,False,270,107,113,100,31.4956,700
+44793,2022,Porsche,Taycan 4 Cross Turismo,Taycan,Midsize Cars,Car,All-Wheel Drive,False,215,76,76,77,44.0965,1000
+44794,2022,Porsche,Taycan 4S Cross Turismo,Taycan,Midsize Cars,Car,All-Wheel Drive,False,215,75,75,75,45.0,1000
+44787,2022,Porsche,Taycan 4S Perf Battery,Taycan,Compact Cars,Car,All-Wheel Drive,False,199,79,79,80,42.4471,950
+44788,2022,Porsche,Taycan 4S Perf Battery Plus,Taycan,Compact Cars,Car,All-Wheel Drive,False,227,77,75,81,43.4913,1000
+45715,2022,Porsche,Taycan GTS,Taycan,Compact Cars,Car,All-Wheel Drive,False,246,83,83,82,40.6946,900
+45716,2022,Porsche,Taycan GTS ST,Taycan,Compact Cars,Car,All-Wheel Drive,False,233,80,80,80,42.0951,950
+44789,2022,Porsche,Taycan Perf Battery,Taycan,Compact Cars,Car,Rear-Wheel Drive,False,200,79,76,84,42.0,950
+44790,2022,Porsche,Taycan Perf Battery Plus,Taycan,Compact Cars,Car,Rear-Wheel Drive,False,225,75,71,80,44.9454,1000
+44791,2022,Porsche,Taycan Turbo,Taycan,Compact Cars,Car,All-Wheel Drive,False,212,73,71,75,46.0,1050
+44795,2022,Porsche,Taycan Turbo Cross Turismo,Taycan,Midsize Cars,Car,All-Wheel Drive,False,204,72,72,72,46.8796,1050
+44792,2022,Porsche,Taycan Turbo S,Taycan,Compact Cars,Car,All-Wheel Drive,False,201,70,69,71,48.0973,1100
+44796,2022,Porsche,Taycan Turbo S Cross Turismo,Taycan,Midsize Cars,Car,All-Wheel Drive,False,202,73,74,73,46.0355,1050
+44461,2022,Rivian,R1S,R1S,Standard Sport Utility Vehicle 4WD,SUV/Van,Part-time 4-Wheel Drive,False,316,69,73,65,48.6142,1100
+44462,2022,Rivian,R1T,R1T,Standard Pickup Trucks 4WD,Truck,Part-time 4-Wheel Drive,False,314,70,74,66,48.0759,1100
+45011,2022,Tesla,Model 3 Long Range AWD,Model 3,Midsize Cars,Car,All-Wheel Drive,True,358,131,134,126,25.8238,600
+45012,2022,Tesla,Model 3 Performance AWD,Model 3,Midsize Cars,Car,All-Wheel Drive,True,315,113,118,107,29.9572,650
+45013,2022,Tesla,Model 3 RWD,Model 3,Midsize Cars,Car,Rear-Wheel Drive,True,272,132,138,126,25.4929,550
+45014,2022,Tesla,Model S,Model S,Large Cars,Car,All-Wheel Drive,True,405,120,124,115,28.1799,650
+45015,2022,Tesla,Model S Plaid (19 inch wheels),Model S,Large Cars,Car,All-Wheel Drive,True,396,116,119,112,29.1522,650
+45016,2022,Tesla,Model S Plaid (21 inch wheels),Model S,Large Cars,Car,All-Wheel Drive,True,348,101,102,99,33.4451,750
+45020,2022,Tesla,Model X,Model X,Standard Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,True,348,102,107,97,33.0836,750
+45021,2022,Tesla,Model X Plaid (20 inch wheels),Model X,Standard Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,True,333,98,103,93,34.3629,750
+45022,2022,Tesla,Model X Plaid (22 inch wheels),Model X,Standard Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,True,311,91,94,88,36.916,850
+45196,2022,Tesla,Model Y AWD,Model Y,Small Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,True,279,123,129,116,27.5117,600
+45018,2022,Tesla,Model Y Long Range AWD,Model Y,Small Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,True,330,122,127,117,27.6273,600
+45019,2022,Tesla,Model Y Performance AWD,Model Y,Small Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,True,303,111,115,106,30.4938,700
+45017,2022,Tesla,Model Y RWD,Model Y,Small Sport Utility Vehicle 2WD,SUV/Van,Rear-Wheel Drive,True,244,129,140,119,26.0277,600
+45257,2022,Volkswagen,ID.4 AWD Pro,ID.4,Small Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,False,251,101,106,96,33.3655,750
+45258,2022,Volkswagen,ID.4 AWD Pro S,ID.4,Small Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,False,245,95,100,90,35.4722,800
+45259,2022,Volkswagen,ID.4 Pro,ID.4,Small Sport Utility Vehicle 2WD,SUV/Van,Rear-Wheel Drive,False,275,107,116,98,32.0,700
+45413,2022,Volkswagen,ID.4 Pro S,ID.4,Small Sport Utility Vehicle 2WD,SUV/Van,Rear-Wheel Drive,False,262,102,110,93,33.0,750
+44929,2022,Volvo,C40 Recharge twin,C40,Small Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,False,226,87,94,80,38.5224,850
+44450,2022,Volvo,XC40 Recharge twin,XC40,Small Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,False,223,85,92,79,39.4392,900
+45983,2023,Audi,Q4 e-tron,Q4 e-tron,Small Sport Utility Vehicle 2WD,SUV/Van,Rear-Wheel Drive,False,265,103,112,94,32.6939,750
+45989,2023,Audi,Q4 e-tron Sportback,Q4 e-tron,Standard Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,False,242,95,100,89,35.5517,800
+45988,2023,Audi,Q4 e-tron quattro,Q4 e-tron,Standard Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,False,236,93,97,87,36.4003,800
+45982,2023,Audi,RS e-tron GT,RS e-tron GT,Midsize Cars,Car,All-Wheel Drive,False,232,81,79,82,41.8433,950
+45981,2023,Audi,e-tron GT,e-tron GT,Midsize Cars,Car,All-Wheel Drive,False,238,82,81,83,41.2589,950
+45985,2023,Audi,e-tron S (20 inch wheels),e-tron S,Standard Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,False,208,73,72,75,45.8922,1050
+46614,2023,Audi,e-tron S (21/22 inch wheels),e-tron S,Standard Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,False,181,63,62,64,53.3095,1200
+45986,2023,Audi,e-tron S Sportback (20 inch wheels),e-tron S,Standard Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,False,212,75,73,78,44.9152,1000
+46615,2023,Audi,e-tron S Sportback (21/22 inch wheels),e-tron S,Standard Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,False,185,65,64,66,52.0787,1150
+45987,2023,Audi,e-tron Sportback quattro,e-tron,Standard Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,False,225,78,77,80,43.1722,950
+45984,2023,Audi,e-tron quattro,e-tron,Standard Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,False,226,79,78,79,42.8872,950
+45990,2023,BMW,i4 M50 Gran Coupe (19 inch wheels),i4,Subcompact Cars,Car,All-Wheel Drive,False,271,96,94,98,35.2249,800
+45991,2023,BMW,i4 M50 Gran Coupe (20 inch wheels),i4,Subcompact Cars,Car,All-Wheel Drive,False,227,80,79,80,42.3096,950
+46616,2023,BMW,i4 eDrive35 Gran Coupe (18 inch Wheels),i4,Subcompact Cars,Car,Rear-Wheel Drive,False,256,113,115,111,29.832,650
+46617,2023,BMW,i4 eDrive35 Gran Coupe (19 inch Wheels),i4,Subcompact Cars,Car,Rear-Wheel Drive,False,235,105,107,102,32.2177,700
+45992,2023,BMW,i4 eDrive40 Gran Coupe (18 inch wheels),i4,Subcompact Cars,Car,Rear-Wheel Drive,False,301,109,109,108,33.9144,750
+46618,2023,BMW,i4 eDrive40 Gran Coupe (19 inch Wheels),i4,Subcompact Cars,Car,Rear-Wheel Drive,False,282,99,100,98,33.9144,750
+45993,2023,BMW,i7 xDrive60 Sedan (19 inch wheels),i7,Large Cars,Car,All-Wheel Drive,False,318,89,87,92,37.7519,850
+45994,2023,BMW,i7 xDrive60 Sedan (20 inch wheels),i7,Large Cars,Car,All-Wheel Drive,False,296,83,81,85,40.6332,900
+45995,2023,BMW,i7 xDrive60 Sedan (21 inch wheels),i7,Large Cars,Car,All-Wheel Drive,False,308,87,85,89,38.7578,850
+45326,2023,BMW,iX M60 (21 inch wheels),iX,Standard Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,False,288,77,76,80,43.5015,1000
+45327,2023,BMW,iX M60 (22 inch wheels),iX,Standard Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,False,274,78,77,80,42.99,950
+45996,2023,BMW,iX xDrive50 (20 inch wheels),iX,Standard Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,False,324,86,86,87,38.9911,900
+45997,2023,BMW,iX xDrive50 (21 inch wheels),iX,Standard Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,False,305,83,82,84,40.6757,900
+45998,2023,BMW,iX xDrive50 (22 inch wheels),iX,Standard Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,False,315,86,86,85,39.2692,900
+45749,2023,Cadillac,LYRIQ,LYRIQ,Small Sport Utility Vehicle 2WD,SUV/Van,Rear-Wheel Drive,False,312,89,97,82,37.6878,850
+46619,2023,Cadillac,LYRIQ AWD,LYRIQ,Small Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,False,307,89,96,81,37.981,850
+45750,2023,Chevrolet,Bolt EUV,Bolt EUV,Small Station Wagons,Car,Front-Wheel Drive,False,247,115,125,104,29.4031,650
+45751,2023,Chevrolet,Bolt EV,Bolt EV,Small Station Wagons,Car,Front-Wheel Drive,False,259,120,131,109,28.1083,650
+46984,2023,Fisker,Ocean Extreme One,Ocean,Standard Sport Utility Vehicle 4WD,SUV/Van,Part-time 4-Wheel Drive,False,360,92,99,84,36.8159,850
+46329,2023,Ford,F-150 Lightning 4WD,F-150 Lightning,Standard Pickup Trucks 4WD,Truck,All-Wheel Drive,False,240,68,76,61,49.3643,1100
+46327,2023,Ford,F-150 Lightning 4WD Extended Range,F-150 Lightning,Standard Pickup Trucks 4WD,Truck,All-Wheel Drive,False,320,70,78,63,47.9143,1100
+46328,2023,Ford,F-150 Lightning Platinum 4WD,F-150 Lightning,Standard Pickup Trucks 4WD,Truck,All-Wheel Drive,False,300,66,73,60,50.7071,1150
+46514,2023,Ford,MUSTANG MACH-E CAL RT 1 ER AWD,Mustang Mach-E,Small Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,False,312,98,105,91,34.3412,750
+46512,2023,Ford,Mustang Mach-E AWD,Mustang Mach-E,Small Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,False,224,93,99,86,36.3182,800
+46513,2023,Ford,Mustang Mach-E AWD Extended,Mustang Mach-E,Small Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,False,290,92,97,85,36.7996,850
+46515,2023,Ford,Mustang Mach-E GT,Mustang Mach-E,Small Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,False,270,84,90,77,40.1838,900
+46516,2023,Ford,Mustang Mach-E GT Performance,Mustang Mach-E,Small Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,False,260,82,90,77,41.0,900
+46517,2023,Ford,Mustang Mach-E RWD,Mustang Mach-E,Small Sport Utility Vehicle 2WD,SUV/Van,Rear-Wheel Drive,False,247,103,110,96,32.6522,750
+46518,2023,Ford,Mustang Mach-E RWD Extended,Mustang Mach-E,Small Sport Utility Vehicle 2WD,SUV/Van,Rear-Wheel Drive,False,310,99,105,92,34.0119,750
+46985,2023,Ford,Mustang Mach-E RWD LFP,Mustang Mach-E,Small Sport Utility Vehicle 2WD,SUV/Van,Rear-Wheel Drive,False,250,101,107,95,33.3071,750
+45999,2023,Genesis,Electrified G80,G80,Midsize Cars,Car,All-Wheel Drive,False,282,97,105,89,33.5099,750
+45328,2023,Genesis,GV60 ADVANCE,GV60,Large Cars,Car,All-Wheel Drive,False,248,95,103,86,35.4988,800
+45329,2023,Genesis,GV60 PERFORMANCE,GV60,Large Cars,Car,All-Wheel Drive,False,235,90,97,82,36.8341,850
+46620,2023,Hyundai,Ioniq 6 Long range AWD (18 inch Wheels),Ioniq 6,Midsize Cars,Car,All-Wheel Drive,False,316,121,130,111,28.0,650
+46621,2023,Hyundai,Ioniq 6 Long range AWD (20 inch Wheels),Ioniq 6,Midsize Cars,Car,All-Wheel Drive,False,270,103,111,94,32.5202,750
+46622,2023,Hyundai,Ioniq 6 Long range RWD (18 inch Wheels),Ioniq 6,Midsize Cars,Car,Rear-Wheel Drive,False,361,140,153,127,23.5724,550
+46623,2023,Hyundai,Ioniq 6 Long range RWD (20 inch Wheels),Ioniq 6,Midsize Cars,Car,Rear-Wheel Drive,False,305,117,129,105,29.0,650
+46624,2023,Hyundai,Ioniq 6 Standard Range RWD,Ioniq 6,Midsize Cars,Car,Rear-Wheel Drive,False,240,135,151,120,25.0,550
+46000,2023,Hyundai,Kona Electric,Kona,Small Sport Utility Vehicle 2WD,SUV/Van,Front-Wheel Drive,False,258,120,134,106,27.4801,600
+46001,2023,Jaguar,I-Pace EV400 (20 inch tires),I-Pace,Small Sport Utility Vehicle 4WD,SUV/Van,4-Wheel Drive,False,246,85,89,82,39.4505,900
+46002,2023,Jaguar,I-Pace EV400 (22 inch tires),I-Pace,Small Sport Utility Vehicle 4WD,SUV/Van,4-Wheel Drive,False,217,76,79,72,44.6407,1000
+46003,2023,Kia,EV6 AWD GT,EV6,Small Station Wagons,Car,All-Wheel Drive,False,206,79,85,74,42.4438,950
+46004,2023,Kia,EV6 Long Range AWD (19 inch tires),EV6,Small Station Wagons,Car,All-Wheel Drive,False,282,109,120,98,31.0595,700
+46005,2023,Kia,EV6 Long Range AWD (20 inch tires),EV6,Small Station Wagons,Car,All-Wheel Drive,False,252,96,106,86,34.2496,750
+46006,2023,Kia,EV6 Long Range RWD,EV6,Small Station Wagons,Car,Rear-Wheel Drive,False,310,117,134,101,28.0361,650
+46007,2023,Kia,EV6 Standard Range RWD,EV6,Small Station Wagons,Car,Rear-Wheel Drive,False,232,117,136,100,28.3108,650
+46008,2023,Kia,Niro Electric,Niro,Small Station Wagons,Car,Front-Wheel Drive,False,253,113,126,101,29.2513,650
+46986,2023,Lexus,RZ 450e AWD (18 inch Wheels),RZ,Small Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,False,220,107,115,98,32.0,700
+46987,2023,Lexus,RZ 450e AWD (20 inch Wheels),RZ,Small Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,False,196,95,102,87,36.0,800
+46519,2023,Lordstown,Endurance,Endurance,Standard Pickup Trucks 4WD,Truck,4-Wheel Drive,False,174,48,49,46,70.0,1600
+46303,2023,Lucid,Air G Touring XR AWD with 19 inch wheels,Air,Large Cars,Car,All-Wheel Drive,False,516,131,130,132,25.709,600
+46304,2023,Lucid,Air G Touring XR AWD with 20 inch wheels,Air,Large Cars,Car,All-Wheel Drive,False,469,121,121,122,27.793,650
+46305,2023,Lucid,Air G Touring XR AWD with 21 inch wheels,Air,Large Cars,Car,All-Wheel Drive,False,469,121,121,122,27.793,650
+46306,2023,Lucid,Air GT P AWD with 21 inch wheels,Air,Large Cars,Car,All-Wheel Drive,False,446,111,110,111,30.4704,700
+46307,2023,Lucid,Air Pure AWD with 19 inch wheels,Air,Large Cars,Car,All-Wheel Drive,False,410,140,141,140,24.0616,550
+46308,2023,Lucid,Air Pure AWD with 20 inch wheels,Air,Large Cars,Car,All-Wheel Drive,False,384,121,121,120,27.857,650
+46309,2023,Lucid,Air Touring AWD with 19 inch wheels,Air,Large Cars,Car,All-Wheel Drive,False,425,140,141,140,24.0616,550
+46310,2023,Lucid,Air Touring AWD with 20 inch wheels,Air,Large Cars,Car,All-Wheel Drive,False,384,121,121,120,27.857,650
+46311,2023,Lucid,Air Touring AWD with 21 inch wheels,Air,Large Cars,Car,All-Wheel Drive,False,384,121,121,120,27.857,650
+45330,2023,MINI,Cooper SE Hardtop 2 door,Cooper,Subcompact Cars,Car,Front-Wheel Drive,False,114,110,119,100,30.714,700
+46988,2023,Mazda,MX-30,MX-30,Midsize Cars,Car,Front-Wheel Drive,False,100,92,98,85,36.7506,850
+46009,2023,Mercedes-Benz,EQS 450 4matic,EQS,Large Cars,Car,All-Wheel Drive,False,340,103,101,105,31.0304,700
+46010,2023,Mercedes-Benz,EQS 450 4matic (SUV),EQS,Standard Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,False,285,78,79,77,42.6052,950
+46011,2023,Mercedes-Benz,EQS 450 Plus (SUV),EQS,Standard Sport Utility Vehicle 2WD,SUV/Van,Rear-Wheel Drive,False,305,85,87,83,39.1151,900
+46012,2023,Mercedes-Benz,EQS 580 4matic (SUV),EQS,Standard Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,False,285,77,79,74,42.0553,950
+46989,2023,Nissan,ARIYA ENG Plus/EVO Plus e-4ORCE 87kWh,ARIYA,Small Station Wagons,Car,All-Wheel Drive,False,272,92,97,86,36.6389,800
+46013,2023,Nissan,ARIYA ENGAGE FWD 63kWh,ARIYA,Small Station Wagons,Car,Front-Wheel Drive,False,216,101,109,94,33.2574,750
+46990,2023,Nissan,ARIYA ENGAGE e-4ORCE 63kWh,ARIYA,Small Station Wagons,Car,All-Wheel Drive,False,205,95,101,89,35.2939,800
+46014,2023,Nissan,ARIYA EVO Plus/EMP Plus/PRM FWD 87kWh,ARIYA,Small Station Wagons,Car,Front-Wheel Drive,False,289,98,105,91,34.3726,750
+46991,2023,Nissan,ARIYA PLAT Plus e-4ORCE 87kWh 19,ARIYA,Small Station Wagons,Car,All-Wheel Drive,False,267,90,93,87,37.3979,850
+46992,2023,Nissan,ARIYA PLAT Plus e-4ORCE 87kWh 20,ARIYA,Small Station Wagons,Car,All-Wheel Drive,False,257,87,89,84,38.8396,850
+46015,2023,Nissan,ARIYA VENTURE Plus FWD 87kWh,ARIYA,Small Station Wagons,Car,Front-Wheel Drive,False,304,103,111,95,32.7108,750
+46016,2023,Nissan,LEAF,LEAF,Midsize Cars,Car,Front-Wheel Drive,False,149,111,123,99,30.4264,700
+46017,2023,Nissan,LEAF SV,LEAF,Midsize Cars,Car,Front-Wheel Drive,False,212,109,121,98,30.7824,700
+45752,2023,Polestar,2 BST edition,2,Midsize Cars,Car,All-Wheel Drive,False,247,95,98,91,35.5787,800
+45753,2023,Polestar,2 Dual Motor,2,Midsize Cars,Car,All-Wheel Drive,False,260,100,105,96,33.6036,750
+45754,2023,Polestar,2 Dual Motor Perf Pack,2,Midsize Cars,Car,All-Wheel Drive,False,260,100,105,96,33.6036,750
+45755,2023,Polestar,2 Single Motor,2,Midsize Cars,Car,Front-Wheel Drive,False,270,107,113,100,31.4956,700
+46018,2023,Porsche,Taycan 4 Cross Turismo,Taycan,Midsize Cars,Car,All-Wheel Drive,False,235,80,80,80,42.0106,950
+46019,2023,Porsche,Taycan 4S Cross Turismo,Taycan,Midsize Cars,Car,All-Wheel Drive,False,230,78,78,78,42.7868,950
+46020,2023,Porsche,Taycan 4S Perf Battery Plus,Taycan,Compact Cars,Car,All-Wheel Drive,False,235,80,79,81,42.2815,950
+46021,2023,Porsche,Taycan 4S Performance Battery,Taycan,Compact Cars,Car,All-Wheel Drive,False,206,82,82,82,40.4962,900
+46022,2023,Porsche,Taycan GTS,Taycan,Compact Cars,Car,All-Wheel Drive,False,246,83,83,82,40.6946,900
+46023,2023,Porsche,Taycan GTS Sport Turismo,Taycan,Compact Cars,Car,All-Wheel Drive,False,233,80,80,80,42.0951,950
+46024,2023,Porsche,Taycan Perf Battery Plus,Taycan,Compact Cars,Car,Rear-Wheel Drive,False,242,82,78,88,41.1859,950
+46025,2023,Porsche,Taycan Performance Battery,Taycan,Compact Cars,Car,Rear-Wheel Drive,False,208,83,79,88,40.6731,900
+46026,2023,Porsche,Taycan Turbo,Taycan,Compact Cars,Car,All-Wheel Drive,False,238,81,81,80,41.8137,950
+46027,2023,Porsche,Taycan Turbo Cross Turismo,Taycan,Midsize Cars,Car,All-Wheel Drive,False,233,79,80,78,41.631,950
+46028,2023,Porsche,Taycan Turbo S,Taycan,Compact Cars,Car,All-Wheel Drive,False,222,75,76,74,44.5214,1000
+46029,2023,Porsche,Taycan Turbo S Cross Turismo,Taycan,Midsize Cars,Car,All-Wheel Drive,False,222,75,76,74,44.5214,1000
+46315,2023,Rivian,R1S (20 inch wheels),R1S,Standard Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,False,289,64,69,60,52.3772,1200
+46316,2023,Rivian,R1S (21 inch wheels),R1S,Standard Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,False,321,71,75,66,47.3963,1050
+46317,2023,Rivian,R1S (22 inch wheels),R1S,Standard Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,False,303,68,73,63,49.3574,1100
+46993,2023,Rivian,R1S 20 inch All-Terrain,R1S,Standard Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,False,274,63,65,60,53.6978,1200
+46994,2023,Rivian,R1S 20 inch All-Terrain Dual Large,R1S,Standard Sport Utility Vehicle 4WD,SUV/Van,Part-time 4-Wheel Drive,False,307,68,72,64,49.2406,1100
+46995,2023,Rivian,R1S 20 inch All-Terrain Performance Dual Large,R1S,Standard Sport Utility Vehicle 4WD,SUV/Van,Part-time 4-Wheel Drive,False,307,68,72,64,49.2406,1100
+46996,2023,Rivian,R1S 21 inch Dual Large,R1S,Standard Sport Utility Vehicle 4WD,SUV/Van,Part-time 4-Wheel Drive,False,352,78,82,74,43.2259,950
+46997,2023,Rivian,R1S 21 inch Performance Dual Large,R1S,Standard Sport Utility Vehicle 4WD,SUV/Van,Part-time 4-Wheel Drive,False,352,78,82,74,43.2259,950
+46998,2023,Rivian,R1S 22 inch Dual Large,R1S,Standard Sport Utility Vehicle 4WD,SUV/Van,Part-time 4-Wheel Drive,False,341,75,80,71,44.7406,1000
+46999,2023,Rivian,R1S 22 inch Performance Dual Large,R1S,Standard Sport Utility Vehicle 4WD,SUV/Van,Part-time 4-Wheel Drive,False,341,75,80,71,44.7406,1000
+46312,2023,Rivian,R1T (20 inch wheels),R1T,Standard Pickup Trucks 4WD,Truck,All-Wheel Drive,False,289,64,69,60,52.3772,1200
+46313,2023,Rivian,R1T (21 inch wheels),R1T,Standard Pickup Trucks 4WD,Truck,All-Wheel Drive,False,328,73,76,69,46.1441,1050
+46314,2023,Rivian,R1T (22 inch wheels),R1T,Standard Pickup Trucks 4WD,Truck,All-Wheel Drive,False,303,68,73,63,49.3574,1100
+47000,2023,Rivian,R1T 21 inch Dual Large,R1T,Standard Pickup Trucks 4WD,Truck,Part-time 4-Wheel Drive,False,352,78,82,74,43.2259,950
+47001,2023,Rivian,R1T 21 inch Performance Dual Large,R1T,Standard Pickup Trucks 4WD,Truck,Part-time 4-Wheel Drive,False,352,78,82,74,43.2259,950
+47002,2023,Rivian,R1T 22 inch Dual Large,R1T,Standard Pickup Trucks 4WD,Truck,Part-time 4-Wheel Drive,False,341,76,80,71,44.478,1000
+47003,2023,Rivian,R1T 22 inch Performance Dual Large,R1T,Standard Pickup Trucks 4WD,Truck,Part-time 4-Wheel Drive,False,341,76,80,71,44.478,1000
+46030,2023,Subaru,Solterra AWD,Solterra,Small Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,False,228,104,114,94,30.9339,700
+46031,2023,Subaru,Solterra Limited/Touring AWD,Solterra,Small Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,False,222,102,111,93,32.1274,700
+46204,2023,Tesla,Model 3 Long Range AWD,Model 3,Midsize Cars,Car,All-Wheel Drive,True,358,131,134,126,25.8238,600
+46205,2023,Tesla,Model 3 Performance AWD,Model 3,Midsize Cars,Car,All-Wheel Drive,True,315,113,118,107,29.9572,650
+46206,2023,Tesla,Model 3 RWD,Model 3,Midsize Cars,Car,Rear-Wheel Drive,True,272,132,138,126,25.4929,550
+46207,2023,Tesla,Model S,Model S,Large Cars,Car,All-Wheel Drive,True,405,120,124,115,28.1799,650
+46208,2023,Tesla,Model X,Model X,Standard Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,True,348,102,107,97,33.0836,750
+46209,2023,Tesla,Model X Plaid (20 inch wheels),Model X,Standard Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,True,333,98,103,93,34.3629,750
+46210,2023,Tesla,Model X Plaid (22 inch wheels),Model X,Standard Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,True,311,91,94,88,36.916,850
+46211,2023,Tesla,Model Y AWD,Model Y,Small Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,True,279,123,129,116,27.5117,600
+46212,2023,Tesla,Model Y Long Range AWD,Model Y,Small Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,True,330,122,127,117,27.6273,600
+46213,2023,Tesla,Model Y Performance AWD,Model Y,Small Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,True,303,111,115,106,30.4938,700
+45756,2023,Toyota,bZ4X,bZ4X,Small Sport Utility Vehicle 2WD,SUV/Van,Front-Wheel Drive,False,252,119,131,107,28.317,650
+45758,2023,Toyota,bZ4X AWD,bZ4X,Small Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,False,228,104,114,94,32.0,700
+45757,2023,Toyota,bZ4X LIMITED,bZ4X,Small Sport Utility Vehicle 2WD,SUV/Van,Front-Wheel Drive,False,242,114,125,103,30.0,700
+45759,2023,Toyota,bZ4X LIMITED AWD,bZ4X,Small Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,False,222,102,112,92,33.0,750
+47004,2023,Vinfast,VF 8 Eco,VF 8,Special Purpose Vehicle 4WD,SUV/Van,All-Wheel Drive,False,207,87,89,85,38.6155,850
+47005,2023,Vinfast,VF 8 Plus,VF 8,Special Purpose Vehicle 4WD,SUV/Van,All-Wheel Drive,False,191,80,82,78,42.0188,950
+46032,2023,Volkswagen,ID.4,ID.4,Small Sport Utility Vehicle 2WD,SUV/Van,Rear-Wheel Drive,False,209,107,115,99,31.4767,700
+46033,2023,Volkswagen,ID.4 AWD Pro,ID.4,Small Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,False,255,99,104,93,34.1754,750
+46034,2023,Volkswagen,ID.4 AWD Pro S,ID.4,Small Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,False,255,99,104,93,34.1754,750
+46035,2023,Volkswagen,ID.4 Pro,ID.4,Small Sport Utility Vehicle 2WD,SUV/Van,Rear-Wheel Drive,False,275,107,115,98,31.5315,700
+46036,2023,Volkswagen,ID.4 Pro S,ID.4,Small Sport Utility Vehicle 2WD,SUV/Van,Rear-Wheel Drive,False,275,107,115,98,31.5315,700
+46037,2023,Volkswagen,ID.4 S,ID.4,Small Sport Utility Vehicle 2WD,SUV/Van,Rear-Wheel Drive,False,209,107,115,99,31.4767,700
+45760,2023,Volvo,C40 Recharge twin,C40,Small Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,False,226,87,94,80,38.5224,850
+45761,2023,Volvo,XC40 Recharge twin,XC40,Small Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,False,223,85,92,79,39.4392,900
+47808,2024,Acura,ZDX AWD,ZDX,Standard Sport Utility Vehicle 2WD,SUV/Van,All-Wheel Drive,False,304,87,94,80,38.6225,850
+48781,2024,Acura,ZDX AWD Type S,ZDX,Standard Sport Utility Vehicle 2WD,SUV/Van,All-Wheel Drive,False,278,78,83,74,43.0203,950
+47809,2024,Acura,ZDX RWD,ZDX,Standard Sport Utility Vehicle 2WD,SUV/Van,Rear-Wheel Drive,False,313,90,96,83,37.4374,850
+46910,2024,Audi,Q4 40 e-tron,Q4 e-tron,Standard Sport Utility Vehicle 2WD,SUV/Van,Rear-Wheel Drive,False,265,103,112,94,32.6939,750
+46911,2024,Audi,Q4 50 e-tron quattro,Q4 e-tron,Standard Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,False,236,93,97,87,36.4003,800
+47810,2024,Audi,Q4 55 e-tron quattro,Q4 e-tron,Standard Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,False,258,100,107,92,33.7302,750
+46912,2024,Audi,Q4 Sportback 50 e-tron quattro,Q4 e-tron,Standard Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,False,242,95,100,89,35.5517,800
+47811,2024,Audi,Q4 Sportback 55 e-tron quattro,Q4 e-tron,Standard Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,False,258,100,107,92,33.7302,750
+47440,2024,Audi,Q8 Sportback e-tron quattro,Q8 e-tron,Standard Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,False,296,87,84,90,38.9209,900
+46914,2024,Audi,Q8 Sportback e-tron ultra quattro,Q8 e-tron,Standard Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,False,300,86,84,89,39.1925,900
+46913,2024,Audi,Q8 e-tron quattro,Q8 e-tron,Standard Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,False,285,81,80,83,41.3796,950
+46909,2024,Audi,RS e-tron GT,RS e-tron GT,Midsize Cars,Car,All-Wheel Drive,False,249,85,85,85,39.7102,900
+47443,2024,Audi,SQ8 Sportback e-tron (20 inch wheels),SQ8 e-tron,Standard Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,False,253,73,72,75,46.1062,1050
+47444,2024,Audi,SQ8 Sportback e-tron (21/22 inch wheels),SQ8 e-tron,Standard Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,False,218,63,62,63,53.8641,1200
+47441,2024,Audi,SQ8 e-tron (20 inch wheels),SQ8 e-tron,Standard Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,False,253,73,72,75,46.1062,1050
+47442,2024,Audi,SQ8 e-tron (21/22 inch wheels),SQ8 e-tron,Standard Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,False,218,63,62,63,53.8641,1200
+46908,2024,Audi,e-tron GT,e-tron GT,Midsize Cars,Car,All-Wheel Drive,False,249,85,85,85,39.7102,900
+46915,2024,BMW,i4 M50 Gran Coupe (19 inch wheels),i4,Subcompact Cars,Car,4-Wheel Drive,False,269,95,94,98,35.3627,800
+46916,2024,BMW,i4 M50 Gran Coupe (20 inch wheels),i4,Subcompact Cars,Car,4-Wheel Drive,False,227,80,79,80,42.3096,950
+46919,2024,BMW,i4 eDrive35 Gran Coupe (18 inch Wheels),i4,Subcompact Cars,Car,Rear-Wheel Drive,False,276,120,122,119,27.982,650
+46920,2024,BMW,i4 eDrive35 Gran Coupe (19 inch Wheels),i4,Subcompact Cars,Car,Rear-Wheel Drive,False,252,110,111,107,30.7674,700
+46921,2024,BMW,i4 eDrive40 Gran Coupe (18 inch Wheels),i4,Subcompact Cars,Car,Rear-Wheel Drive,False,301,109,109,108,30.9281,700
+46922,2024,BMW,i4 eDrive40 Gran Coupe (19 inch Wheels),i4,Subcompact Cars,Car,Rear-Wheel Drive,False,283,100,100,99,33.8558,750
+46917,2024,BMW,i4 xDrive40 Gran Coupe (18 inch Wheels),i4,Subcompact Cars,Car,4-Wheel Drive,False,307,109,107,111,30.9718,700
+46918,2024,BMW,i4 xDrive40 Gran Coupe (19 inch Wheels),i4,Subcompact Cars,Car,4-Wheel Drive,False,279,99,98,100,34.1406,750
+46926,2024,BMW,i5 M60 xDrive Sedan (19 inch Wheels),i5,Compact Cars,Car,4-Wheel Drive,False,256,91,90,93,37.0351,850
+46927,2024,BMW,i5 M60 xDrive Sedan (20 inch Wheels),i5,Compact Cars,Car,4-Wheel Drive,False,248,89,89,90,37.7438,850
+46928,2024,BMW,i5 M60 xDrive Sedan (21 inch Wheels),i5,Compact Cars,Car,4-Wheel Drive,False,240,85,85,86,39.5995,900
+46923,2024,BMW,i5 eDrive40 Sedan (19 inch Wheels),i5,Compact Cars,Car,Rear-Wheel Drive,False,295,105,104,105,32.2089,700
+46924,2024,BMW,i5 eDrive40 Sedan (20 inch Wheels),i5,Compact Cars,Car,Rear-Wheel Drive,False,278,99,99,98,34.2082,750
+46925,2024,BMW,i5 eDrive40 Sedan (21 inch Wheels),i5,Compact Cars,Car,Rear-Wheel Drive,False,270,96,97,94,35.2736,800
+46932,2024,BMW,i7 M70 xDrive Sedan (20 inch Wheels),i7,Large Cars,Car,All-Wheel Drive,False,274,77,74,80,44.0186,1000
+46933,2024,BMW,i7 M70 xDrive Sedan (21 inch Wheels),i7,Large Cars,Car,All-Wheel Drive,False,291,81,79,85,41.5264,950
+46929,2024,BMW,i7 eDrive50 Sedan (19 inch Wheels),i7,Large Cars,Car,Rear-Wheel Drive,False,321,90,87,95,37.3574,850
+46930,2024,BMW,i7 eDrive50 Sedan (20 inch Wheels),i7,Large Cars,Car,Rear-Wheel Drive,False,301,86,83,90,38.9985,900
+46931,2024,BMW,i7 eDrive50 Sedan (21 inch Wheels),i7,Large Cars,Car,Rear-Wheel Drive,False,311,88,86,92,38.0941,850
+46934,2024,BMW,i7 xDrive60 Sedan (19 inch wheels),i7,Large Cars,Car,4-Wheel Drive,False,317,90,87,93,37.6463,850
+46935,2024,BMW,i7 xDrive60 Sedan (20 inch wheels),i7,Large Cars,Car,4-Wheel Drive,False,298,84,82,87,40.2123,900
+46936,2024,BMW,i7 xDrive60 Sedan (21 inch wheels),i7,Large Cars,Car,4-Wheel Drive,False,307,88,86,91,38.2532,850
+46937,2024,BMW,iX M60 (21 inch Wheels),iX,Standard Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,False,296,80,78,82,42.2946,950
+46938,2024,BMW,iX M60 (22 inch Wheels),iX,Standard Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,False,296,80,78,82,42.2946,950
+46939,2024,BMW,iX xDrive40 (20 inch Wheels),iX,Standard Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,False,217,86,87,85,39.3181,900
+46940,2024,BMW,iX xDrive40 (21 inch Wheels),iX,Standard Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,False,217,86,87,85,39.3181,900
+46941,2024,BMW,iX xDrive40 (22 inch Wheels),iX,Standard Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,False,217,86,87,85,39.3181,900
+46942,2024,BMW,iX xDrive50 (20 inch wheels),iX,Standard Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,False,307,83,83,82,40.8272,900
+46943,2024,BMW,iX xDrive50 (21 inch wheels),iX,Standard Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,False,307,83,83,82,40.8272,900
+46944,2024,BMW,iX xDrive50 (22 inch wheels),iX,Standard Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,False,307,83,83,82,40.8272,900
+48469,2024,Bugatti Rimac,Nevera,Nevera,Two Seaters,Car,4-Wheel Drive,False,204,53,52,54,63.2681,1400
+46945,2024,Cadillac,LYRIQ,LYRIQ,Small Sport Utility Vehicle 2WD,SUV/Van,Rear-Wheel Drive,False,314,88,95,82,38.0898,850
+47812,2024,Cadillac,LYRIQ AWD,LYRIQ,Small Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,False,307,89,96,81,37.981,850
+47445,2024,Chevrolet,Blazer EV AWD,Blazer,Small Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,False,279,96,103,88,35.2192,800
+47813,2024,Chevrolet,Blazer EV RWD,Blazer,Small Sport Utility Vehicle 2WD,SUV/Van,Rear-Wheel Drive,False,324,92,99,84,36.631,800
+47815,2024,Chevrolet,Equinox EV AWD,Equinox,Small Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,False,285,96,101,90,35.1247,800
+47814,2024,Chevrolet,Equinox EV FWD,Equinox,Small Sport Utility Vehicle 2WD,SUV/Van,Front-Wheel Drive,False,319,108,117,99,31.0964,700
+46946,2024,Chevrolet,Silverado EV,Silverado,Standard Pickup Trucks 4WD,Truck,All-Wheel Drive,False,450,63,67,59,53.3826,1200
+47446,2024,Chevrolet,Silverado EV,Silverado,Standard Pickup Trucks 4WD,Truck,All-Wheel Drive,False,393,67,72,62,50.5346,1150
+48782,2024,Dodge,Charger 2-Dr Daytona R/T AWD 18in,Charger,Large Cars,Car,All-Wheel Drive,False,274,87,92,81,39.0,900
+48783,2024,Dodge,Charger 2-Dr Daytona R/T AWD 20in Goodyear,Charger,Large Cars,Car,All-Wheel Drive,False,268,85,90,79,40.0,900
+48784,2024,Dodge,Charger 2-Dr Daytona R/T AWD 20in Nexen,Charger,Large Cars,Car,All-Wheel Drive,False,308,98,104,91,34.5239,800
+48785,2024,Dodge,Charger 2-Dr Daytona Scat Pack Track Pack AWD,Charger,Large Cars,Car,All-Wheel Drive,False,216,70,74,66,48.0,1100
+48786,2024,Dodge,Charger 2-Dr Daytona Scat Pack Track Pack AWD A/S,Charger,Large Cars,Car,All-Wheel Drive,False,241,78,82,73,43.3733,1000
+47816,2024,Fiat,500e,500e,Minicompact Cars,Car,Front-Wheel Drive,False,149,116,127,104,29.1808,650
+47817,2024,Fiat,500e All Season,500e,Minicompact Cars,Car,Front-Wheel Drive,False,141,110,121,100,30.5327,700
+48470,2024,Fisker,Ocean Sport 20in,Ocean,Standard Sport Utility Vehicle 2WD,SUV/Van,Front-Wheel Drive,False,231,92,104,81,36.6051,800
+48471,2024,Fisker,Ocean Sport 22in,Ocean,Standard Sport Utility Vehicle 2WD,SUV/Van,Front-Wheel Drive,False,194,79,82,75,42.7309,950
+47821,2024,Ford,F-150 Lightning 4WD,F-150 Lightning,Standard Pickup Trucks 4WD,Truck,All-Wheel Drive,False,240,68,76,61,49.3643,1100
+47818,2024,Ford,F-150 Lightning 4WD Extended Range,F-150 Lightning,Standard Pickup Trucks 4WD,Truck,All-Wheel Drive,False,320,70,78,63,47.9143,1100
+47820,2024,Ford,F-150 Lightning PRO 4WD Extended Range,F-150 Lightning,Standard Pickup Trucks 4WD,Truck,All-Wheel Drive,False,320,70,78,63,47.9143,1100
+47819,2024,Ford,F-150 Lightning Platinum 4WD,F-150 Lightning,Standard Pickup Trucks 4WD,Truck,All-Wheel Drive,False,300,66,73,60,50.7071,1150
+47824,2024,Ford,Mustang Mach-E AWD,Mustang Mach-E,Small Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,False,230,91,95,88,36.9214,850
+47825,2024,Ford,Mustang Mach-E AWD Extended,Mustang Mach-E,Small Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,False,300,99,103,94,34.1929,750
+47826,2024,Ford,Mustang Mach-E GT,Mustang Mach-E,Small Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,False,280,90,95,85,37.3571,850
+47822,2024,Ford,Mustang Mach-E RWD,Mustang Mach-E,Small Sport Utility Vehicle 2WD,SUV/Van,Rear-Wheel Drive,False,250,102,106,98,32.9357,750
+47823,2024,Ford,Mustang Mach-E RWD Extended,Mustang Mach-E,Small Sport Utility Vehicle 2WD,SUV/Van,Rear-Wheel Drive,False,320,106,111,100,31.8286,700
+47827,2024,Ford,Mustang Mach-E Rally,Mustang Mach-E,Small Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,False,265,86,90,81,39.3571,900
+46951,2024,GMC,Hummer EV Pickup,Hummer EV,Standard Pickup Trucks 4WD,Truck,All-Wheel Drive,False,314,53,59,48,63.4112,1450
+48787,2024,GMC,Hummer EV Pickup 2M20,Hummer EV,Standard Pickup Trucks 4WD,Truck,All-Wheel Drive,False,311,52,58,46,65.0,1450
+46952,2024,GMC,Hummer EV Pickup MT Tires,Hummer EV,Standard Pickup Trucks 4WD,Truck,All-Wheel Drive,False,298,50,55,45,63.0286,1400
+48788,2024,GMC,Hummer EV Pickup MT Tires 2M20,Hummer EV,Standard Pickup Trucks 4WD,Truck,All-Wheel Drive,False,279,47,51,43,71.7483,1600
+46953,2024,GMC,Hummer EV SUV,Hummer EV,Standard Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,False,314,53,59,48,63.4112,1450
+48789,2024,GMC,Hummer EV SUV 2M20,Hummer EV,Standard Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,False,303,51,56,46,65.9777,1500
+46954,2024,GMC,Hummer EV SUV MT Tires,Hummer EV,Standard Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,False,298,50,55,45,63.0286,1400
+48790,2024,GMC,Hummer EV SUV MT Tires 2M20,Hummer EV,Standard Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,False,279,47,51,43,71.7483,1600
+47447,2024,Genesis,Electrified G80,G80,Midsize Cars,Car,All-Wheel Drive,False,282,97,105,89,35.0,800
+46947,2024,Genesis,Electrified GV70,GV70,Small Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,False,236,91,98,83,37.1566,850
+46948,2024,Genesis,GV60 Advanced (19 inch Wheels),GV60,Small Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,False,264,100,110,90,34.0,750
+46949,2024,Genesis,GV60 Advanced (20 inch Wheels),GV60,Small Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,False,248,95,103,86,35.4988,800
+46950,2024,Genesis,GV60 PERFORMANCE,GV60,Small Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,False,235,90,97,82,37.0,850
+47448,2024,Genesis,GV60 Standard,GV60,Small Sport Utility Vehicle 2WD,SUV/Van,Rear-Wheel Drive,False,294,112,125,99,30.0,700
+47829,2024,Honda,Prologue AWD Elite,Prologue,Standard Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,False,273,92,99,84,36.7604,850
+47830,2024,Honda,Prologue AWD Touring,Prologue,Standard Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,False,281,95,101,88,35.5276,800
+47828,2024,Honda,Prologue FWD,Prologue,Standard Sport Utility Vehicle 2WD,SUV/Van,Front-Wheel Drive,False,296,99,107,91,33.9679,750
+46962,2024,Hyundai,Ioniq 5 Long range AWD,Ioniq 5,Small Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,False,260,99,110,88,34.0206,750
+46960,2024,Hyundai,Ioniq 5 Long range RWD,Ioniq 5,Small Sport Utility Vehicle 2WD,SUV/Van,Rear-Wheel Drive,False,303,114,132,98,30.0,700
+46961,2024,Hyundai,Ioniq 5 Standard range RWD,Ioniq 5,Small Sport Utility Vehicle 2WD,SUV/Van,Rear-Wheel Drive,False,220,110,127,94,31.0,700
+46955,2024,Hyundai,Ioniq 6 Long range AWD (18 inch Wheels),Ioniq 6,Midsize Cars,Car,All-Wheel Drive,False,316,121,130,111,27.2272,600
+46956,2024,Hyundai,Ioniq 6 Long range AWD (20 inch Wheels),Ioniq 6,Midsize Cars,Car,All-Wheel Drive,False,270,103,111,94,33.0,750
+46957,2024,Hyundai,Ioniq 6 Long range RWD (18 inch Wheels),Ioniq 6,Midsize Cars,Car,Rear-Wheel Drive,False,361,140,153,127,24.0,550
+46958,2024,Hyundai,Ioniq 6 Long range RWD (20 inch Wheels),Ioniq 6,Midsize Cars,Car,Rear-Wheel Drive,False,305,117,129,105,29.0,650
+46959,2024,Hyundai,Ioniq 6 Standard Range RWD,Ioniq 6,Midsize Cars,Car,Rear-Wheel Drive,False,240,135,151,120,25.0,550
+47449,2024,Hyundai,Kona Electric Long Range,Kona,Small Sport Utility Vehicle 2WD,SUV/Van,Front-Wheel Drive,False,261,116,129,103,29.0825,650
+47831,2024,Hyundai,Kona Electric Standard Range,Kona,Small Sport Utility Vehicle 2WD,SUV/Van,Front-Wheel Drive,False,200,118,131,105,28.5326,650
+46963,2024,Jaguar,I-Pace EV400 (20 inch tires),I-Pace,Small Sport Utility Vehicle 4WD,SUV/Van,4-Wheel Drive,False,246,85,89,82,39.4505,900
+46964,2024,Jaguar,I-Pace EV400 (22 inch tires),I-Pace,Small Sport Utility Vehicle 4WD,SUV/Van,4-Wheel Drive,False,217,76,79,72,44.6407,1000
+48791,2024,Jeep,Wagoneer S AWD (Falken tire),Wagoneer,Standard Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,False,303,97,104,90,34.6289,800
+48792,2024,Jeep,Wagoneer S AWD (Pirelli tire),Wagoneer,Standard Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,False,270,87,93,81,39.0,900
+46968,2024,Kia,EV6 AWD GT,EV6,Small Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,False,218,83,88,77,41.0,900
+46969,2024,Kia,EV6 Long Range AWD (19 inch Wheels),EV6,Small Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,False,282,109,120,98,31.0595,700
+46970,2024,Kia,EV6 Long Range AWD (20 inch Wheels),EV6,Small Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,False,252,96,106,86,35.0,800
+46965,2024,Kia,EV6 Long Range RWD,EV6,Small Sport Utility Vehicle 2WD,SUV/Van,Rear-Wheel Drive,False,310,117,134,101,29.0,650
+46966,2024,Kia,EV6 Standard Range RWD,EV6,Small Sport Utility Vehicle 2WD,SUV/Van,Rear-Wheel Drive,False,232,117,136,100,29.0,650
+47452,2024,Kia,EV9 Long Range AWD,EV9,Standard Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,False,280,83,91,75,41.0,900
+47453,2024,Kia,EV9 Long Range AWD GT-Line,EV9,Standard Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,False,270,80,88,72,42.0,950
+47450,2024,Kia,EV9 Long Range RWD,EV9,Standard Sport Utility Vehicle 2WD,SUV/Van,Rear-Wheel Drive,False,304,89,100,78,38.0,850
+47451,2024,Kia,EV9 Standard Range RWD,EV9,Standard Sport Utility Vehicle 2WD,SUV/Van,Rear-Wheel Drive,False,230,88,99,77,38.0,850
+46967,2024,Kia,Niro Electric,Niro,Small Sport Utility Vehicle 2WD,SUV/Van,Front-Wheel Drive,False,253,113,126,101,29.0,650
+47832,2024,Lexus,RZ 300e (18 inch wheels),RZ,Small Sport Utility Vehicle 2WD,SUV/Van,Front-Wheel Drive,False,266,125,137,112,27.0,600
+47833,2024,Lexus,RZ 300e (20 inch wheels),RZ,Small Sport Utility Vehicle 2WD,SUV/Van,Front-Wheel Drive,False,224,105,114,96,31.4874,700
+47834,2024,Lexus,RZ 450e AWD (18 inch wheels),RZ,Small Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,False,220,107,115,98,31.1421,700
+47835,2024,Lexus,RZ 450e AWD (20 inch wheels),RZ,Small Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,False,196,95,102,87,36.0,800
+47837,2024,Lucid,Air G Touring XR AWD with 20 inch wheels,Air,Large Cars,Car,All-Wheel Drive,False,485,121,123,119,27.8516,650
+47838,2024,Lucid,Air G Touring XR AWD with 21 inch wheels,Air,Large Cars,Car,All-Wheel Drive,False,450,113,115,111,29.7946,650
+47836,2024,Lucid,Air G Touring XR AWD with19 inch wheels,Air,Large Cars,Car,All-Wheel Drive,False,516,129,130,128,26.1381,600
+47454,2024,Lucid,Air Pure RWD with 19 inch wheels,Air,Large Cars,Car,Rear-Wheel Drive,False,419,137,140,134,24.5788,550
+47455,2024,Lucid,Air Pure RWD with 20 inch wheels,Air,Large Cars,Car,Rear-Wheel Drive,False,394,130,134,126,25.9281,600
+47456,2024,Lucid,Air Sapphire AWD,Air,Large Cars,Car,All-Wheel Drive,False,427,105,108,101,32.1321,700
+47839,2024,Lucid,Air Touring AWD with 19 inch wheels,Air,Large Cars,Car,All-Wheel Drive,False,411,133,135,131,25.3039,550
+47840,2024,Lucid,Air Touring AWD with 20 inch wheels,Air,Large Cars,Car,All-Wheel Drive,False,382,123,125,120,27.4478,600
+47841,2024,Lucid,Air Touring AWD with 21inch wheels,Air,Large Cars,Car,All-Wheel Drive,False,365,118,121,114,28.6247,650
+46972,2024,MINI,Cooper SE Hardtop 2 door,Cooper,Subcompact Cars,Car,Front-Wheel Drive,False,114,110,119,100,30.714,700
+47842,2024,Maserati,Grancabrio Folgore,Grancabrio,Subcompact Cars,Car,All-Wheel Drive,False,233,82,84,80,41.2032,950
+47843,2024,Maserati,Granturismo Folgore,Granturismo,Subcompact Cars,Car,All-Wheel Drive,False,242,87,90,85,38.5322,850
+47457,2024,Mercedes-Benz,AMG EQE 4matic Plus,EQE,Midsize Cars,Car,All-Wheel Drive,False,230,73,73,74,46.0,1050
+46971,2024,Mercedes-Benz,AMG EQE 4matic Plus (SUV),EQE,Standard Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,False,235,74,77,71,46.0,1050
+47461,2024,Mercedes-Benz,AMG EQS 4matic Plus,EQS,Large Cars,Car,All-Wheel Drive,False,305,82,79,85,41.0,900
+47844,2024,Mercedes-Benz,EQB 250 Plus,EQB,Small Sport Utility Vehicle 2WD,SUV/Van,Front-Wheel Drive,False,251,107,114,100,31.4691,700
+48472,2024,Mercedes-Benz,EQB 300 4matic,EQB,Small Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,False,205,87,89,85,38.6807,850
+47845,2024,Mercedes-Benz,EQB 350 4matic,EQB,Small Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,False,207,87,89,85,38.7794,850
+47458,2024,Mercedes-Benz,EQE 350 4matic,EQE,Midsize Cars,Car,All-Wheel Drive,False,280,90,86,96,37.0,850
+47848,2024,Mercedes-Benz,EQE 350 4matic (SUV),EQE,Standard Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,False,265,85,88,82,40.0,900
+47459,2024,Mercedes-Benz,EQE 350 Plus,EQE,Midsize Cars,Car,Rear-Wheel Drive,False,298,96,98,94,34.6491,800
+47846,2024,Mercedes-Benz,EQE 350 Plus (SUV),EQE,Standard Sport Utility Vehicle 2WD,SUV/Van,Rear-Wheel Drive,False,307,94,99,88,35.7183,800
+47460,2024,Mercedes-Benz,EQE 500 4matic,EQE,Midsize Cars,Car,All-Wheel Drive,False,298,96,98,94,34.6491,800
+47849,2024,Mercedes-Benz,EQE 500 4matic (SUV),EQE,Standard Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,False,282,86,88,83,38.5738,850
+47462,2024,Mercedes-Benz,EQS 450 4matic,EQS,Large Cars,Car,All-Wheel Drive,False,345,95,93,98,35.1346,800
+47850,2024,Mercedes-Benz,EQS 450 4matic (SUV),EQS,Standard Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,False,330,83,84,82,41.0,900
+47463,2024,Mercedes-Benz,EQS 450 Plus,EQS,Large Cars,Car,Rear-Wheel Drive,False,352,96,95,98,35.0,800
+47847,2024,Mercedes-Benz,EQS 450 Plus (SUV),EQS,Standard Sport Utility Vehicle 2WD,SUV/Van,Rear-Wheel Drive,False,339,86,88,83,38.5572,850
+47464,2024,Mercedes-Benz,EQS 580 4matic,EQS,Large Cars,Car,All-Wheel Drive,False,345,96,95,98,34.8968,800
+47851,2024,Mercedes-Benz,EQS 580 4matic (SUV),EQS,Standard Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,False,330,83,85,81,41.0,900
+47465,2024,Mercedes-Benz,EQS 680 4matic Maybach (SUV),EQS,Standard Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,False,280,76,75,77,44.0,1000
+47852,2024,Mercedes-Benz,EQS 680 4matic Maybach (SUV),EQS,Standard Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,False,321,81,81,81,42.0,950
+47854,2024,Nissan,ARIYA ENGAGE FWD 63kWh,ARIYA,Small Station Wagons,Car,Front-Wheel Drive,False,216,101,109,94,33.2574,750
+47853,2024,Nissan,ARIYA ENGAGE e-4ORCE 63kWh,ARIYA,Small Station Wagons,Car,All-Wheel Drive,False,205,95,101,89,35.2939,800
+47855,2024,Nissan,ARIYA ENGAGE+/EVOLVE+ e-4ORCE 87kWh,ARIYA,Small Station Wagons,Car,All-Wheel Drive,False,272,92,97,86,36.6389,800
+47856,2024,Nissan,ARIYA EVOLVE+/EMPOWER+ FWD 87kWh,ARIYA,Small Station Wagons,Car,Front-Wheel Drive,False,289,98,105,91,34.3726,750
+47857,2024,Nissan,ARIYA PLATINUM+ e-4ORCE 87kWh 19in. Wheels,ARIYA,Small Station Wagons,Car,All-Wheel Drive,False,267,90,93,87,37.3979,850
+47858,2024,Nissan,ARIYA PLATINUM+ e-4ORCE 87kWh 20in. Wheels,ARIYA,Small Station Wagons,Car,All-Wheel Drive,False,257,87,89,84,38.8396,850
+47859,2024,Nissan,ARIYA VENTURE Plus FWD 87kWh,ARIYA,Small Station Wagons,Car,Front-Wheel Drive,False,304,103,111,95,32.7108,750
+46973,2024,Nissan,LEAF,LEAF,Midsize Cars,Car,Front-Wheel Drive,False,149,111,123,99,30.4264,700
+46974,2024,Nissan,LEAF SV,LEAF,Midsize Cars,Car,Front-Wheel Drive,False,212,109,121,98,30.7824,700
+46975,2024,Polestar,2 Dual Motor (19 Inch Wheels),2,Midsize Cars,Car,All-Wheel Drive,False,276,106,112,100,31.7153,700
+46976,2024,Polestar,2 Dual Motor (20 Inch Wheels),2,Midsize Cars,Car,All-Wheel Drive,False,266,102,108,96,33.0,750
+46977,2024,Polestar,2 Dual Motor Performance Pack,2,Midsize Cars,Car,All-Wheel Drive,False,247,95,100,90,35.0,800
+46978,2024,Polestar,2 Single Motor (19 Inch Wheels),2,Midsize Cars,Car,Rear-Wheel Drive,False,320,115,124,106,29.2238,650
+46979,2024,Polestar,2 Single Motor (20 Inch Wheels),2,Midsize Cars,Car,Rear-Wheel Drive,False,307,111,119,102,30.0,700
+48793,2024,Porsche,Macan 4 Electric,Macan,Small Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,False,308,98,107,89,34.4628,800
+48794,2024,Porsche,Macan Turbo Electric,Macan,Small Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,False,288,91,99,84,36.9137,850
+47474,2024,Porsche,Taycan 4 Cross Turismo,Taycan,Midsize Cars,Car,All-Wheel Drive,False,235,80,80,80,42.0106,950
+47860,2024,Porsche,Taycan 4S Cross Turismo,Taycan,Midsize Cars,Car,All-Wheel Drive,False,230,78,78,78,42.7868,950
+47467,2024,Porsche,Taycan 4S Performance Battery,Taycan,Compact Cars,Car,All-Wheel Drive,False,206,82,82,82,41.0,900
+47466,2024,Porsche,Taycan 4S Performance Battery Plus,Taycan,Compact Cars,Car,All-Wheel Drive,False,235,80,79,81,42.2815,950
+47468,2024,Porsche,Taycan GTS,Taycan,Compact Cars,Car,All-Wheel Drive,False,246,83,83,82,40.6946,900
+47469,2024,Porsche,Taycan GTS Sport Turismo,Taycan,Compact Cars,Car,All-Wheel Drive,False,233,80,80,80,42.0951,950
+47471,2024,Porsche,Taycan Performance Battery,Taycan,Compact Cars,Car,Rear-Wheel Drive,False,208,83,79,88,40.6731,900
+47470,2024,Porsche,Taycan Performance Battery Plus,Taycan,Compact Cars,Car,Rear-Wheel Drive,False,242,82,78,88,41.1859,950
+47472,2024,Porsche,Taycan Turbo,Taycan,Compact Cars,Car,All-Wheel Drive,False,238,81,81,80,41.8137,950
+47475,2024,Porsche,Taycan Turbo Cross Turismo,Taycan,Midsize Cars,Car,All-Wheel Drive,False,233,79,80,78,43.0,950
+47473,2024,Porsche,Taycan Turbo S,Taycan,Compact Cars,Car,All-Wheel Drive,False,222,75,76,74,44.5214,1000
+47476,2024,Porsche,Taycan Turbo S Cross Turismo,Taycan,Midsize Cars,Car,All-Wheel Drive,False,222,75,76,74,44.5214,1000
+47890,2024,Rivian,R1S AT Performance Dual Standard Plus (20in),R1S,Standard Sport Utility Vehicle 4WD,SUV/Van,Part-time 4-Wheel Drive,False,277,65,68,62,51.6452,1150
+47885,2024,Rivian,R1S All-Terrain Dual Large (20in),R1S,Standard Sport Utility Vehicle 4WD,SUV/Van,Part-time 4-Wheel Drive,False,307,68,72,64,49.2406,1100
+47886,2024,Rivian,R1S All-Terrain Dual Max (20in),R1S,Standard Sport Utility Vehicle 4WD,SUV/Van,Part-time 4-Wheel Drive,False,355,73,78,67,46.124,1050
+47887,2024,Rivian,R1S All-Terrain Dual Standard Plus (20in),R1S,Standard Sport Utility Vehicle 4WD,SUV/Van,Part-time 4-Wheel Drive,False,277,65,68,62,51.6452,1150
+47888,2024,Rivian,R1S All-Terrain Performance Dual Large (20in),R1S,Standard Sport Utility Vehicle 4WD,SUV/Van,Part-time 4-Wheel Drive,False,307,68,72,64,49.2406,1100
+47889,2024,Rivian,R1S All-Terrain Performance Dual Max (20in),R1S,Standard Sport Utility Vehicle 4WD,SUV/Van,Part-time 4-Wheel Drive,False,355,73,78,67,46.124,1050
+47477,2024,Rivian,R1S All-Terrain Quad Large (20 inch),R1S,Standard Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,False,274,63,65,60,53.6978,1200
+47891,2024,Rivian,R1S Dual Large (21in),R1S,Standard Sport Utility Vehicle 4WD,SUV/Van,Part-time 4-Wheel Drive,False,352,78,82,74,43.2259,950
+47892,2024,Rivian,R1S Dual Large (22in),R1S,Standard Sport Utility Vehicle 4WD,SUV/Van,Part-time 4-Wheel Drive,False,341,75,80,71,44.7406,1000
+47893,2024,Rivian,R1S Dual Max (21in),R1S,Standard Sport Utility Vehicle 4WD,SUV/Van,Part-time 4-Wheel Drive,False,400,82,89,76,40.8697,900
+47894,2024,Rivian,R1S Dual Max (22in),R1S,Standard Sport Utility Vehicle 4WD,SUV/Van,Part-time 4-Wheel Drive,False,380,78,84,72,43.3111,950
+47895,2024,Rivian,R1S Dual Standard (21in),R1S,Standard Sport Utility Vehicle 4WD,SUV/Van,Part-time 4-Wheel Drive,False,270,75,78,71,45.2041,1000
+47896,2024,Rivian,R1S Dual Standard (22in),R1S,Standard Sport Utility Vehicle 4WD,SUV/Van,Part-time 4-Wheel Drive,False,255,70,74,66,48.031,1100
+47897,2024,Rivian,R1S Dual Standard Plus (21in),R1S,Standard Sport Utility Vehicle 4WD,SUV/Van,Part-time 4-Wheel Drive,False,315,77,80,74,43.8057,1000
+47898,2024,Rivian,R1S Dual Standard Plus (22in),R1S,Standard Sport Utility Vehicle 4WD,SUV/Van,Part-time 4-Wheel Drive,False,300,72,76,68,46.7443,1050
+47899,2024,Rivian,R1S Performance Dual Large (21in),R1S,Standard Sport Utility Vehicle 4WD,SUV/Van,Part-time 4-Wheel Drive,False,352,78,82,74,43.2259,950
+47900,2024,Rivian,R1S Performance Dual Large (22in),R1S,Standard Sport Utility Vehicle 4WD,SUV/Van,Part-time 4-Wheel Drive,False,341,75,80,71,44.7406,1000
+47901,2024,Rivian,R1S Performance Dual Max (21in),R1S,Standard Sport Utility Vehicle 4WD,SUV/Van,Part-time 4-Wheel Drive,False,400,82,89,76,40.8697,900
+47902,2024,Rivian,R1S Performance Dual Max (22in),R1S,Standard Sport Utility Vehicle 4WD,SUV/Van,Part-time 4-Wheel Drive,False,380,78,84,72,43.3111,950
+47903,2024,Rivian,R1S Performance Dual Standard (22in),R1S,Standard Sport Utility Vehicle 4WD,SUV/Van,Part-time 4-Wheel Drive,False,300,72,76,68,46.7443,1050
+47904,2024,Rivian,R1S Performance Dual Standard Plus (21in),R1S,Standard Sport Utility Vehicle 4WD,SUV/Van,Part-time 4-Wheel Drive,False,315,77,80,74,43.8057,1000
+47905,2024,Rivian,R1S Quad Large (20in),R1S,Standard Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,False,289,64,69,60,52.3772,1200
+47906,2024,Rivian,R1S Quad Large (21in),R1S,Standard Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,False,321,71,75,66,47.3963,1050
+47907,2024,Rivian,R1S Quad Large (22in),R1S,Standard Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,False,303,68,73,63,49.3574,1100
+47867,2024,Rivian,R1T AT Performance Dual Standard Plus (20in),R1T,Standard Pickup Trucks 4WD,Truck,Part-time 4-Wheel Drive,False,277,65,68,62,51.6452,1150
+47861,2024,Rivian,R1T All-Terrain Dual Large (20in),R1T,Standard Pickup Trucks 4WD,Truck,Part-time 4-Wheel Drive,False,307,68,72,64,49.2406,1100
+47862,2024,Rivian,R1T All-Terrain Dual Max (20in),R1T,Standard Pickup Trucks 4WD,Truck,Part-time 4-Wheel Drive,False,355,73,78,67,46.124,1050
+47863,2024,Rivian,R1T All-Terrain Dual Standard Plus (20in),R1T,Standard Pickup Trucks 4WD,Truck,Part-time 4-Wheel Drive,False,277,65,68,62,51.6452,1150
+47864,2024,Rivian,R1T All-Terrain Performance Dual Large (20in),R1T,Standard Pickup Trucks 4WD,Truck,Part-time 4-Wheel Drive,False,307,68,72,64,49.2406,1100
+47865,2024,Rivian,R1T All-Terrain Performance Dual Max (20in),R1T,Standard Pickup Trucks 4WD,Truck,Part-time 4-Wheel Drive,False,355,73,78,67,46.124,1050
+47866,2024,Rivian,R1T All-Terrain Quad Large (20in),R1T,Standard Pickup Trucks 4WD,Truck,All-Wheel Drive,False,274,63,65,60,53.6978,1200
+47868,2024,Rivian,R1T Dual Large (21in),R1T,Standard Pickup Trucks 4WD,Truck,Part-time 4-Wheel Drive,False,352,78,82,74,43.2259,950
+47869,2024,Rivian,R1T Dual Large (22in),R1T,Standard Pickup Trucks 4WD,Truck,Part-time 4-Wheel Drive,False,341,76,80,71,44.478,1000
+47870,2024,Rivian,R1T Dual Max (21in),R1T,Standard Pickup Trucks 4WD,Truck,Part-time 4-Wheel Drive,False,410,84,91,77,39.9444,900
+47871,2024,Rivian,R1T Dual Max (22in),R1T,Standard Pickup Trucks 4WD,Truck,Part-time 4-Wheel Drive,False,380,78,84,72,43.3111,950
+47872,2024,Rivian,R1T Dual Standard (21in),R1T,Standard Pickup Trucks 4WD,Truck,Part-time 4-Wheel Drive,False,270,75,78,71,45.2041,1000
+47873,2024,Rivian,R1T Dual Standard (22in),R1T,Standard Pickup Trucks 4WD,Truck,Part-time 4-Wheel Drive,False,255,70,74,66,48.031,1100
+47874,2024,Rivian,R1T Dual Standard Plus (21in),R1T,Standard Pickup Trucks 4WD,Truck,Part-time 4-Wheel Drive,False,315,77,80,74,43.8057,1000
+47875,2024,Rivian,R1T Dual Standard Plus (22in),R1T,Standard Pickup Trucks 4WD,Truck,Part-time 4-Wheel Drive,False,300,72,76,68,46.7443,1050
+47876,2024,Rivian,R1T Performance Dual Large (21in),R1T,Standard Pickup Trucks 4WD,Truck,Part-time 4-Wheel Drive,False,352,78,82,74,43.2259,950
+47877,2024,Rivian,R1T Performance Dual Large (22in),R1T,Standard Pickup Trucks 4WD,Truck,Part-time 4-Wheel Drive,False,341,76,80,71,44.478,1000
+47878,2024,Rivian,R1T Performance Dual Max (21in),R1T,Standard Pickup Trucks 4WD,Truck,Part-time 4-Wheel Drive,False,410,84,91,77,39.9444,900
+47879,2024,Rivian,R1T Performance Dual Max (22in),R1T,Standard Pickup Trucks 4WD,Truck,Part-time 4-Wheel Drive,False,380,78,84,72,43.3111,950
+47880,2024,Rivian,R1T Performance Dual Standard Plus (21in),R1T,Standard Pickup Trucks 4WD,Truck,Part-time 4-Wheel Drive,False,315,77,80,74,43.8057,1000
+47881,2024,Rivian,R1T Performance Dual Standard Plus (22in),R1T,Standard Pickup Trucks 4WD,Truck,Part-time 4-Wheel Drive,False,300,72,76,68,46.7443,1050
+47882,2024,Rivian,R1T Quad Large (20in),R1T,Standard Pickup Trucks 4WD,Truck,All-Wheel Drive,False,289,64,69,60,52.3772,1200
+47883,2024,Rivian,R1T Quad Large (21in),R1T,Standard Pickup Trucks 4WD,Truck,All-Wheel Drive,False,328,73,76,69,46.1441,1050
+47884,2024,Rivian,R1T Quad Large (22in),R1T,Standard Pickup Trucks 4WD,Truck,All-Wheel Drive,False,303,68,73,63,49.3574,1100
+47480,2024,Rolls-Royce,Spectre (22 inch wheels),Spectre,Compact Cars,Car,All-Wheel Drive,False,291,81,77,86,41.475,950
+47481,2024,Rolls-Royce,Spectre (23 inch wheels),Spectre,Compact Cars,Car,All-Wheel Drive,False,266,74,71,79,45.4581,1000
+47478,2024,Rolls-Royce,Spectre Black Badge (22 inch wheels),Spectre,Compact Cars,Car,All-Wheel Drive,False,280,78,74,84,43.1676,950
+47479,2024,Rolls-Royce,Spectre Black Badge (23 inch wheels),Spectre,Compact Cars,Car,All-Wheel Drive,False,264,73,71,77,45.8785,1050
+47482,2024,Subaru,Solterra AWD,Solterra,Small Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,False,227,104,114,94,32.0,700
+47483,2024,Subaru,Solterra Limited/Touring AWD,Solterra,Small Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,False,222,102,111,93,33.0,750
+47908,2024,Tesla,Model 3 Long Range AWD,Model 3,Midsize Cars,Car,All-Wheel Drive,True,342,130,137,124,25.8361,600
+48473,2024,Tesla,Model 3 Long Range AWD-E,Model 3,Midsize Cars,Car,All-Wheel Drive,True,341,128,133,122,26.3757,600
+48795,2024,Tesla,Model 3 Long Range RWD,Model 3,Midsize Cars,Car,Rear-Wheel Drive,True,363,137,145,128,24.6398,550
+48796,2024,Tesla,Model 3 Performance AWD,Model 3,Midsize Cars,Car,All-Wheel Drive,True,303,112,117,107,30.1017,700
+47909,2024,Tesla,Model 3 RWD,Model 3,Midsize Cars,Car,Rear-Wheel Drive,True,272,132,140,125,25.4472,550
+47910,2024,Tesla,Model S,Model S,Large Cars,Car,All-Wheel Drive,True,402,122,127,116,27.7036,600
+47911,2024,Tesla,Model S Plaid (19in wheels),Model S,Large Cars,Car,All-Wheel Drive,True,359,107,111,103,31.4651,700
+47912,2024,Tesla,Model S Plaid (21in wheels),Model S,Large Cars,Car,All-Wheel Drive,True,320,96,100,91,35.2387,800
+47915,2024,Tesla,Model X,Model X,Standard Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,True,335,100,104,96,33.6127,750
+47916,2024,Tesla,Model X Plaid (20in wheels),Model X,Standard Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,True,326,98,102,92,34.5286,800
+47917,2024,Tesla,Model X Plaid (22in wheels),Model X,Standard Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,True,300,90,94,86,37.2621,850
+47913,2024,Tesla,Model Y Long Range AWD,Model Y,Small Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,True,310,117,122,112,28.6981,650
+48474,2024,Tesla,Model Y Long Range AWD-I,Model Y,Small Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,True,308,118,123,112,28.6357,650
+48475,2024,Tesla,Model Y Long Range RWD,Model Y,Small Sport Utility Vehicle 2WD,SUV/Van,Rear-Wheel Drive,True,320,120,128,112,28.0611,650
+47914,2024,Tesla,Model Y Performance AWD,Model Y,Small Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,True,279,105,111,98,32.2142,700
+48476,2024,Tesla,Model Y RWD,Model Y,Small Sport Utility Vehicle 2WD,SUV/Van,Rear-Wheel Drive,True,260,120,128,112,28.0056,650
+47918,2024,Toyota,bZ4X,bZ4X,Small Sport Utility Vehicle 2WD,SUV/Van,Front-Wheel Drive,False,252,119,131,107,28.317,650
+47920,2024,Toyota,bZ4X AWD,bZ4X,Small Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,False,228,104,114,94,32.0,700
+47919,2024,Toyota,bZ4X Limited,bZ4X,Small Sport Utility Vehicle 2WD,SUV/Van,Front-Wheel Drive,False,236,112,121,102,30.1384,700
+47921,2024,Toyota,bZ4X Limited AWD,bZ4X,Small Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,False,222,102,112,92,33.0,750
+47487,2024,Vinfast,VF 9 Eco,VF 9,Special Purpose Vehicle 4WD,SUV/Van,All-Wheel Drive,False,330,75,79,71,44.8914,1000
+47488,2024,Vinfast,VF 9 Plus,VF 9,Special Purpose Vehicle 4WD,SUV/Van,All-Wheel Drive,False,291,69,71,66,49.0809,1100
+47922,2024,Volkswagen,ID.4,ID.4,Small Sport Utility Vehicle 2WD,SUV/Van,Rear-Wheel Drive,False,206,107,115,98,31.5624,700
+47485,2024,Volkswagen,ID.4 AWD Pro,ID.4,Small Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,False,263,102,108,96,32.9685,750
+47486,2024,Volkswagen,ID.4 AWD Pro S,ID.4,Small Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,False,263,102,108,96,32.9685,750
+47484,2024,Volkswagen,ID.4 Pro,ID.4,Small Sport Utility Vehicle 2WD,SUV/Van,Rear-Wheel Drive,False,291,113,122,104,29.783,650
+47923,2024,Volkswagen,ID.4 Pro S,ID.4,Small Sport Utility Vehicle 2WD,SUV/Van,Rear-Wheel Drive,False,291,113,122,104,29.783,650
+47924,2024,Volkswagen,ID.4 S,ID.4,Small Sport Utility Vehicle 2WD,SUV/Van,Rear-Wheel Drive,False,206,107,115,98,31.5624,700
+46980,2024,Volvo,C40 Recharge,C40,Small Sport Utility Vehicle 2WD,SUV/Van,Rear-Wheel Drive,False,297,107,118,96,31.4965,700
+46982,2024,Volvo,C40 Recharge twin,C40,Small Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,False,257,99,106,91,34.169,750
+46981,2024,Volvo,XC40 Recharge,XC40,Small Sport Utility Vehicle 2WD,SUV/Van,Rear-Wheel Drive,False,293,106,118,95,31.6937,700
+46983,2024,Volvo,XC40 Recharge twin,XC40,Small Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,False,254,98,106,90,34.4839,800
+48296,2025,Audi,Q4 45 e-tron,Q4 e-tron,Standard Sport Utility Vehicle 2WD,SUV/Van,Rear-Wheel Drive,False,288,115,125,104,29.4031,650
+48681,2025,Audi,Q4 55 e-tron quattro,Q4 e-tron,Standard Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,False,258,100,107,92,33.7331,750
+48682,2025,Audi,Q4 Sportback 55 e-tron quattro,Q4 e-tron,Standard Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,False,258,100,107,92,33.7331,750
+48686,2025,Audi,Q6 Sportback e-tron quattro (19 inch wheels),Q6 e-tron,Standard Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,False,319,103,109,97,32.6976,750
+48687,2025,Audi,Q6 Sportback e-tron quattro (20 inch wheels),Q6 e-tron,Standard Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,False,305,98,104,92,34.2764,750
+48683,2025,Audi,Q6 e-tron (19 inch wheels),Q6 e-tron,Standard Sport Utility Vehicle 2WD,SUV/Van,Rear-Wheel Drive,False,310,100,106,93,33.7501,750
+48684,2025,Audi,Q6 e-tron (20 inch wheels),Q6 e-tron,Standard Sport Utility Vehicle 2WD,SUV/Van,Rear-Wheel Drive,False,298,96,103,88,35.2131,800
+48297,2025,Audi,Q6 e-tron quattro (19 inch wheels),Q6 e-tron,Standard Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,False,307,99,105,93,34.0414,750
+48298,2025,Audi,Q6 e-tron quattro (20 inch wheels),Q6 e-tron,Standard Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,False,295,95,102,89,35.3024,800
+48685,2025,Audi,Q6 e-tron ultra,Q6 e-tron,Standard Sport Utility Vehicle 2WD,SUV/Van,Rear-Wheel Drive,False,321,104,112,96,32.4863,750
+48301,2025,Audi,Q8 Sportback e-tron quattro (20 inch wheels),Q8 e-tron,Standard Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,False,272,78,77,80,43.1758,950
+48302,2025,Audi,Q8 Sportback e-tron quattro (21 inch wheels),Q8 e-tron,Standard Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,False,254,74,73,75,45.5353,1000
+48299,2025,Audi,Q8 e-tron quattro (20 inch wheels),Q8 e-tron,Standard Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,False,272,78,77,80,43.1758,950
+48300,2025,Audi,Q8 e-tron quattro (21 inch wheels),Q8 e-tron,Standard Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,False,254,74,73,75,45.5353,1000
+48993,2025,Audi,RS e-tron GT Performance,RS e-tron,Subcompact Cars,Car,All-Wheel Drive,False,278,84,85,82,40.1762,900
+48688,2025,Audi,S e-tron GT (20 inch wheels),S e-tron,Subcompact Cars,Car,All-Wheel Drive,False,300,90,91,88,37.6493,850
+48689,2025,Audi,S e-tron GT (21 inch wheels),S e-tron,Subcompact Cars,Car,All-Wheel Drive,False,294,88,89,85,38.5,850
+48690,2025,Audi,SQ6 Sportback e-tron,SQ6 e-tron,Standard Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,False,283,91,97,85,36.8708,850
+48303,2025,Audi,SQ6 e-tron,SQ6 e-tron,Standard Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,False,275,89,96,82,37.8055,850
+48306,2025,Audi,SQ8 Sportback e-tron (20 inch wheels),SQ8 e-tron,Standard Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,False,242,70,68,72,48.1489,1100
+48307,2025,Audi,SQ8 Sportback e-tron (21/22 inch wheels),SQ8 e-tron,Standard Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,False,208,60,59,60,56.2587,1250
+48304,2025,Audi,SQ8 e-tron (20 inch wheels),SQ8 e-tron,Standard Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,False,242,70,68,72,48.1489,1100
+48305,2025,Audi,SQ8 e-tron (21/22 inch wheels),SQ8 e-tron,Standard Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,False,208,60,59,60,56.2587,1250
+48312,2025,BMW,i4 M50 Gran Coupe (19 inch wheels),i4,Compact Cars,Car,All-Wheel Drive,False,267,94,93,96,35.8724,800
+48313,2025,BMW,i4 M50 Gran Coupe (20 inch wheels),i4,Compact Cars,Car,All-Wheel Drive,False,227,80,80,80,42.1631,950
+48308,2025,BMW,i4 eDrive35 Gran Coupe (18 inch Wheels),i4,Compact Cars,Car,Rear-Wheel Drive,False,266,116,117,114,29.1671,650
+48309,2025,BMW,i4 eDrive35 Gran Coupe (19 inch Wheels),i4,Compact Cars,Car,Rear-Wheel Drive,False,244,106,108,104,31.7304,700
+48310,2025,BMW,i4 eDrive40 Gran Coupe (18 inch wheels),i4,Compact Cars,Car,Rear-Wheel Drive,False,318,112,113,111,30.1552,700
+48311,2025,BMW,i4 eDrive40 Gran Coupe (19 inch Wheels),i4,Compact Cars,Car,Rear-Wheel Drive,False,295,104,106,103,32.3112,750
+48314,2025,BMW,i4 xDrive40 Gran Coupe (18 inch Wheels),i4,Compact Cars,Car,All-Wheel Drive,False,287,101,99,103,33.4089,750
+48315,2025,BMW,i4 xDrive40 Gran Coupe (19 inch Wheels),i4,Compact Cars,Car,All-Wheel Drive,False,268,94,93,95,35.9861,800
+48319,2025,BMW,i5 M60 xDrive Sedan (19 inch Wheels),i5,Compact Cars,Car,All-Wheel Drive,False,253,90,89,91,37.5255,850
+48320,2025,BMW,i5 M60 xDrive Sedan (20 inch Wheels),i5,Compact Cars,Car,All-Wheel Drive,False,250,88,88,88,38.2436,850
+48321,2025,BMW,i5 M60 xDrive Sedan (21 inch Wheels),i5,Compact Cars,Car,All-Wheel Drive,False,239,84,83,85,40.1239,900
+48316,2025,BMW,i5 eDrive40 Sedan (19 inch Wheels),i5,Compact Cars,Car,Rear-Wheel Drive,False,295,105,104,105,32.2089,700
+48317,2025,BMW,i5 eDrive40 Sedan (20 inch Wheels),i5,Compact Cars,Car,Rear-Wheel Drive,False,278,99,99,98,34.2082,750
+48318,2025,BMW,i5 eDrive40 Sedan (21 inch Wheels),i5,Compact Cars,Car,Rear-Wheel Drive,False,271,96,97,94,35.2736,800
+48322,2025,BMW,i5 xDrive40 Sedan (19 inch Wheels),i5,Compact Cars,Car,All-Wheel Drive,False,266,93,92,95,36.1443,800
+48323,2025,BMW,i5 xDrive40 Sedan (20 inch Wheels),i5,Compact Cars,Car,All-Wheel Drive,False,262,93,92,94,36.2955,800
+48324,2025,BMW,i5 xDrive40 Sedan (21 inch Wheels),i5,Compact Cars,Car,All-Wheel Drive,False,248,87,86,87,38.8179,850
+48328,2025,BMW,i7 M70 xDrive Sedan (20 inch Wheels),i7,Large Cars,Car,All-Wheel Drive,False,268,75,72,79,44.9556,1000
+48329,2025,BMW,i7 M70 xDrive Sedan (21 inch Wheels),i7,Large Cars,Car,All-Wheel Drive,False,285,79,77,83,42.4501,950
+48325,2025,BMW,i7 eDrive50 Sedan (19 inch Wheels),i7,Large Cars,Car,Rear-Wheel Drive,False,314,88,85,93,38.1958,850
+48326,2025,BMW,i7 eDrive50 Sedan (20 inch Wheels),i7,Large Cars,Car,Rear-Wheel Drive,False,301,85,82,88,39.8738,900
+48327,2025,BMW,i7 eDrive50 Sedan (21 inch Wheels),i7,Large Cars,Car,Rear-Wheel Drive,False,307,87,84,90,38.949,900
+48330,2025,BMW,i7 xDrive60 Sedan (19 inch wheels),i7,Large Cars,Car,All-Wheel Drive,False,311,88,85,91,38.4128,850
+48331,2025,BMW,i7 xDrive60 Sedan (20 inch wheels),i7,Large Cars,Car,All-Wheel Drive,False,296,83,81,85,40.754,900
+48332,2025,BMW,i7 xDrive60 Sedan (21inch wheels),i7,Large Cars,Car,All-Wheel Drive,False,308,87,85,89,38.7685,850
+48333,2025,BMW,iX M60 (21 inch Wheels),iX,Standard Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,False,284,76,75,77,44.3995,1000
+48334,2025,BMW,iX M60 (22 inch Wheels),iX,Standard Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,False,285,77,75,79,43.742,1000
+48335,2025,BMW,iX xDrive40 (20 inch Wheels),iX,Standard Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,False,217,86,87,85,39.2541,900
+48336,2025,BMW,iX xDrive40 (21 inch Wheels),iX,Standard Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,False,211,83,84,81,40.6422,900
+48337,2025,BMW,iX xDrive40 (22 inch Wheels),iX,Standard Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,False,219,87,89,85,38.578,850
+48338,2025,BMW,iX xDrive50 (20 inch wheels),iX,Standard Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,False,309,83,82,84,40.5945,900
+48339,2025,BMW,iX xDrive50 (21 inch wheels),iX,Standard Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,False,303,81,82,81,41.4396,950
+48340,2025,BMW,iX xDrive50 (22 inch wheels),iX,Standard Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,False,302,81,82,81,41.4915,950
+48341,2025,Bugatti Rimac,Nevera,Nevera,Two Seaters,Car,4-Wheel Drive,False,204,53,52,54,63.2681,1400
+49150,2025,Bugatti Rimac,Nevera R,Nevera,Two Seaters,Car,4-Wheel Drive,False,174,51,50,51,66.4549,1500
+49067,2025,Cadillac,CELESTIQ,CELESTIQ,Small Station Wagons,Car,All-Wheel Drive,False,303,81,84,77,41.6988,950
+48691,2025,Cadillac,LYRIQ,LYRIQ,Small Sport Utility Vehicle 2WD,SUV/Van,Rear-Wheel Drive,False,326,92,100,83,36.008,800
+48692,2025,Cadillac,LYRIQ AWD (11 kW Charger),LYRIQ,Small Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,False,319,89,98,80,37.6053,850
+48693,2025,Cadillac,LYRIQ AWD (19 kW Charger),LYRIQ,Small Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,False,303,86,93,77,39.7563,900
+48342,2025,Chevrolet,Blazer EV AWD,Blazer,Small Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,False,283,95,102,87,35.639,800
+49068,2025,Chevrolet,Blazer EV AWD SS,Blazer,Small Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,False,303,85,92,77,39.6711,900
+49069,2025,Chevrolet,Blazer EV FWD,Blazer,Small Sport Utility Vehicle 2WD,SUV/Van,Front-Wheel Drive,False,312,104,114,95,32.2898,750
+49070,2025,Chevrolet,Blazer EV FWD 22 inch tire,Blazer,Small Sport Utility Vehicle 2WD,SUV/Van,Front-Wheel Drive,False,283,95,103,86,35.6443,800
+48694,2025,Chevrolet,Blazer EV RWD,Blazer,Small Sport Utility Vehicle 2WD,SUV/Van,Rear-Wheel Drive,False,334,95,106,85,35.3391,800
+48695,2025,Chevrolet,Equinox EV AWD (11 kW Charger),Equinox,Small Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,False,307,103,112,95,32.6179,750
+48696,2025,Chevrolet,Equinox EV AWD (19 kW Charger),Equinox,Small Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,False,307,96,103,88,35.1701,800
+48697,2025,Chevrolet,Equinox EV FWD,Equinox,Small Sport Utility Vehicle 2WD,SUV/Van,Front-Wheel Drive,False,319,109,117,100,31.2399,700
+48700,2025,Chevrolet,Silverado EV (11 kW Charger),Silverado,Standard Pickup Trucks 4WD,Truck,4-Wheel Drive,False,408,68,74,61,49.9059,1100
+48701,2025,Chevrolet,Silverado EV (19 kW Charger),Silverado,Standard Pickup Trucks 4WD,Truck,4-Wheel Drive,False,390,64,70,59,52.3625,1200
+49071,2025,Chevrolet,Silverado EV 2WT,Silverado,Standard Pickup Trucks 4WD,Truck,4-Wheel Drive,False,282,66,73,60,50.7794,1150
+48699,2025,Chevrolet,Silverado EV 5WT (11 kW Charger),Silverado,Standard Pickup Trucks 4WD,Truck,4-Wheel Drive,False,422,70,77,63,48.3284,1100
+48702,2025,Chevrolet,Silverado EV 5WT (19 kW Charger),Silverado,Standard Pickup Trucks 4WD,Truck,4-Wheel Drive,False,422,70,77,63,48.3284,1100
+48698,2025,Chevrolet,Silverado EV 8WT,Silverado,Standard Pickup Trucks 4WD,Truck,4-Wheel Drive,False,492,68,74,61,49.881,1100
+49072,2025,Dodge,Charger Daytona R/T AWD 245/55ZR18,Charger,Large Cars,Car,All-Wheel Drive,False,274,87,92,81,35.0,800
+48994,2025,Dodge,Charger Daytona R/T AWD 255/45R20,Charger,Large Cars,Car,All-Wheel Drive,False,308,98,104,91,34.5239,800
+49073,2025,Dodge,Charger Daytona R/T AWD 275/40R20,Charger,Large Cars,Car,All-Wheel Drive,False,268,85,90,79,35.0,800
+49074,2025,Dodge,Charger Daytona R/T AWD 305/35ZR20,Charger,Large Cars,Car,All-Wheel Drive,False,279,88,94,82,35.0,800
+49075,2025,Dodge,Charger Daytona Scat Pack AWD 305/35ZR20,Charger,Large Cars,Car,All-Wheel Drive,False,279,88,94,82,38.0,850
+49076,2025,Dodge,Charger Daytona Scat Pack AWD 325/35ZR20 Rear,Charger,Large Cars,Car,All-Wheel Drive,False,216,70,74,66,43.0,950
+48995,2025,Dodge,Charger Daytona Scat Pack AWD 325/35ZR20 Rear A/S,Charger,Large Cars,Car,All-Wheel Drive,False,241,78,82,73,43.3733,1000
+48703,2025,Fiat,500e,500e,Minicompact Cars,Car,Front-Wheel Drive,False,149,116,127,104,29.1808,650
+48704,2025,Fiat,500e All Season,500e,Minicompact Cars,Car,Front-Wheel Drive,False,141,110,121,100,30.5327,700
+48705,2025,Ford,F-150 Lightning 4WD ER1,F-150 Lightning,Standard Pickup Trucks 4WD,Truck,All-Wheel Drive,False,320,70,78,63,47.9143,1100
+49077,2025,Ford,F-150 Lightning 4WD ER2,F-150 Lightning,Standard Pickup Trucks 4WD,Truck,4-Wheel Drive,False,300,72,79,65,46.9714,1050
+48706,2025,Ford,F-150 Lightning 4WD PRO ER1,F-150 Lightning,Standard Pickup Trucks 4WD,Truck,All-Wheel Drive,False,320,70,78,63,47.9143,1100
+48707,2025,Ford,F-150 Lightning 4WD SR,F-150 Lightning,Standard Pickup Trucks 4WD,Truck,All-Wheel Drive,False,240,68,76,61,49.3643,1100
+48708,2025,Ford,F-150 Lightning Platinum 4WD,F-150 Lightning,Standard Pickup Trucks 4WD,Truck,All-Wheel Drive,False,300,66,73,60,50.7071,1150
+49078,2025,Ford,Mustang Mach-E AWD,Mustang Mach-E,Small Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,False,240,100,104,96,33.6352,750
+49079,2025,Ford,Mustang Mach-E AWD Extended,Mustang Mach-E,Small Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,False,300,104,110,98,32.2577,750
+49080,2025,Ford,Mustang Mach-E GT,Mustang Mach-E,Small Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,False,280,90,95,85,37.3929,850
+49082,2025,Ford,Mustang Mach-E RWD,Mustang Mach-E,Small Sport Utility Vehicle 2WD,SUV/Van,Rear-Wheel Drive,False,260,107,111,103,31.4375,700
+49083,2025,Ford,Mustang Mach-E RWD Extended,Mustang Mach-E,Small Sport Utility Vehicle 2WD,SUV/Van,Rear-Wheel Drive,False,320,110,115,104,30.6701,700
+49081,2025,Ford,Mustang Mach-E Rally,Mustang Mach-E,Small Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,False,265,86,90,81,39.3847,900
+48343,2025,GMC,Hummer EV Pickup 2X,Hummer EV,Standard Pickup Trucks 4WD,Truck,All-Wheel Drive,False,318,53,59,47,63.8996,1450
+48344,2025,GMC,Hummer EV Pickup 3X,Hummer EV,Standard Pickup Trucks 4WD,Truck,All-Wheel Drive,False,312,52,58,46,65.1464,1450
+48345,2025,GMC,Hummer EV Pickup MT Tires 2X,Hummer EV,Standard Pickup Trucks 4WD,Truck,All-Wheel Drive,False,282,47,52,42,71.709,1600
+48346,2025,GMC,Hummer EV Pickup MT Tires 3X,Hummer EV,Standard Pickup Trucks 4WD,Truck,All-Wheel Drive,False,289,48,53,43,70.2768,1600
+48347,2025,GMC,Hummer EV SUV 2X,Hummer EV,Standard Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,False,315,53,59,46,63.935,1450
+48348,2025,GMC,Hummer EV SUV 3X,Hummer EV,Standard Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,False,312,52,58,46,65.1464,1450
+48349,2025,GMC,Hummer EV SUV MT Tires 2X,Hummer EV,Standard Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,False,282,47,52,42,71.709,1600
+48350,2025,GMC,Hummer EV SUV MT Tires 3X,Hummer EV,Standard Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,False,289,48,53,43,70.2768,1600
+48709,2025,GMC,Sierra EV,Sierra,Standard Pickup Trucks 4WD,Truck,4-Wheel Drive,False,390,64,70,59,52.3625,1200
+48351,2025,Genesis,Electrified G80,G80,Midsize Cars,Car,All-Wheel Drive,False,282,97,105,89,35.0,800
+48353,2025,Genesis,Electrified GV70,GV70,Small Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,False,236,91,98,83,37.1566,850
+48356,2025,Genesis,GV60 AWD (19 inch Wheels),GV60,Small Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,False,264,100,110,90,34.0,750
+48354,2025,Genesis,GV60 AWD Advanced (20 inch Wheels),GV60,Small Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,False,248,95,103,86,35.4988,800
+48355,2025,Genesis,GV60 AWD Performance,GV60,Small Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,False,235,90,97,82,36.8341,850
+48352,2025,Genesis,GV60 RWD,GV60,Small Sport Utility Vehicle 2WD,SUV/Van,Rear-Wheel Drive,False,294,112,125,99,30.0,700
+49090,2025,Honda,Prologue AWD Elite,Prologue,Standard Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,False,283,95,104,87,35.2951,800
+49089,2025,Honda,Prologue AWD Touring,Prologue,Standard Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,False,294,99,108,90,33.7777,750
+49091,2025,Honda,Prologue FWD,Prologue,Standard Sport Utility Vehicle 2WD,SUV/Van,Front-Wheel Drive,False,308,104,113,94,32.5465,750
+48710,2025,Hyundai,Ioniq 5 AWD (19 inch Wheels),Ioniq 5,Small Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,False,290,106,116,96,31.6676,700
+48711,2025,Hyundai,Ioniq 5 AWD (20 inch Wheels),Ioniq 5,Small Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,False,269,98,108,88,34.497,800
+48712,2025,Hyundai,Ioniq 5 AWD XRT,Ioniq 5,Small Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,False,259,94,103,85,35.7633,800
+48360,2025,Hyundai,Ioniq 5 N,Ioniq 5,Small Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,False,221,78,84,72,43.0,950
+48713,2025,Hyundai,Ioniq 5 RWD,Ioniq 5,Small Sport Utility Vehicle 2WD,SUV/Van,Rear-Wheel Drive,False,318,114,129,100,30.0,700
+49092,2025,Hyundai,Ioniq 5 Robo taxi,Ioniq 5,Small Sport Utility Vehicle 2WD,SUV/Van,Rear-Wheel Drive,False,168,71,73,69,47.5266,1050
+48714,2025,Hyundai,Ioniq 5 Standard range,Ioniq 5,Small Sport Utility Vehicle 2WD,SUV/Van,Rear-Wheel Drive,False,245,115,131,100,29.0,650
+48361,2025,Hyundai,Ioniq 6 AWD (18 inch Wheels),Ioniq 6,Midsize Cars,Car,All-Wheel Drive,False,316,121,130,111,28.0,650
+48365,2025,Hyundai,Ioniq 6 AWD (20 inch Wheels),Ioniq 6,Midsize Cars,Car,All-Wheel Drive,False,270,103,111,94,32.5202,750
+48362,2025,Hyundai,Ioniq 6 RWD (18 inch Wheels),Ioniq 6,Midsize Cars,Car,Rear-Wheel Drive,False,342,132,144,120,26.0,600
+48363,2025,Hyundai,Ioniq 6 RWD (20 inch Wheels),Ioniq 6,Midsize Cars,Car,Rear-Wheel Drive,False,291,111,123,100,29.7709,650
+48364,2025,Hyundai,Ioniq 6 Standard Range,Ioniq 6,Midsize Cars,Car,Rear-Wheel Drive,False,240,135,151,120,25.0,550
+48357,2025,Hyundai,Kona Electric (17 inch Wheels),Kona,Small Sport Utility Vehicle 2WD,SUV/Van,Front-Wheel Drive,False,261,116,129,103,29.0825,650
+48358,2025,Hyundai,Kona Electric (19 inch Wheels),Kona,Small Sport Utility Vehicle 2WD,SUV/Van,Front-Wheel Drive,False,230,103,113,93,31.0,700
+48359,2025,Hyundai,Kona Electric Standard Range,Kona,Small Sport Utility Vehicle 2WD,SUV/Van,Front-Wheel Drive,False,200,118,131,105,28.5326,650
+49093,2025,Jeep,Wagoneer S AWD (Falken tire),Wagoneer,Standard Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,False,294,93,100,85,36.2004,800
+49151,2025,Jeep,Wagoneer S AWD (Pirelli tire),Wagoneer,Standard Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,False,262,83,90,76,41.0,900
+49094,2025,Kia,EV6 AWD GT,EV6,Small Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,False,231,83,87,79,40.0,900
+49095,2025,Kia,EV6 Long Range AWD (19 inch Wheels),EV6,Small Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,False,295,106,117,95,32.0,700
+49096,2025,Kia,EV6 Long Range AWD (20 inch Wheels),EV6,Small Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,False,270,97,106,89,34.5856,800
+49097,2025,Kia,EV6 Long Range RWD,EV6,Small Sport Utility Vehicle 2WD,SUV/Van,Rear-Wheel Drive,False,319,114,128,101,29.5817,650
+49098,2025,Kia,EV6 Standard Range RWD,EV6,Small Sport Utility Vehicle 2WD,SUV/Van,Rear-Wheel Drive,False,237,115,128,103,29.2248,650
+48368,2025,Kia,EV9 Long Range AWD,EV9,Standard Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,False,280,83,91,75,41.0,900
+48369,2025,Kia,EV9 Long Range AWD GT-Line,EV9,Standard Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,False,270,80,88,72,42.0,950
+48366,2025,Kia,EV9 Long Range RWD,EV9,Standard Sport Utility Vehicle 2WD,SUV/Van,Rear-Wheel Drive,False,304,89,100,78,38.0,850
+48367,2025,Kia,EV9 Standard Range RWD,EV9,Standard Sport Utility Vehicle 2WD,SUV/Van,Rear-Wheel Drive,False,230,88,99,77,38.0,850
+48370,2025,Kia,Niro Electric,Niro,Small Sport Utility Vehicle 2WD,SUV/Van,Front-Wheel Drive,False,253,113,126,101,30.0,700
+49099,2025,Lexus,RZ 300e (18 inch wheels),RZ,Small Sport Utility Vehicle 2WD,SUV/Van,Front-Wheel Drive,False,266,125,137,112,26.7583,600
+49100,2025,Lexus,RZ 300e (20 inch wheels),RZ,Small Sport Utility Vehicle 2WD,SUV/Van,Front-Wheel Drive,False,224,105,114,96,31.0,700
+49101,2025,Lexus,RZ 450e AWD (18 inch wheels),RZ,Small Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,False,220,107,115,98,31.0,700
+49102,2025,Lexus,RZ 450e AWD (20 inch wheels),RZ,Small Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,False,196,95,102,87,35.0,800
+48371,2025,Lucid,Air G Touring XR AWD with 19 inch wheels,Air,Large Cars,Car,All-Wheel Drive,False,512,128,129,126,26.4283,600
+48372,2025,Lucid,Air G Touring XR AWD with 20 inch wheels,Air,Large Cars,Car,All-Wheel Drive,False,480,120,122,117,28.1608,650
+48373,2025,Lucid,Air G Touring XR AWD with 21 inch wheels,Air,Large Cars,Car,All-Wheel Drive,False,446,112,114,109,30.1254,700
+48374,2025,Lucid,Air Pure RWD with 19 inch wheels,Air,Large Cars,Car,Rear-Wheel Drive,False,420,146,149,142,23.141,500
+48375,2025,Lucid,Air Pure RWD with 20 inch wheels,Air,Large Cars,Car,Rear-Wheel Drive,False,372,129,132,125,26.1017,600
+48376,2025,Lucid,Air Sapphire AWD,Air,Large Cars,Car,All-Wheel Drive,False,427,105,108,101,32.1321,700
+48377,2025,Lucid,Air Touring AWD with 19 inch wheels,Air,Large Cars,Car,All-Wheel Drive,False,406,132,133,130,25.5849,600
+48378,2025,Lucid,Air Touring AWD with 20 inch wheels,Air,Large Cars,Car,All-Wheel Drive,False,377,121,124,119,27.7525,600
+48379,2025,Lucid,Air Touring AWD with 21 inch wheels,Air,Large Cars,Car,All-Wheel Drive,False,361,116,119,113,28.9425,650
+49110,2025,Lucid,Gravity GT w/20F21R wheels (2R),Gravity,Standard Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,False,450,108,113,103,31.0845,700
+49111,2025,Lucid,Gravity GT w/20F21R wheels (3R),Gravity,Standard Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,False,437,104,108,100,32.4302,750
+49112,2025,Lucid,Gravity GT w/21F22R wheels (2R),Gravity,Standard Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,False,407,98,102,94,34.3333,750
+49113,2025,Lucid,Gravity GT w/21F22R wheels (3R),Gravity,Standard Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,False,386,92,96,89,36.4512,800
+49114,2025,Lucid,Gravity GT w/22F23R wheels (2R),Gravity,Standard Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,False,407,98,102,94,34.3333,750
+49115,2025,Lucid,Gravity GT w/22F23R wheels (3R),Gravity,Standard Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,False,386,92,96,89,36.4512,800
+48398,2025,MINI,Countryman SE ALL4 (18 inch Wheels),Countryman,Small Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,False,212,96,99,94,34.9904,800
+48399,2025,MINI,Countryman SE ALL4 (19 inch Wheels),Countryman,Small Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,False,204,91,94,88,36.8577,850
+48715,2025,Maserati,Grancabrio Folgore,Grancabrio,Subcompact Cars,Car,All-Wheel Drive,False,229,82,83,81,41.0835,900
+48716,2025,Maserati,Granturismo Folgore,Granturismo,Subcompact Cars,Car,All-Wheel Drive,False,233,83,85,81,40.5097,900
+48380,2025,Maserati,Grecale Folgore (20 inch Wheels),Grecale,Small Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,False,245,75,80,70,44.906,1000
+48381,2025,Maserati,Grecale Folgore (21 inch Wheels),Grecale,Small Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,False,206,62,65,59,54.0273,1200
+48382,2025,Mercedes-Benz,AMG EQE 4matic Plus,EQE,Midsize Cars,Car,All-Wheel Drive,False,220,70,69,71,48.0,1100
+48393,2025,Mercedes-Benz,AMG EQE 4matic Plus (SUV),EQE,Standard Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,False,230,74,76,72,45.5282,1000
+48386,2025,Mercedes-Benz,AMG EQS 4matic Plus,EQS,Large Cars,Car,All-Wheel Drive,False,315,78,76,81,42.8479,950
+49116,2025,Mercedes-Benz,EQB 250 Plus,EQB,Small Sport Utility Vehicle 2WD,SUV/Van,Front-Wheel Drive,False,251,107,114,100,31.4691,700
+49117,2025,Mercedes-Benz,EQB 300 4matic,EQB,Small Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,False,205,87,89,85,38.6807,850
+49118,2025,Mercedes-Benz,EQB 350 4matic,EQB,Small Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,False,207,87,89,85,38.7794,850
+48383,2025,Mercedes-Benz,EQE 350 4matic,EQE,Midsize Cars,Car,All-Wheel Drive,False,267,86,87,85,39.0,900
+48394,2025,Mercedes-Benz,EQE 350 4matic (SUV),EQE,Standard Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,False,253,81,84,78,42.0,950
+48384,2025,Mercedes-Benz,EQE 350 Plus,EQE,Midsize Cars,Car,Rear-Wheel Drive,False,308,94,94,94,36.0,800
+48390,2025,Mercedes-Benz,EQE 350 Plus (SUV),EQE,Midsize Station Wagons,Car,Rear-Wheel Drive,False,302,93,98,87,36.0755,800
+48385,2025,Mercedes-Benz,EQE 500 4matic,EQE,Midsize Cars,Car,All-Wheel Drive,False,266,85,85,84,40.0,900
+48391,2025,Mercedes-Benz,EQE 500 4matic (SUV),EQE,Midsize Station Wagons,Car,All-Wheel Drive,False,264,81,83,78,42.0,950
+48387,2025,Mercedes-Benz,EQS 450 4matic,EQS,Large Cars,Car,All-Wheel Drive,False,367,92,91,93,37.0,850
+48395,2025,Mercedes-Benz,EQS 450 4matic (SUV),EQS,Standard Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,False,312,79,80,78,43.0,950
+48388,2025,Mercedes-Benz,EQS 450 Plus,EQS,Large Cars,Car,Rear-Wheel Drive,False,390,98,98,98,34.0,750
+48392,2025,Mercedes-Benz,EQS 450 Plus (SUV),EQS,Standard Sport Utility Vehicle 2WD,SUV/Van,Rear-Wheel Drive,False,323,82,84,79,41.0,900
+48389,2025,Mercedes-Benz,EQS 580 4matic,EQS,Large Cars,Car,All-Wheel Drive,False,371,93,93,93,36.0,800
+48396,2025,Mercedes-Benz,EQS 580 4matic (SUV),EQS,Standard Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,False,317,80,82,78,42.0,950
+48397,2025,Mercedes-Benz,EQS 680 4matic Maybach (SUV),EQS,Standard Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,False,302,76,76,76,43.559,1000
+48717,2025,Mercedes-Benz,G 580 with EQ Technology,G-Class,Standard Sport Utility Vehicle 4WD,SUV/Van,4-Wheel Drive,False,239,62,68,56,54.0,1200
+48719,2025,Nissan,ARIYA ENGAGE+/EVOLVE+ e-4ORCE 87kWh,ARIYA,Small Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,False,272,92,97,86,36.6389,800
+48720,2025,Nissan,ARIYA EVOLVE+ FWD 87kWh,ARIYA,Small Sport Utility Vehicle 2WD,SUV/Van,Front-Wheel Drive,False,289,98,105,91,34.3726,750
+48721,2025,Nissan,ARIYA FWD 63kWh,ARIYA,Small Sport Utility Vehicle 2WD,SUV/Van,Front-Wheel Drive,False,216,101,109,94,33.2574,750
+48722,2025,Nissan,ARIYA PLATINUM+ e-4ORCE 87kWh 19in. Wheels,ARIYA,Small Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,False,267,90,93,87,37.3979,850
+48723,2025,Nissan,ARIYA PLATINUM+ e-4ORCE 87kWh 20in. Wheels,ARIYA,Small Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,False,257,87,89,84,38.8396,850
+48718,2025,Nissan,ARIYA e-4ORCE 63kWh,ARIYA,Small Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,False,205,95,101,89,35.2939,800
+48400,2025,Nissan,LEAF,LEAF,Midsize Cars,Car,Front-Wheel Drive,False,149,111,123,99,30.4264,700
+48401,2025,Nissan,LEAF SV,LEAF,Midsize Cars,Car,Front-Wheel Drive,False,212,109,121,98,30.7824,700
+48402,2025,Polestar,2 Dual Motor (19 Inch Wheels),2,Midsize Cars,Car,All-Wheel Drive,False,278,101,105,95,33.5166,750
+48403,2025,Polestar,2 Dual Motor (20 Inch Wheels),2,Midsize Cars,Car,All-Wheel Drive,False,268,97,101,92,35.0,800
+48404,2025,Polestar,2 Dual Motor Performance Pack,2,Midsize Cars,Car,All-Wheel Drive,False,254,91,95,87,36.8773,850
+48405,2025,Polestar,2 Single Motor (19 Inch Wheels),2,Midsize Cars,Car,Rear-Wheel Drive,False,314,114,123,104,29.6426,650
+48406,2025,Polestar,2 Single Motor (20 Inch Wheels),2,Midsize Cars,Car,Rear-Wheel Drive,False,300,109,117,101,30.827,700
+48408,2025,Polestar,3 Long Range Dual Motor (20 Inch Wheels),3,Standard Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,False,310,87,91,82,39.0,900
+48409,2025,Polestar,3 Long Range Dual Motor (21 Inch Wheels),3,Standard Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,False,315,88,92,84,38.3624,850
+48410,2025,Polestar,3 Long Range Dual Motor (22 Inch Wheels),3,Standard Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,False,287,80,84,76,42.0,950
+48411,2025,Polestar,3 Long Range Dual Motor Performance Pack,3,Standard Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,False,279,77,81,73,43.7426,1000
+48724,2025,Polestar,3 Long Range Single Motor (20 Inch Wheels),3,Standard Sport Utility Vehicle 2WD,SUV/Van,Rear-Wheel Drive,False,342,94,103,84,36.0134,800
+48725,2025,Polestar,3 Long Range Single Motor (21 Inch Wheels),3,Standard Sport Utility Vehicle 2WD,SUV/Van,Rear-Wheel Drive,False,350,95,105,86,35.3013,800
+48726,2025,Polestar,3 Long Range Single Motor (22 Inch Wheels),3,Standard Sport Utility Vehicle 2WD,SUV/Van,Rear-Wheel Drive,False,333,91,100,82,36.9495,850
+48412,2025,Polestar,4 Long Range Dual Motor,4,Standard Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,False,272,83,86,80,41.0,900
+48407,2025,Polestar,4 Long Range Single Motor,4,Standard Sport Utility Vehicle 2WD,SUV/Van,Rear-Wheel Drive,False,300,90,93,87,37.0,850
+48727,2025,Porsche,Macan 4 Electric,Macan,Small Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,False,308,98,107,89,34.4628,800
+48728,2025,Porsche,Macan 4S Electric,Macan,Small Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,False,288,91,98,83,37.1664,850
+49119,2025,Porsche,Macan Electric,Macan,Small Sport Utility Vehicle 4WD,SUV/Van,Rear-Wheel Drive,False,315,99,108,90,34.0545,750
+48729,2025,Porsche,Macan Turbo Electric,Macan,Small Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,False,288,91,99,84,36.9137,850
+48730,2025,Porsche,Taycan 4 Cross Turismo,Taycan,Midsize Cars,Car,All-Wheel Drive,False,277,81,84,79,41.5097,950
+49120,2025,Porsche,Taycan 4 Perf Battery Plus,Taycan,Compact Cars,Car,All-Wheel Drive,False,294,87,89,85,38.7298,850
+48731,2025,Porsche,Taycan 4S Cross Turismo,Taycan,Midsize Cars,Car,All-Wheel Drive,False,272,80,82,77,42.2417,950
+48732,2025,Porsche,Taycan 4S Perf Battery Plus,Taycan,Compact Cars,Car,All-Wheel Drive,False,295,87,89,85,38.5437,850
+48413,2025,Porsche,Taycan 4S Perf Battery Plus 19 inch Wheels,Taycan,Compact Cars,Car,All-Wheel Drive,False,315,93,94,92,36.2403,800
+48733,2025,Porsche,Taycan 4S Performance Battery,Taycan,Compact Cars,Car,All-Wheel Drive,False,252,88,90,85,38.4498,850
+49121,2025,Porsche,Taycan GTS,Taycan,Compact Cars,Car,All-Wheel Drive,False,293,86,88,85,38.977,900
+49122,2025,Porsche,Taycan GTS Sport Turismo,Taycan,Compact Cars,Car,All-Wheel Drive,False,279,82,84,80,41.0496,900
+48414,2025,Porsche,Taycan Perf Battery Plus,Taycan,Compact Cars,Car,Rear-Wheel Drive,False,318,92,94,90,36.6041,800
+48415,2025,Porsche,Taycan Performance Battery,Taycan,Compact Cars,Car,Rear-Wheel Drive,False,274,91,94,88,37.0713,850
+48734,2025,Porsche,Taycan Turbo,Taycan,Compact Cars,Car,All-Wheel Drive,False,292,86,88,83,39.3432,900
+48735,2025,Porsche,Taycan Turbo 21in Aero-Design wheel (285/35),Taycan,Compact Cars,Car,All-Wheel Drive,False,317,93,94,92,36.188,800
+48736,2025,Porsche,Taycan Turbo Cross Turismo,Taycan,Midsize Cars,Car,All-Wheel Drive,False,265,78,80,76,42.9487,950
+48737,2025,Porsche,Taycan Turbo GT,Taycan,Compact Cars,Car,All-Wheel Drive,False,276,82,86,78,40.8761,900
+48738,2025,Porsche,Taycan Turbo GT with Weissach Package,Taycan,Compact Cars,Car,All-Wheel Drive,False,269,81,85,76,41.7469,950
+48739,2025,Porsche,Taycan Turbo S,Taycan,Compact Cars,Car,All-Wheel Drive,False,266,79,80,78,42.7654,950
+48740,2025,Porsche,Taycan Turbo S 21in Aero-Design wheel (285/35),Taycan,Compact Cars,Car,All-Wheel Drive,False,298,90,90,90,37.5527,850
+48741,2025,Porsche,Taycan Turbo S Cross Turismo,Taycan,Midsize Cars,Car,All-Wheel Drive,False,261,77,79,75,43.6145,1000
+48742,2025,Rivian,R1S All-Terrain Dual Large (20in),R1S,Standard Sport Utility Vehicle 4WD,SUV/Van,4-Wheel Drive,False,289,76,82,70,44.3622,1000
+48428,2025,Rivian,R1S All-Terrain Dual Large Plus (20in),R1S,Standard Sport Utility Vehicle 4WD,SUV/Van,4-Wheel Drive,False,292,72,76,67,46.8874,1050
+48429,2025,Rivian,R1S All-Terrain Dual Max (20in),R1S,Standard Sport Utility Vehicle 4WD,SUV/Van,Part-time 4-Wheel Drive,False,370,78,82,73,43.2248,950
+48430,2025,Rivian,R1S All-Terrain Performance  Dual Max (20in),R1S,Standard Sport Utility Vehicle 4WD,SUV/Van,Part-time 4-Wheel Drive,False,370,78,82,73,43.2248,950
+48743,2025,Rivian,R1S All-Terrain Performance Dual Large (20in),R1S,Standard Sport Utility Vehicle 4WD,SUV/Van,4-Wheel Drive,False,289,76,82,70,44.3622,1000
+48431,2025,Rivian,R1S All-Terrain Performance Dual Large Plus (20in),R1S,Standard Sport Utility Vehicle 4WD,SUV/Van,4-Wheel Drive,False,292,72,76,67,46.8874,1050
+48744,2025,Rivian,R1S All-Terrain Tri Max (20in),R1S,Standard Sport Utility Vehicle 4WD,SUV/Van,4-Wheel Drive,False,329,68,72,63,49.8346,1100
+48745,2025,Rivian,R1S Dual Large (20in),R1S,Standard Sport Utility Vehicle 4WD,SUV/Van,4-Wheel Drive,False,300,79,85,72,42.8711,950
+48746,2025,Rivian,R1S Dual Large (22in),R1S,Standard Sport Utility Vehicle 4WD,SUV/Van,4-Wheel Drive,False,329,85,94,77,39.4726,900
+48747,2025,Rivian,R1S Dual Large Plus (20in),R1S,Standard Sport Utility Vehicle 4WD,SUV/Van,4-Wheel Drive,False,317,78,85,72,43.1237,950
+48432,2025,Rivian,R1S Dual Large Plus (22in),R1S,Standard Sport Utility Vehicle 4WD,SUV/Van,4-Wheel Drive,False,330,82,89,75,40.9029,900
+48433,2025,Rivian,R1S Dual Max (20in),R1S,Standard Sport Utility Vehicle 4WD,SUV/Van,Part-time 4-Wheel Drive,False,380,80,86,74,41.9729,950
+48434,2025,Rivian,R1S Dual Max (22in),R1S,Standard Sport Utility Vehicle 4WD,SUV/Van,Part-time 4-Wheel Drive,False,410,84,91,77,39.9385,900
+48435,2025,Rivian,R1S Dual Standard (20in),R1S,Standard Sport Utility Vehicle 4WD,SUV/Van,Part-time 4-Wheel Drive,False,258,79,85,72,42.8683,950
+48436,2025,Rivian,R1S Dual Standard (22in),R1S,Standard Sport Utility Vehicle 4WD,SUV/Van,Part-time 4-Wheel Drive,False,270,85,92,77,39.8854,900
+48748,2025,Rivian,R1S Performance Dual Large (20in),R1S,Standard Sport Utility Vehicle 4WD,SUV/Van,4-Wheel Drive,False,300,79,85,72,42.8711,950
+48749,2025,Rivian,R1S Performance Dual Large (22in),R1S,Standard Sport Utility Vehicle 4WD,SUV/Van,4-Wheel Drive,False,329,85,94,77,39.4726,900
+48750,2025,Rivian,R1S Performance Dual Large Plus (20in),R1S,Standard Sport Utility Vehicle 4WD,SUV/Van,4-Wheel Drive,False,317,78,85,72,43.1237,950
+48437,2025,Rivian,R1S Performance Dual Large Plus (22in),R1S,Standard Sport Utility Vehicle 4WD,SUV/Van,4-Wheel Drive,False,330,82,89,75,40.9029,900
+48438,2025,Rivian,R1S Performance Dual Max (20in),R1S,Standard Sport Utility Vehicle 4WD,SUV/Van,Part-time 4-Wheel Drive,False,380,80,86,74,41.9729,950
+48439,2025,Rivian,R1S Performance Dual Max (22in),R1S,Standard Sport Utility Vehicle 4WD,SUV/Van,Part-time 4-Wheel Drive,False,410,84,91,77,39.9385,900
+48751,2025,Rivian,R1S Tri Max (22in),R1S,Standard Sport Utility Vehicle 4WD,SUV/Van,4-Wheel Drive,False,371,76,81,70,44.5717,1000
+48752,2025,Rivian,R1T All-Terrain Dual Large (20in),R1T,Standard Pickup Trucks 4WD,Truck,4-Wheel Drive,False,289,76,82,70,44.3622,1000
+48416,2025,Rivian,R1T All-Terrain Dual Large Plus (20in),R1T,Standard Pickup Trucks 4WD,Truck,4-Wheel Drive,False,292,72,76,67,46.8874,1050
+48417,2025,Rivian,R1T All-Terrain Dual Max (20in),R1T,Standard Pickup Trucks 4WD,Truck,Part-time 4-Wheel Drive,False,370,78,82,73,43.2248,950
+48753,2025,Rivian,R1T All-Terrain Performance Dual Large (20in),R1T,Standard Pickup Trucks 4WD,Truck,4-Wheel Drive,False,289,76,82,70,44.3622,1000
+48418,2025,Rivian,R1T All-Terrain Performance Dual Large Plus (20in),R1T,Standard Pickup Trucks 4WD,Truck,4-Wheel Drive,False,292,72,76,67,46.8874,1050
+48419,2025,Rivian,R1T All-Terrain Performance Dual Max (20in),R1T,Standard Pickup Trucks 4WD,Truck,Part-time 4-Wheel Drive,False,370,78,82,73,43.2248,950
+48754,2025,Rivian,R1T All-Terrain Tri Max (20in),R1T,Standard Pickup Trucks 4WD,Truck,4-Wheel Drive,False,329,68,72,63,49.8346,1100
+48755,2025,Rivian,R1T Dual Large (20in),R1T,Standard Pickup Trucks 4WD,Truck,4-Wheel Drive,False,300,79,85,72,42.8711,950
+48756,2025,Rivian,R1T Dual Large (22in),R1T,Standard Pickup Trucks 4WD,Truck,4-Wheel Drive,False,329,85,94,77,39.4726,900
+48757,2025,Rivian,R1T Dual Large Plus (20in),R1T,Standard Pickup Trucks 4WD,Truck,4-Wheel Drive,False,317,78,85,72,43.1237,950
+48420,2025,Rivian,R1T Dual Large Plus (22in),R1T,Standard Pickup Trucks 4WD,Truck,4-Wheel Drive,False,330,82,89,75,40.9029,900
+48421,2025,Rivian,R1T Dual Max (20in),R1T,Standard Pickup Trucks 4WD,Truck,Part-time 4-Wheel Drive,False,380,80,86,74,41.9729,950
+48422,2025,Rivian,R1T Dual Max (22in),R1T,Standard Pickup Trucks 4WD,Truck,Part-time 4-Wheel Drive,False,420,87,93,80,38.8406,850
+48423,2025,Rivian,R1T Dual Standard (20in),R1T,Standard Pickup Trucks 4WD,Truck,Part-time 4-Wheel Drive,False,258,79,85,72,42.8683,950
+48424,2025,Rivian,R1T Dual Standard (22in),R1T,Standard Pickup Trucks 4WD,Truck,Part-time 4-Wheel Drive,False,270,85,92,77,39.8854,900
+48758,2025,Rivian,R1T Performance Dual Large (20in),R1T,Standard Pickup Trucks 4WD,Truck,4-Wheel Drive,False,300,79,85,72,42.8711,950
+48759,2025,Rivian,R1T Performance Dual Large (22in),R1T,Standard Pickup Trucks 4WD,Truck,4-Wheel Drive,False,329,85,94,77,39.4726,900
+48760,2025,Rivian,R1T Performance Dual Large Plus (20in),R1T,Standard Pickup Trucks 4WD,Truck,4-Wheel Drive,False,317,78,85,72,43.1237,950
+48425,2025,Rivian,R1T Performance Dual Large Plus (22in),R1T,Standard Pickup Trucks 4WD,Truck,4-Wheel Drive,False,330,82,89,75,40.9029,900
+48426,2025,Rivian,R1T Performance Dual Max (20in),R1T,Standard Pickup Trucks 4WD,Truck,Part-time 4-Wheel Drive,False,380,80,86,74,41.9729,950
+48427,2025,Rivian,R1T Performance Dual Max (22in),R1T,Standard Pickup Trucks 4WD,Truck,Part-time 4-Wheel Drive,False,420,87,93,80,38.8406,850
+48761,2025,Rivian,R1T Tri Max (22in),R1T,Standard Pickup Trucks 4WD,Truck,4-Wheel Drive,False,371,76,81,70,44.5717,1000
+48442,2025,Rolls-Royce,Spectre (22 inch wheels),Spectre,Compact Cars,Car,All-Wheel Drive,False,277,77,74,82,43.6454,1000
+48443,2025,Rolls-Royce,Spectre (23 inch Wheels),Spectre,Compact Cars,Car,All-Wheel Drive,False,253,70,67,75,47.8369,1100
+48440,2025,Rolls-Royce,Spectre Black Badge (22 inch wheels),Spectre,Compact Cars,Car,All-Wheel Drive,False,266,74,70,80,45.4265,1000
+48441,2025,Rolls-Royce,Spectre Black Badge (23 inch wheels),Spectre,Compact Cars,Car,All-Wheel Drive,False,251,70,67,74,48.2792,1100
+48762,2025,Subaru,Solterra AWD,Solterra,Small Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,False,227,104,114,94,32.0,700
+48763,2025,Subaru,Solterra Limited/Touring AWD,Solterra,Small Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,False,222,102,111,93,33.0,750
+49123,2025,Tesla,Cybertruck AWD,Cybertruck,Standard Pickup Trucks 4WD,Truck,All-Wheel Drive,True,325,79,85,72,42.9059,950
+49152,2025,Tesla,Cybertruck Long Range,Cybertruck,Standard Pickup Trucks 2WD,Truck,Rear-Wheel Drive,True,335,82,93,72,40.8735,900
+49153,2025,Tesla,Cybertruck Long Range (20in Cyber wheels),Cybertruck,Standard Pickup Trucks 2WD,Truck,Rear-Wheel Drive,True,335,78,89,67,43.3555,1000
+48764,2025,Tesla,Model 3 Long Range AWD,Model 3,Midsize Cars,Car,All-Wheel Drive,True,346,128,133,122,26.3757,600
+48765,2025,Tesla,Model 3 Long Range RWD,Model 3,Midsize Cars,Car,Rear-Wheel Drive,True,363,137,145,128,24.6398,550
+49154,2025,Tesla,Model 3 Long Range RWD-I (19in wheels),Model 3,Midsize Cars,Car,Rear-Wheel Drive,True,346,131,140,123,25.6484,600
+48996,2025,Tesla,Model 3 Performance AWD,Model 3,Midsize Cars,Car,All-Wheel Drive,True,298,109,113,104,30.9191,700
+49124,2025,Tesla,Model S,Model S,Large Cars,Car,All-Wheel Drive,True,410,124,132,116,27.1309,600
+48766,2025,Tesla,Model S Plaid (19in wheels),Model S,Large Cars,Car,All-Wheel Drive,True,348,104,108,99,32.4868,750
+48767,2025,Tesla,Model S Plaid (21in wheels),Model S,Large Cars,Car,All-Wheel Drive,True,312,93,97,89,36.1407,800
+49125,2025,Tesla,Model X,Model X,Standard Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,True,329,98,103,94,34.2466,750
+48768,2025,Tesla,Model X Plaid (20in wheels),Model X,Standard Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,True,314,94,98,89,35.8667,800
+48769,2025,Tesla,Model X Plaid (22in wheels),Model X,Standard Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,True,294,88,92,84,38.1191,850
+48770,2025,Tesla,Model Y Long Range AWD,Model Y,Small Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,True,311,117,123,111,28.7946,650
+48771,2025,Tesla,Model Y Long Range RWD,Model Y,Small Sport Utility Vehicle 2WD,SUV/Van,Rear-Wheel Drive,True,337,125,134,117,26.8631,600
+48772,2025,Tesla,Model Y Performance AWD,Model Y,Small Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,True,277,104,110,97,32.4121,750
+49126,2025,Toyota,bZ4X,bZ4X,Small Sport Utility Vehicle 2WD,SUV/Van,Front-Wheel Drive,False,252,119,131,107,28.317,650
+49127,2025,Toyota,bZ4X AWD (18inch Wheels),bZ4X,Small Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,False,228,104,114,94,31.0,700
+49128,2025,Toyota,bZ4X AWD (20inch Wheels),bZ4X,Small Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,False,222,102,112,92,32.0,700
+48997,2025,Toyota,bZ4X LIMITED,bZ4X,Small Sport Utility Vehicle 2WD,SUV/Van,Front-Wheel Drive,False,236,112,121,102,30.1384,700
+49129,2025,Toyota,bZ4X LIMITED AWD,bZ4X,Small Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,False,222,102,112,92,32.0,700
+49084,2025,Vinfast,VF 6 Plus,VF 6,Special Purpose Vehicle 2WD,SUV/Van,Front-Wheel Drive,False,176,85,88,82,39.5833,900
+49085,2025,Vinfast,VF 7 Plus,VF 7,Special Purpose Vehicle 4WD,SUV/Van,All-Wheel Drive,False,209,76,80,71,44.3737,1000
+49086,2025,Vinfast,VF 8 Eco,VF 8,Special Purpose Vehicle 4WD,SUV/Van,All-Wheel Drive,False,256,73,77,69,46.2475,1050
+49087,2025,Vinfast,VF 8 Plus,VF 8,Special Purpose Vehicle 4WD,SUV/Van,All-Wheel Drive,False,235,76,73,80,44.294,1000
+49088,2025,Vinfast,VF 9 Plus,VF 9,Special Purpose Vehicle 4WD,SUV/Van,All-Wheel Drive,False,287,68,70,65,49.7751,1100
+48444,2025,Volkswagen,ID. Buzz,ID. Buzz,Minivan - 2WD,SUV/Van,Rear-Wheel Drive,False,234,83,90,75,40.7703,900
+48445,2025,Volkswagen,ID. Buzz 4motion,ID. Buzz,Minivan - 4WD,SUV/Van,All-Wheel Drive,False,231,80,87,74,41.9661,950
+49155,2025,Volkswagen,ID.4,ID.4,Small Sport Utility Vehicle 2WD,SUV/Van,Rear-Wheel Drive,False,206,107,115,98,31.5973,700
+48773,2025,Volkswagen,ID.4 AWD Pro,ID.4,Small Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,False,263,102,108,96,32.9685,750
+48774,2025,Volkswagen,ID.4 AWD Pro S,ID.4,Small Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,False,263,102,108,96,32.9685,750
+49156,2025,Volkswagen,ID.4 Pro,ID.4,Small Sport Utility Vehicle 2WD,SUV/Van,Rear-Wheel Drive,False,291,113,122,104,29.783,650
+49157,2025,Volkswagen,ID.4 Pro S,ID.4,Small Sport Utility Vehicle 2WD,SUV/Van,Rear-Wheel Drive,False,291,113,122,104,29.783,650
+49158,2025,Volkswagen,ID.4 S,ID.4,Small Sport Utility Vehicle 2WD,SUV/Van,Rear-Wheel Drive,False,206,107,115,98,31.5973,700
+48448,2025,Volvo,EC40,EC40,Small Sport Utility Vehicle 2WD,SUV/Van,Rear-Wheel Drive,False,298,106,118,95,31.6837,700
+48446,2025,Volvo,EC40 Twin,EC40,Small Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,False,268,97,105,88,34.8397,800
+48449,2025,Volvo,EX30 Single Motor extended range (18 Inch Wheels),EX30,Small Sport Utility Vehicle 2WD,SUV/Van,Rear-Wheel Drive,False,257,114,124,103,29.678,650
+48450,2025,Volvo,EX30 Single Motor extended range (19/20 Inch Wheels),EX30,Small Sport Utility Vehicle 2WD,SUV/Van,Rear-Wheel Drive,False,261,116,127,104,29.1651,650
+48775,2025,Volvo,EX30 Twin Performance (19 Inch Wheels),EX30,Small Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,False,253,109,116,100,31.0632,700
+48776,2025,Volvo,EX30 Twin Performance (20 Inch Wheels),EX30,Small Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,False,250,109,118,99,31.0437,700
+48451,2025,Volvo,EX40,EX40,Small Sport Utility Vehicle 2WD,SUV/Van,Rear-Wheel Drive,False,296,106,118,94,31.7016,700
+48447,2025,Volvo,EX40 Twin,EX40,Small Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,False,260,94,103,85,35.9765,800
+48777,2025,Volvo,EX90 Twin Motor (20 and 22 Inch Wheels),EX90,Standard Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,False,300,81,83,78,42.0,950
+48778,2025,Volvo,EX90 Twin Motor (21 Inch Wheels),EX90,Standard Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,False,310,84,86,82,40.0261,900
+48780,2025,Volvo,EX90 Twin Motor Performance (20 and 22 Inch Wheels),EX90,Standard Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,False,300,81,83,78,42.0,950
+48779,2025,Volvo,EX90 Twin Motor Performance (21 Inch Wheels),EX90,Standard Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,False,310,84,86,82,40.0261,900
+50024,2026,Acura,ZDX AWD,ZDX,Standard Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,False,323,89,98,81,37.7006,850
+50025,2026,Acura,ZDX AWD Type S,ZDX,Standard Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,False,296,83,90,76,40.5722,900
+50023,2026,Acura,ZDX RWD,ZDX,Standard Sport Utility Vehicle 2WD,SUV/Van,Rear-Wheel Drive,False,327,91,100,83,36.8622,850
+49612,2026,Audi,Q4 45 e-tron,Q4 e-tron,Standard Sport Utility Vehicle 2WD,SUV/Van,Rear-Wheel Drive,False,288,115,125,104,29.4031,650
+50182,2026,Audi,Q4 55 e-tron quattro,Q4 e-tron,Standard Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,False,251,97,105,89,34.626,800
+50183,2026,Audi,Q4 Sportback 55 e-tron quattro,Q4 e-tron,Standard Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,False,251,97,105,89,34.626,800
+50184,2026,Audi,RS e-tron GT Performance,RS e-tron,Compact Cars,Car,All-Wheel Drive,False,278,84,85,82,40.1788,900
+50185,2026,Audi,S e-tron GT (20 inch wheels),S e-tron,Compact Cars,Car,All-Wheel Drive,False,300,90,91,88,37.6493,850
+50186,2026,Audi,S e-tron GT (21 inch wheels),S e-tron,Compact Cars,Car,All-Wheel Drive,False,294,88,89,85,38.5,850
+50190,2026,BMW,i4 M60 xDrive Gran Coupe (19 inch Wheels),i4,Compact Cars,Car,All-Wheel Drive,False,278,98,99,96,34.3964,750
+50191,2026,BMW,i4 M60 xDrive Gran Coupe (20 inch Wheels),i4,Compact Cars,Car,All-Wheel Drive,False,232,81,82,80,41.4376,950
+50187,2026,BMW,i4 eDrive35 Gran Coupe (19 inch Wheels),i4,Compact Cars,Car,Rear-Wheel Drive,False,251,109,113,105,30.8327,700
+50188,2026,BMW,i4 eDrive40 Gran Coupe (18 inch wheels),i4,Compact Cars,Car,Rear-Wheel Drive,False,333,118,121,115,28.527,650
+50189,2026,BMW,i4 eDrive40 Gran Coupe (19 inch Wheels),i4,Compact Cars,Car,Rear-Wheel Drive,False,307,108,112,105,31.0961,700
+50192,2026,BMW,i4 xDrive40 Gran Coupe (18 inch Wheels),i4,Compact Cars,Car,All-Wheel Drive,False,287,101,99,103,33.4089,750
+50193,2026,BMW,i4 xDrive40 Gran Coupe (19 inch Wheels),i4,Compact Cars,Car,All-Wheel Drive,False,268,94,93,95,35.9861,800
+50194,2026,BMW,i5 M60 xDrive Sedan (19 inch Wheels),i5,Compact Cars,Car,All-Wheel Drive,False,277,99,100,98,34.1426,750
+50195,2026,BMW,i5 M60 xDrive Sedan (20 inch Wheels),i5,Compact Cars,Car,All-Wheel Drive,False,266,94,96,92,35.8185,800
+50196,2026,BMW,i5 M60 xDrive Sedan (21 inch Wheels),i5,Compact Cars,Car,All-Wheel Drive,False,259,91,92,89,37.1253,850
+49613,2026,BMW,i5 eDrive40 Sedan (19 inch Wheels),i5,Compact Cars,Car,Rear-Wheel Drive,False,310,110,114,106,30.6096,700
+49614,2026,BMW,i5 eDrive40 Sedan (20 inch Wheels),i5,Compact Cars,Car,Rear-Wheel Drive,False,300,106,110,102,31.7381,700
+49615,2026,BMW,i5 eDrive40 Sedan (21 inch Wheels),i5,Compact Cars,Car,Rear-Wheel Drive,False,278,98,102,93,34.4815,800
+49616,2026,BMW,i5 xDrive40 Sedan (19 inch Wheels),i5,Compact Cars,Car,All-Wheel Drive,False,278,98,99,97,34.3752,750
+49617,2026,BMW,i5 xDrive40 Sedan (20 inch Wheels),i5,Compact Cars,Car,All-Wheel Drive,False,272,96,97,94,35.2224,800
+49618,2026,BMW,i5 xDrive40 Sedan (21 inch Wheels),i5,Compact Cars,Car,All-Wheel Drive,False,259,91,92,88,37.2045,850
+49943,2026,BMW,i7 M70 xDrive Sedan (20 inch Wheels),i7,Large Cars,Car,All-Wheel Drive,False,267,75,72,78,45.0571,1000
+49944,2026,BMW,i7 M70 xDrive Sedan (21 inch Wheels),i7,Large Cars,Car,All-Wheel Drive,False,285,79,77,83,42.4501,950
+49940,2026,BMW,i7 eDrive50 Sedan (19 inch Wheels),i7,Large Cars,Car,Rear-Wheel Drive,False,314,88,85,93,38.1958,850
+49941,2026,BMW,i7 eDrive50 Sedan (20 inch Wheels),i7,Large Cars,Car,Rear-Wheel Drive,False,301,85,82,88,39.8738,900
+49942,2026,BMW,i7 eDrive50 Sedan (21 inch Wheels),i7,Large Cars,Car,Rear-Wheel Drive,False,307,87,84,90,38.949,900
+49945,2026,BMW,i7 xDrive60 Sedan (19 inch Wheels),i7,Large Cars,Car,All-Wheel Drive,False,311,88,85,91,38.4128,850
+49946,2026,BMW,i7 xDrive60 Sedan (20 inch Wheels),i7,Large Cars,Car,All-Wheel Drive,False,296,83,81,85,40.754,900
+49947,2026,BMW,i7 xDrive60 Sedan (21 inch Wheels),i7,Large Cars,Car,All-Wheel Drive,False,308,87,85,89,38.7685,850
+49627,2026,BMW,iX M70 (21 inch Wheels),iX,Standard Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,False,303,80,79,82,41.9857,950
+49628,2026,BMW,iX M70 (22 inch Wheels),iX,Standard Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,False,284,76,74,78,44.4809,1000
+49629,2026,BMW,iX M70 (23 inch Wheels),iX,Standard Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,False,283,75,74,76,44.8149,1000
+49619,2026,BMW,iX xDrive45 (20 inch Wheels),iX,Standard Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,False,312,94,94,93,35.9932,800
+49620,2026,BMW,iX xDrive45 (21 inch Wheels),iX,Standard Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,False,297,89,91,88,37.7189,850
+49621,2026,BMW,iX xDrive45 (22 inch Wheels),iX,Standard Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,False,279,84,85,82,40.266,900
+49622,2026,BMW,iX xDrive45 (23 inch Wheels),iX,Standard Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,False,290,87,89,85,38.6474,850
+49623,2026,BMW,iX xDrive60 (20 inch Wheels),iX,Standard Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,False,364,97,99,94,34.7115,800
+49624,2026,BMW,iX xDrive60 (21 inch Wheels),iX,Standard Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,False,341,91,92,89,37.2214,850
+49625,2026,BMW,iX xDrive60 (22 inch Wheels),iX,Standard Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,False,327,88,90,85,38.5172,850
+49626,2026,BMW,iX xDrive60 (23 inch Wheels),iX,Standard Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,False,318,85,87,83,39.5629,900
+49630,2026,Bugatti Rimac,Nevera R,Nevera,Two Seaters,Car,4-Wheel Drive,False,174,51,50,51,66.4549,1500
+50197,2026,Cadillac,CELESTIQ,CELESTIQ,Midsizel Station Wagons,Car,All-Wheel Drive,False,303,81,84,77,41.6988,950
+49631,2026,Cadillac,LYRIQ (11 kW Charger),LYRIQ,Small Sport Utility Vehicle 2WD,SUV/Van,Rear-Wheel Drive,False,326,92,100,83,36.8206,850
+49632,2026,Cadillac,LYRIQ (19 kW Charger),LYRIQ,Small Sport Utility Vehicle 2WD,SUV/Van,Rear-Wheel Drive,False,326,91,100,83,36.8364,850
+49948,2026,Cadillac,LYRIQ AWD,LYRIQ,Small Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,False,303,85,93,77,39.7147,900
+49635,2026,Cadillac,LYRIQ PAWD,LYRIQ,Small Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,False,319,89,98,80,37.9814,850
+49633,2026,Cadillac,LYRIQ PAWD V SERIES (11 kW Charger),LYRIQ,Small Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,False,285,80,87,72,42.359,950
+49634,2026,Cadillac,LYRIQ PAWD V SERIES (19 kW Charger),LYRIQ,Small Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,False,285,80,87,72,42.359,950
+49951,2026,Cadillac,OPTIQ AWD (11 kW Charger),OPTIQ,Standard Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,False,303,99,110,88,34.0237,750
+49952,2026,Cadillac,OPTIQ AWD (19 kW Charger),OPTIQ,Standard Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,False,303,99,110,88,34.0237,750
+50026,2026,Cadillac,OPTIQ AWD V SERIES 11 kW Charger,OPTIQ,Standard Sport Utility Vehicle 2WD,SUV/Van,All-Wheel Drive,False,278,92,103,81,36.6617,800
+50027,2026,Cadillac,OPTIQ AWD V SERIES 19 kW charger,OPTIQ,Standard Sport Utility Vehicle 2WD,SUV/Van,All-Wheel Drive,False,250,83,92,74,41.0,900
+49949,2026,Cadillac,OPTIQ RWD (11 kW Charger),OPTIQ,Standard Sport Utility Vehicle 2WD,SUV/Van,Rear-Wheel Drive,False,317,105,117,93,32.0831,700
+49950,2026,Cadillac,OPTIQ RWD (19 kW Charger),OPTIQ,Standard Sport Utility Vehicle 2WD,SUV/Van,Rear-Wheel Drive,False,317,105,117,93,32.0831,700
+49636,2026,Cadillac,VISTIQ (11 kW Charger),VISTIQ,Standard Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,False,305,86,93,78,39.3469,900
+49637,2026,Cadillac,VISTIQ (19 kW Charger),VISTIQ,Standard Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,False,300,86,93,78,39.3469,900
+49646,2026,Chevrolet,Blazer EV AWD,Blazer,Small Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,False,283,94,102,86,35.7361,800
+49954,2026,Chevrolet,Blazer EV AWD SS,Blazer,Small Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,False,302,85,92,77,39.6711,900
+49644,2026,Chevrolet,Blazer EV FWD,Blazer,Small Sport Utility Vehicle 2WD,SUV/Van,Front-Wheel Drive,False,312,104,114,95,32.2898,750
+49645,2026,Chevrolet,Blazer EV FWD 22 inch tire,Blazer,Small Sport Utility Vehicle 2WD,SUV/Van,Front-Wheel Drive,False,283,95,103,86,35.6443,800
+49955,2026,Chevrolet,Equinox EV AWD (11 kW Charger),Equinox,Small Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,False,307,103,112,95,32.6179,750
+49956,2026,Chevrolet,Equinox EV AWD (19 kW Charger),Equinox,Small Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,False,288,96,103,88,35.1127,800
+49953,2026,Chevrolet,Equinox EV FWD,Equinox,Small Sport Utility Vehicle 2WD,SUV/Van,Front-Wheel Drive,False,319,108,117,100,31.0762,700
+49640,2026,Chevrolet,Silverado EV Ext Range (11kW Charger),Silverado,Standard Pickup Trucks 4WD,Truck,4-Wheel Drive,False,410,68,75,61,49.5493,1100
+49641,2026,Chevrolet,Silverado EV Ext Range (19kW Charger),Silverado,Standard Pickup Trucks 4WD,Truck,4-Wheel Drive,False,385,64,69,59,52.4183,1200
+49638,2026,Chevrolet,Silverado EV Ext Range WT,Silverado,Standard Pickup Trucks 4WD,Truck,4-Wheel Drive,False,424,70,78,63,47.8421,1100
+49639,2026,Chevrolet,Silverado EV Max Range WT (19kW Charger),Silverado,Standard Pickup Trucks 4WD,Truck,4-Wheel Drive,False,493,68,75,61,49.4829,1100
+49643,2026,Chevrolet,Silverado EV Std Range (11kW Charger),Silverado,Standard Pickup Trucks 4WD,Truck,4-Wheel Drive,False,283,67,74,60,50.2832,1150
+49642,2026,Chevrolet,Silverado EV Std Range WT (11kW Charger),Silverado,Standard Pickup Trucks 4WD,Truck,4-Wheel Drive,False,286,68,75,61,49.5517,1100
+49957,2026,Dodge,Charger Daytona R/T AWD 245/55ZR18,Charger,Large Cars,Car,All-Wheel Drive,False,263,85,91,78,40.0,900
+49958,2026,Dodge,Charger Daytona R/T AWD 255/45R20,Charger,Large Cars,Car,All-Wheel Drive,False,295,95,100,89,35.5778,800
+49959,2026,Dodge,Charger Daytona R/T AWD 275/40R20,Charger,Large Cars,Car,All-Wheel Drive,False,258,83,89,76,41.0,900
+49647,2026,Dodge,Charger Daytona R/T AWD 305/35ZR20,Charger,Large Cars,Car,All-Wheel Drive,False,267,86,93,79,39.1428,900
+49648,2026,Dodge,Charger Daytona Scat Pack AWD 305/35ZR20,Charger,Large Cars,Car,All-Wheel Drive,False,267,86,93,79,39.1428,900
+49649,2026,Dodge,Charger Daytona Scat Pack AWD 325/35ZR20 Rear,Charger,Large Cars,Car,All-Wheel Drive,False,223,72,77,68,46.5919,1050
+49650,2026,Dodge,Charger Daytona Scat Pack AWD 325/35ZR20 Rear A/S,Charger,Large Cars,Car,All-Wheel Drive,False,241,78,82,73,43.3733,1000
+50198,2026,Fiat,500e,500e,Minicompact Cars,Car,Front-Wheel Drive,False,149,116,127,104,29.1808,650
+50199,2026,Fiat,500e All Season,500e,Minicompact Cars,Car,Front-Wheel Drive,False,141,110,121,100,30.5327,700
+50200,2026,Ford,Mustang Mach-E AWD,Mustang Mach-E,Small Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,False,240,100,104,96,33.6352,750
+50201,2026,Ford,Mustang Mach-E AWD Extended,Mustang Mach-E,Small Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,False,300,104,110,98,32.2577,750
+50202,2026,Ford,Mustang Mach-E GT,Mustang Mach-E,Small Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,False,280,90,95,85,37.393,850
+50204,2026,Ford,Mustang Mach-E RWD,Mustang Mach-E,Small Sport Utility Vehicle 2WD,SUV/Van,Rear-Wheel Drive,False,260,107,111,103,31.4375,700
+50205,2026,Ford,Mustang Mach-E RWD Extended,Mustang Mach-E,Small Sport Utility Vehicle 2WD,SUV/Van,Rear-Wheel Drive,False,320,110,115,104,30.6702,700
+50203,2026,Ford,Mustang Mach-E Rally,Mustang Mach-E,Small Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,False,255,84,89,78,40.1534,900
+49658,2026,GMC,SIERRA EV Ext Range (11kW Charger),Sierra,Standard Pickup Trucks 4WD,Truck,4-Wheel Drive,False,410,68,75,61,49.5493,1100
+49659,2026,GMC,SIERRA EV Ext Range (19kW Charger),Sierra,Standard Pickup Trucks 4WD,Truck,4-Wheel Drive,False,385,64,69,59,52.4183,1200
+49660,2026,GMC,SIERRA EV Std Range (11kW Charger),Sierra,Standard Pickup Trucks 4WD,Truck,4-Wheel Drive,False,283,67,74,60,50.2832,1150
+49651,2026,Genesis,Electrified G80,G80,Midsize Cars,Car,All-Wheel Drive,False,300,96,99,93,35.0,800
+49656,2026,Genesis,Electrified GV70 AWD (19 inch Wheels),GV70,Standard Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,False,263,96,103,88,35.0,800
+49657,2026,Genesis,Electrified GV70 AWD (20 inch Wheels),GV70,Standard Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,False,243,88,96,80,38.0,850
+49653,2026,Genesis,GV60 AWD (19 inch Wheels),GV60,Small Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,False,282,100,107,93,33.5879,750
+49654,2026,Genesis,GV60 AWD Advanced (20 inch Wheels),GV60,Small Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,False,267,96,102,89,35.1749,800
+49655,2026,Genesis,GV60 AWD Performance,GV60,Small Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,False,252,90,97,83,37.0265,850
+49652,2026,Genesis,GV60 RWD,GV60,Small Sport Utility Vehicle 2WD,SUV/Van,Rear-Wheel Drive,False,306,110,119,101,30.5687,700
+50207,2026,Honda,Prologue AWD Elite,Prologue,Standard Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,False,283,95,104,87,35.2951,800
+50206,2026,Honda,Prologue AWD Touring,Prologue,Standard Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,False,294,99,108,90,34.0725,750
+50208,2026,Honda,Prologue FWD,Prologue,Standard Sport Utility Vehicle 2WD,SUV/Van,Front-Wheel Drive,False,308,104,113,94,32.5465,750
+49962,2026,Hyundai,Ioniq 5 AWD (19inch Wheels),Ioniq 5,Small Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,False,290,106,116,96,31.6676,700
+49963,2026,Hyundai,Ioniq 5 AWD (20inch Wheels),Ioniq 5,Small Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,False,269,98,108,88,34.497,800
+49964,2026,Hyundai,Ioniq 5 AWD XRT,Ioniq 5,Small Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,False,259,94,103,85,35.7633,800
+49965,2026,Hyundai,Ioniq 5 N,Ioniq 5,Small Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,False,221,78,84,72,43.0,950
+49960,2026,Hyundai,Ioniq 5 RWD,Ioniq 5,Small Sport Utility Vehicle 2WD,SUV/Van,Rear-Wheel Drive,False,318,114,129,100,30.0,700
+50028,2026,Hyundai,Ioniq 5 Robo taxi,Ioniq 5,Small Sport Utility Vehicle 2WD,SUV/Van,Rear-Wheel Drive,False,168,71,73,69,47.5266,1050
+49961,2026,Hyundai,Ioniq 5 Standard range,Ioniq 5,Small Sport Utility Vehicle 2WD,SUV/Van,Rear-Wheel Drive,False,245,115,131,100,29.0,650
+49662,2026,Hyundai,Ioniq 9 AWD,Ioniq 9,Standard Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,False,320,88,98,78,38.0,850
+49663,2026,Hyundai,Ioniq 9 AWD Performance,Ioniq 9,Standard Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,False,311,85,91,79,40.0,900
+49661,2026,Hyundai,Ioniq 9 RWD,Ioniq 9,Standard Sport Utility Vehicle 2WD,SUV/Van,Rear-Wheel Drive,False,335,92,103,81,37.0,850
+50449,2026,Jeep,Recon MOAB 4WD,Recon,Small Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,False,222,71,80,62,47.562,1050
+50209,2026,Jeep,Wagoneer S AWD (Falken tire),Wagoneer,Standard Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,False,294,93,100,85,36.2004,800
+50210,2026,Jeep,Wagoneer S AWD (Pirelli tire),Wagoneer,Standard Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,False,268,86,90,82,39.1118,900
+50211,2026,Kia,EV6 AWD GT,EV6,Small Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,False,231,83,87,79,41.0,900
+50212,2026,Kia,EV6 Long Range AWD (19 inch Wheels),EV6,Small Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,False,295,106,117,95,31.5813,700
+50213,2026,Kia,EV6 Long Range AWD (20 inch Wheels),EV6,Small Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,False,270,97,106,89,34.5856,800
+50214,2026,Kia,EV6 Long Range RWD,EV6,Small Sport Utility Vehicle 2WD,SUV/Van,Rear-Wheel Drive,False,319,114,128,101,29.5817,650
+50215,2026,Kia,EV6 Standard Range RWD,EV6,Small Sport Utility Vehicle 2WD,SUV/Van,Rear-Wheel Drive,False,237,115,128,103,29.2248,650
+49669,2026,Kia,EV9 GT,EV9,Standard Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,False,260,78,83,72,43.0,950
+49667,2026,Kia,EV9 Long Range AWD,EV9,Standard Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,False,283,84,94,75,40.0,900
+49668,2026,Kia,EV9 Long Range AWD GT-Line,EV9,Standard Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,False,280,82,92,72,41.0,900
+49666,2026,Kia,EV9 Long Range RWD,EV9,Standard Sport Utility Vehicle 2WD,SUV/Van,Rear-Wheel Drive,False,305,89,100,78,38.0,850
+49665,2026,Kia,EV9 Standard Range RWD,EV9,Standard Sport Utility Vehicle 2WD,SUV/Van,Rear-Wheel Drive,False,230,88,101,76,38.0,850
+49664,2026,Kia,Niro Electric,Niro,Small Sport Utility Vehicle 2WD,SUV/Van,Front-Wheel Drive,False,253,113,126,101,30.0,700
+50450,2026,Lexus,ES 350e (19 inch Wheels),ES,Midsize Cars,Car,Front-Wheel Drive,False,307,127,135,118,27.0,600
+50451,2026,Lexus,ES 350e (21 inch Wheels),ES,Midsize Cars,Car,Front-Wheel Drive,False,292,121,129,112,27.5209,600
+50452,2026,Lexus,ES 500e AWD (19 inch Wheels),ES,Midsize Cars,Car,All-Wheel Drive,False,276,114,119,108,30.0,700
+50453,2026,Lexus,ES 500e AWD (21 inch Wheels),ES,Midsize Cars,Car,All-Wheel Drive,False,272,112,118,105,30.0,700
+50291,2026,Lexus,RZ 350e FWD (18 inch wheels),RZ,Small Sport Utility Vehicle 2WD,SUV/Van,Front-Wheel Drive,False,301,126,136,115,26.5957,600
+50216,2026,Lexus,RZ 350e FWD (20 inch wheels),RZ,Small Sport Utility Vehicle 2WD,SUV/Van,Front-Wheel Drive,False,284,120,129,110,28.1333,650
+50217,2026,Lexus,RZ 450e AWD (18 inch wheels),RZ,Small Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,False,264,110,120,100,30.532,700
+50218,2026,Lexus,RZ 450e AWD (20 inch wheels - 235/50R20),RZ,Small Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,False,257,108,117,99,31.1651,700
+50219,2026,Lexus,"RZ 450e AWD (20 inch wheels - 235/50R20,255/45R20)",RZ,Small Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,False,228,95,102,87,35.2268,800
+50220,2026,Lexus,RZ 550e AWD,RZ,Small Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,False,229,95,102,88,35.3129,800
+49967,2026,Lucid,Air G Touring XR AWD with 20 inch wheels,Air,Large Cars,Car,All-Wheel Drive,False,480,120,122,117,28.1608,650
+49968,2026,Lucid,Air G Touring XR AWD with 21 inch wheels,Air,Large Cars,Car,All-Wheel Drive,False,446,112,114,109,30.1254,700
+49966,2026,Lucid,Air G Touring XR AWD with19 inch wheels,Air,Large Cars,Car,All-Wheel Drive,False,512,128,129,126,26.4283,600
+49969,2026,Lucid,Air Pure RWD with 19 inch wheels,Air,Large Cars,Car,Rear-Wheel Drive,False,420,146,149,142,23.141,500
+49970,2026,Lucid,Air Pure RWD with 20 inch wheels,Air,Large Cars,Car,Rear-Wheel Drive,False,372,129,132,125,26.1017,600
+49971,2026,Lucid,Air Sapphire AWD,Air,Large Cars,Car,All-Wheel Drive,False,427,105,108,101,32.1321,700
+49972,2026,Lucid,Air Touring AWD with 19 inch wheels,Air,Large Cars,Car,All-Wheel Drive,False,431,134,136,132,25.1902,550
+49973,2026,Lucid,Air Touring AWD with 20 inch wheels,Air,Large Cars,Car,All-Wheel Drive,False,396,123,126,121,27.3055,600
+49675,2026,Lucid,Gravity Dream w/20F21R wheels (3R),Gravity,Standard Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,False,420,99,101,98,33.8831,750
+49676,2026,Lucid,Gravity Dream w/21F22R wheels (3R),Gravity,Standard Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,False,378,90,91,87,37.641,850
+49677,2026,Lucid,Gravity Dream w/22F23R wheels (3R),Gravity,Standard Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,False,378,90,91,87,37.641,850
+49670,2026,Lucid,Gravity GT w/20F21R wheels (2R),Gravity,Standard Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,False,450,108,113,103,31.0948,700
+50029,2026,Lucid,Gravity GT w/20F21R wheels (3R),Gravity,Standard Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,False,437,104,108,100,32.4302,750
+49671,2026,Lucid,Gravity GT w/21F22R wheels (2R),Gravity,Standard Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,False,407,98,102,94,34.3333,750
+49673,2026,Lucid,Gravity GT w/21F22R wheels (3R),Gravity,Standard Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,False,386,92,96,89,36.4512,800
+49672,2026,Lucid,Gravity GT w/22F23R wheels (2R),Gravity,Standard Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,False,407,98,102,94,34.3333,750
+49674,2026,Lucid,Gravity GT w/22F23R wheels (3R),Gravity,Standard Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,False,386,92,96,89,36.4512,800
+50221,2026,Lucid,Gravity Touring w/20F21R wheels,Gravity,Standard Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,False,337,111,115,106,30.3355,700
+50222,2026,MINI,Countryman SE ALL4 (18 inch Wheels),Countryman,Small Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,False,212,96,99,94,34.9904,800
+50223,2026,MINI,Countryman SE ALL4 (19 inch Wheels),Countryman,Small Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,False,204,91,94,88,36.8577,850
+50454,2026,Maserati,Grancabrio Folgore,Grancabrio,Subcompact Cars,Car,All-Wheel Drive,False,231,83,84,82,40.7187,900
+51100,2026,Maserati,Granturismo Folgore,Granturismo,Subcompact Cars,Car,All-Wheel Drive,False,235,84,86,82,40.1197,900
+50292,2026,Maserati,Grecale Folgore (19 inch wheels),Grecale,Small Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,False,268,81,83,78,41.7231,950
+50455,2026,Maserati,Grecale Folgore (20 inch Wheels),Grecale,Small Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,False,268,81,83,78,41.7231,950
+50293,2026,Maserati,Grecale Folgore (21 inch wheels),Grecale,Small Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,False,239,72,75,69,46.6576,1050
+49678,2026,Mercedes-Benz,AMG EQE 4matic Plus,EQE,Midsize Cars,Car,All-Wheel Drive,False,220,70,69,71,48.0,1100
+49686,2026,Mercedes-Benz,AMG EQE 4matic Plus (SUV),EQE,Midsize Station Wagons,Car,All-Wheel Drive,False,230,74,76,72,45.5282,1000
+50030,2026,Mercedes-Benz,CLA250 Plus with EQ Tech,CLA-Class,Compact Cars,Car,Rear-Wheel Drive,False,317,109,112,105,31.0,700
+50031,2026,Mercedes-Benz,CLA250 Plus with EQ Tech (R22),CLA-Class,Compact Cars,Car,Rear-Wheel Drive,False,374,126,127,124,27.0,600
+50032,2026,Mercedes-Benz,CLA350 4matic with EQ Tech,CLA-Class,Compact Cars,Car,All-Wheel Drive,False,312,118,120,115,29.0,650
+49680,2026,Mercedes-Benz,EQE 320 4matic,EQE,Midsize Cars,Car,All-Wheel Drive,False,267,86,87,85,39.0,900
+49685,2026,Mercedes-Benz,EQE 320 4matic (SUV),EQE,Midsize Station Wagons,Car,All-Wheel Drive,False,253,81,84,78,42.0,950
+49679,2026,Mercedes-Benz,EQE 320 Plus,EQE,Midsize Cars,Car,Rear-Wheel Drive,False,308,94,94,94,35.6258,800
+49684,2026,Mercedes-Benz,EQE 320 Plus (SUV),EQE,Midsize Station Wagons,Car,Rear-Wheel Drive,False,302,93,98,87,36.0755,800
+49688,2026,Mercedes-Benz,EQS 400 4matic (SUV),EQS,Standard Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,False,312,79,80,78,43.0,950
+49683,2026,Mercedes-Benz,EQS 450 4matic,EQS,Large Cars,Car,All-Wheel Drive,False,367,92,91,93,37.0,850
+49681,2026,Mercedes-Benz,EQS 450 Plus,EQS,Large Cars,Car,Rear-Wheel Drive,False,390,98,98,98,34.0127,750
+49689,2026,Mercedes-Benz,EQS 550 4matic (SUV),EQS,Standard Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,False,317,80,82,78,42.0,950
+49682,2026,Mercedes-Benz,EQS 580 4matic,EQS,Large Cars,Car,All-Wheel Drive,False,371,93,93,93,35.622,800
+49690,2026,Mercedes-Benz,EQS 680 4matic Maybach (SUV),EQS,Standard Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,False,300,84,84,84,39.823,900
+49687,2026,Mercedes-Benz,G 580 with EQ Technology,G-Class,Standard Sport Utility Vehicle 4WD,SUV/Van,4-Wheel Drive,False,239,62,68,56,54.0,1200
+50226,2026,Nissan,ARIYA FWD 63kWh,ARIYA,Small Sport Utility Vehicle 2WD,SUV/Van,Front-Wheel Drive,False,216,101,109,94,33.2574,750
+50227,2026,Nissan,ARIYA FWD 87kWh,ARIYA,Small Sport Utility Vehicle 2WD,SUV/Van,Front-Wheel Drive,False,289,98,105,91,34.3726,750
+50228,2026,Nissan,ARIYA PLATINUM+ e-4ORCE 87kWh 19in. Wheels,ARIYA,Small Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,False,267,90,93,87,37.3979,850
+50224,2026,Nissan,ARIYA e-4ORCE 63kWh,ARIYA,Small Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,False,205,95,101,89,35.2939,800
+50225,2026,Nissan,ARIYA e-4ORCE 87kWh,ARIYA,Small Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,False,272,92,97,86,36.6389,800
+49974,2026,Nissan,LEAF 75kWh (18 inch alloy Wheels),LEAF,Small Station Wagons,Car,Front-Wheel Drive,False,288,114,122,105,30.0,700
+49975,2026,Nissan,LEAF 75kWh (18 inch steel Wheels),LEAF,Small Station Wagons,Car,Front-Wheel Drive,False,303,121,131,111,27.8215,650
+49976,2026,Nissan,LEAF 75kWh (19 inch Wheels),LEAF,Small Station Wagons,Car,Front-Wheel Drive,False,259,103,110,96,32.7274,750
+50229,2026,Polestar,3 Long Range Dual Motor (21 Inch Wheels),3,Standard Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,False,312,90,95,84,37.5261,850
+50230,2026,Polestar,3 Long Range Dual Motor (22 Inch Wheels),3,Standard Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,False,281,81,85,76,41.5494,950
+50231,2026,Polestar,3 Long Range Dual Motor Performance Pack,3,Standard Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,False,281,81,85,76,41.5494,950
+50232,2026,Polestar,3 Long Range Single Motor (20 Inch Wheels),3,Standard Sport Utility Vehicle 2WD,SUV/Van,Rear-Wheel Drive,False,286,95,102,88,35.4976,800
+50233,2026,Polestar,3 Long Range Single Motor (21 Inch Wheels),3,Standard Sport Utility Vehicle 2WD,SUV/Van,Rear-Wheel Drive,False,291,97,105,89,34.7334,800
+50034,2026,Polestar,4 Long Range Dual Motor,4,Standard Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,False,280,85,90,80,40.0,900
+50035,2026,Polestar,4 Long Range Dual Motor Performance,4,Standard Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,False,255,77,80,74,44.0,1000
+50033,2026,Polestar,4 Long Range Single Motor,4,Standard Sport Utility Vehicle 2WD,SUV/Van,Rear-Wheel Drive,False,310,95,100,90,35.0,800
+51101,2026,Porsche,Cayenne Coupe Electric,Cayenne,Standard Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,False,326,92,98,87,36.4577,800
+51102,2026,Porsche,Cayenne Coupe Electric Range Setup,Cayenne,Standard Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,False,339,96,100,92,34.9696,800
+51103,2026,Porsche,Cayenne Electric,Cayenne,Standard Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,False,317,90,96,84,37.3856,850
+51104,2026,Porsche,Cayenne Electric Range Setup,Cayenne,Standard Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,False,322,94,99,88,35.9112,800
+51105,2026,Porsche,Cayenne S Coupe Electric,Cayenne,Standard Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,False,316,92,97,86,36.7779,850
+51106,2026,Porsche,Cayenne S Coupe Electric Range Setup,Cayenne,Standard Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,False,330,96,100,92,34.9948,800
+51107,2026,Porsche,Cayenne S Electric,Cayenne,Standard Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,False,299,86,91,81,39.2091,900
+51108,2026,Porsche,Cayenne S Electric Range Setup,Cayenne,Standard Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,False,325,93,98,88,36.2501,800
+51110,2026,Porsche,Cayenne Turbo Coupe Electric,Cayenne,Standard Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,False,302,86,92,80,39.1287,900
+51109,2026,Porsche,Cayenne Turbo Coupe Electric w/21in All-Season Tires,Cayenne,Standard Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,False,307,88,94,81,38.4085,850
+51111,2026,Porsche,Cayenne Turbo Electric,Cayenne,Standard Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,False,298,85,91,78,39.724,900
+51112,2026,Porsche,Cayenne Turbo Electric w/21in All-Season Tires,Cayenne,Standard Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,False,303,86,93,80,38.9967,900
+50294,2026,Porsche,Macan 4 Electric,Macan,Small Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,False,304,95,104,87,35.3093,800
+50459,2026,Porsche,Macan 4 Electric 20in Wheels,Macan,Small Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,False,324,102,111,93,33.0508,750
+50295,2026,Porsche,Macan 4S Electric,Macan,Small Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,False,290,92,99,84,36.7931,850
+50296,2026,Porsche,Macan Electric,Macan,Small Sport Utility Vehicle 2WD,SUV/Van,Rear-Wheel Drive,False,309,97,106,89,34.5857,800
+50458,2026,Porsche,Macan Electric 20in Wheels,Macan,Small Sport Utility Vehicle 2WD,SUV/Van,Rear-Wheel Drive,False,332,105,114,96,32.1011,700
+50297,2026,Porsche,Macan GTS Electric,Macan,Small Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,False,294,92,99,84,36.7101,850
+50298,2026,Porsche,Macan Turbo Electric,Macan,Small Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,False,293,91,99,84,36.8515,850
+50234,2026,Porsche,Taycan 4 Cross Turismo,Taycan,Midsize Cars,Car,All-Wheel Drive,False,277,81,84,79,41.5097,950
+50235,2026,Porsche,Taycan 4 Perf Battery Plus,Taycan,Compact Cars,Car,All-Wheel Drive,False,294,87,89,85,38.7298,850
+50456,2026,Porsche,Taycan 4 Perf Battery Plus 19in All-Season (M+S),Taycan,Compact Cars,Car,All-Wheel Drive,False,315,93,94,92,36.2403,800
+50457,2026,Porsche,Taycan 4 Performance Battery,Taycan,Compact Cars,Car,All-Wheel Drive,False,251,87,90,84,38.5743,850
+50236,2026,Porsche,Taycan 4S Cross Turismo,Taycan,Midsize Cars,Car,All-Wheel Drive,False,272,80,82,77,42.2417,950
+50237,2026,Porsche,Taycan 4S Perf Battery Plus,Taycan,Compact Cars,Car,All-Wheel Drive,False,295,87,89,85,38.5437,850
+50238,2026,Porsche,Taycan 4S Perf Battery Plus 19in All-Season (M+S),Taycan,Compact Cars,Car,All-Wheel Drive,False,315,93,94,92,36.2403,800
+50239,2026,Porsche,Taycan 4S Performance Battery,Taycan,Compact Cars,Car,All-Wheel Drive,False,252,88,90,85,38.4498,850
+50240,2026,Porsche,Taycan GTS,Taycan,Compact Cars,Car,All-Wheel Drive,False,293,86,88,85,38.977,900
+50241,2026,Porsche,Taycan GTS Sport Turismo,Taycan,Midsize Cars,Car,All-Wheel Drive,False,279,82,84,80,41.0496,900
+50242,2026,Porsche,Taycan Performance Battery,Taycan,Compact Cars,Car,Rear-Wheel Drive,False,274,91,94,88,37.0713,850
+50243,2026,Porsche,Taycan Turbo,Taycan,Compact Cars,Car,All-Wheel Drive,False,292,86,88,83,39.3432,900
+50244,2026,Porsche,Taycan Turbo Cross Turismo,Taycan,Midsize Cars,Car,All-Wheel Drive,False,265,78,80,76,42.9487,950
+50245,2026,Porsche,Taycan Turbo GT,Taycan,Compact Cars,Car,All-Wheel Drive,False,276,82,86,78,40.8761,900
+50246,2026,Porsche,Taycan Turbo GT with Weissach Package,Taycan,Compact Cars,Car,All-Wheel Drive,False,269,81,85,76,41.7469,950
+50247,2026,Porsche,Taycan Turbo S,Taycan,Compact Cars,Car,All-Wheel Drive,False,266,79,80,78,42.7654,950
+51113,2026,Porsche,Taycan Turbo S 21in Aero-Design wheel (285/35),Taycan,Compact Cars,Car,All-Wheel Drive,False,299,89,89,89,37.8465,850
+50248,2026,Porsche,Taycan Turbo S Cross Turismo,Taycan,Midsize Cars,Car,All-Wheel Drive,False,261,77,79,75,43.6145,1000
+49734,2026,Rivian,R1S All-Terrain Dual Large (20in),R1S,Standard Sport Utility Vehicle 4WD,SUV/Van,4-Wheel Drive,False,289,76,82,70,44.3622,1000
+49725,2026,Rivian,R1S All-Terrain Dual Large Plus (20in),R1S,Standard Sport Utility Vehicle 4WD,SUV/Van,4-Wheel Drive,False,292,72,76,67,46.8874,1050
+49720,2026,Rivian,R1S All-Terrain Dual Max (20in),R1S,Standard Sport Utility Vehicle 4WD,SUV/Van,Part-time 4-Wheel Drive,False,370,78,82,73,43.2248,950
+49723,2026,Rivian,R1S All-Terrain Performance  Dual Max (20in),R1S,Standard Sport Utility Vehicle 4WD,SUV/Van,Part-time 4-Wheel Drive,False,370,78,82,73,43.2248,950
+49737,2026,Rivian,R1S All-Terrain Performance Dual Large (20in),R1S,Standard Sport Utility Vehicle 4WD,SUV/Van,4-Wheel Drive,False,289,76,82,70,44.3622,1000
+49727,2026,Rivian,R1S All-Terrain Performance Dual Large Plus (20in),R1S,Standard Sport Utility Vehicle 4WD,SUV/Van,4-Wheel Drive,False,292,72,76,67,46.8874,1050
+49731,2026,Rivian,R1S All-Terrain Tri Max (20in),R1S,Standard Sport Utility Vehicle 4WD,SUV/Van,4-Wheel Drive,False,329,68,72,63,49.8346,1100
+49733,2026,Rivian,R1S Dual Large (20in),R1S,Standard Sport Utility Vehicle 4WD,SUV/Van,4-Wheel Drive,False,300,79,85,72,42.8711,950
+49732,2026,Rivian,R1S Dual Large (22in),R1S,Standard Sport Utility Vehicle 4WD,SUV/Van,4-Wheel Drive,False,329,85,94,77,39.4726,900
+49728,2026,Rivian,R1S Dual Large Plus (20in),R1S,Standard Sport Utility Vehicle 4WD,SUV/Van,4-Wheel Drive,False,317,78,85,72,43.1237,950
+49724,2026,Rivian,R1S Dual Large Plus (22in),R1S,Standard Sport Utility Vehicle 4WD,SUV/Van,4-Wheel Drive,False,330,82,89,75,40.9029,900
+49718,2026,Rivian,R1S Dual Max (20in),R1S,Standard Sport Utility Vehicle 4WD,SUV/Van,Part-time 4-Wheel Drive,False,380,80,86,74,41.9729,950
+49719,2026,Rivian,R1S Dual Max (22in),R1S,Standard Sport Utility Vehicle 4WD,SUV/Van,Part-time 4-Wheel Drive,False,410,84,91,77,39.9385,900
+49717,2026,Rivian,R1S Dual Standard (20in),R1S,Standard Sport Utility Vehicle 4WD,SUV/Van,Part-time 4-Wheel Drive,False,258,79,85,72,42.8683,950
+49716,2026,Rivian,R1S Dual Standard (22in),R1S,Standard Sport Utility Vehicle 4WD,SUV/Van,Part-time 4-Wheel Drive,False,270,85,92,77,39.8854,900
+49736,2026,Rivian,R1S Performance Dual Large (20in),R1S,Standard Sport Utility Vehicle 4WD,SUV/Van,4-Wheel Drive,False,300,79,85,72,42.8711,950
+49735,2026,Rivian,R1S Performance Dual Large (22in),R1S,Standard Sport Utility Vehicle 4WD,SUV/Van,4-Wheel Drive,False,329,85,94,77,39.4726,900
+49729,2026,Rivian,R1S Performance Dual Large Plus (20in),R1S,Standard Sport Utility Vehicle 4WD,SUV/Van,4-Wheel Drive,False,317,78,85,72,43.1237,950
+49726,2026,Rivian,R1S Performance Dual Large Plus (22in),R1S,Standard Sport Utility Vehicle 4WD,SUV/Van,4-Wheel Drive,False,330,82,89,75,40.9029,900
+49721,2026,Rivian,R1S Performance Dual Max (20in),R1S,Standard Sport Utility Vehicle 4WD,SUV/Van,Part-time 4-Wheel Drive,False,380,80,86,74,41.9729,950
+49722,2026,Rivian,R1S Performance Dual Max (22in),R1S,Standard Sport Utility Vehicle 4WD,SUV/Van,Part-time 4-Wheel Drive,False,410,84,91,77,39.9385,900
+49739,2026,Rivian,R1S Quad Max (20in AT),R1S,Standard Sport Utility Vehicle 4WD,SUV/Van,4-Wheel Drive,False,325,67,71,63,50.1027,1150
+49738,2026,Rivian,R1S Quad Max (22in UHP),R1S,Standard Sport Utility Vehicle 4WD,SUV/Van,4-Wheel Drive,False,338,71,75,67,47.3466,1050
+49740,2026,Rivian,R1S Quad Max (22in),R1S,Standard Sport Utility Vehicle 4WD,SUV/Van,4-Wheel Drive,False,374,76,80,71,44.3718,1000
+49730,2026,Rivian,R1S Tri Max (22in),R1S,Standard Sport Utility Vehicle 4WD,SUV/Van,4-Wheel Drive,False,371,76,81,70,44.5717,1000
+49709,2026,Rivian,R1T All-Terrain Dual Large (20in),R1T,Standard Pickup Trucks 4WD,Truck,4-Wheel Drive,False,289,76,82,70,44.3622,1000
+49700,2026,Rivian,R1T All-Terrain Dual Large Plus (20in),R1T,Standard Pickup Trucks 4WD,Truck,4-Wheel Drive,False,292,72,76,67,46.8874,1050
+49695,2026,Rivian,R1T All-Terrain Dual Max (20in),R1T,Standard Pickup Trucks 4WD,Truck,Part-time 4-Wheel Drive,False,370,78,82,73,43.2248,950
+49712,2026,Rivian,R1T All-Terrain Performance Dual Large (20in),R1T,Standard Pickup Trucks 4WD,Truck,4-Wheel Drive,False,289,76,82,70,44.3622,1000
+49702,2026,Rivian,R1T All-Terrain Performance Dual Large Plus (20in),R1T,Standard Pickup Trucks 4WD,Truck,4-Wheel Drive,False,292,72,76,67,46.8874,1050
+49698,2026,Rivian,R1T All-Terrain Performance Dual Max (20in),R1T,Standard Pickup Trucks 4WD,Truck,Part-time 4-Wheel Drive,False,370,78,82,73,43.2248,950
+49706,2026,Rivian,R1T All-Terrain Tri Max (20in),R1T,Standard Pickup Trucks 4WD,Truck,4-Wheel Drive,False,329,68,72,63,49.8346,1100
+49708,2026,Rivian,R1T Dual Large (20in),R1T,Standard Pickup Trucks 4WD,Truck,4-Wheel Drive,False,300,79,85,72,42.8711,950
+49707,2026,Rivian,R1T Dual Large (22in),R1T,Standard Pickup Trucks 4WD,Truck,4-Wheel Drive,False,329,85,94,77,39.4726,900
+49703,2026,Rivian,R1T Dual Large Plus (20in),R1T,Standard Pickup Trucks 4WD,Truck,4-Wheel Drive,False,317,78,85,72,43.1237,950
+49699,2026,Rivian,R1T Dual Large Plus (22in),R1T,Standard Pickup Trucks 4WD,Truck,4-Wheel Drive,False,330,82,89,75,40.9029,900
+49693,2026,Rivian,R1T Dual Max (20in),R1T,Standard Pickup Trucks 4WD,Truck,Part-time 4-Wheel Drive,False,380,80,86,74,41.9729,950
+49694,2026,Rivian,R1T Dual Max (22in),R1T,Standard Pickup Trucks 4WD,Truck,Part-time 4-Wheel Drive,False,420,87,93,80,38.8406,850
+49692,2026,Rivian,R1T Dual Standard (20in),R1T,Standard Pickup Trucks 4WD,Truck,Part-time 4-Wheel Drive,False,258,79,85,72,42.8683,950
+49691,2026,Rivian,R1T Dual Standard (22in),R1T,Standard Pickup Trucks 4WD,Truck,Part-time 4-Wheel Drive,False,270,85,92,77,39.8854,900
+49711,2026,Rivian,R1T Performance Dual Large (20in),R1T,Standard Pickup Trucks 4WD,Truck,4-Wheel Drive,False,300,79,85,72,42.8711,950
+49710,2026,Rivian,R1T Performance Dual Large (22in),R1T,Standard Pickup Trucks 4WD,Truck,4-Wheel Drive,False,329,85,94,77,39.4726,900
+49704,2026,Rivian,R1T Performance Dual Large Plus (20in),R1T,Standard Pickup Trucks 4WD,Truck,4-Wheel Drive,False,317,78,85,72,43.1237,950
+49701,2026,Rivian,R1T Performance Dual Large Plus (22in),R1T,Standard Pickup Trucks 4WD,Truck,4-Wheel Drive,False,330,82,89,75,40.9029,900
+49696,2026,Rivian,R1T Performance Dual Max (20in),R1T,Standard Pickup Trucks 4WD,Truck,Part-time 4-Wheel Drive,False,380,80,86,74,41.9729,950
+49697,2026,Rivian,R1T Performance Dual Max (22in),R1T,Standard Pickup Trucks 4WD,Truck,Part-time 4-Wheel Drive,False,420,87,93,80,38.8406,850
+49714,2026,Rivian,R1T Quad Max (20in AT),R1T,Standard Pickup Trucks 4WD,Truck,4-Wheel Drive,False,325,67,71,63,50.1027,1150
+49713,2026,Rivian,R1T Quad Max (22in UHP),R1T,Standard Pickup Trucks 4WD,Truck,4-Wheel Drive,False,338,71,75,67,47.3466,1050
+49715,2026,Rivian,R1T Quad Max (22in),R1T,Standard Pickup Trucks 4WD,Truck,4-Wheel Drive,False,374,76,80,71,44.3718,1000
+49705,2026,Rivian,R1T Tri Max (22in),R1T,Standard Pickup Trucks 4WD,Truck,4-Wheel Drive,False,371,76,81,70,44.5717,1000
+49979,2026,Rolls-Royce,Spectre (22 inch Wheels),Spectre,Compact Cars,Car,All-Wheel Drive,False,277,77,74,82,43.6454,1000
+49980,2026,Rolls-Royce,Spectre (23 inch Wheels),Spectre,Compact Cars,Car,All-Wheel Drive,False,253,70,67,75,47.8369,1100
+49977,2026,Rolls-Royce,Spectre Black Badge (22 inch Wheels),Spectre,Compact Cars,Car,All-Wheel Drive,False,266,74,70,80,45.4265,1000
+49978,2026,Rolls-Royce,Spectre Black Badge (23 inch Wheels),Spectre,Compact Cars,Car,All-Wheel Drive,False,251,70,67,74,48.2792,1100
+49981,2026,Subaru,Solterra 20 AWD,Solterra,Small Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,False,278,117,128,105,28.9223,650
+49982,2026,Subaru,Solterra AWD,Solterra,Small Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,False,288,120,131,109,27.9567,650
+50299,2026,Subaru,Trailseeker 20 inch AWD,Trailseeker,Small Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,False,274,114,125,103,30.0,700
+50300,2026,Subaru,Trailseeker AWD,Trailseeker,Small Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,False,281,117,126,107,29.0,650
+50301,2026,Subaru,Uncharted,Uncharted,Small Sport Utility Vehicle 2WD,SUV/Van,Front-Wheel Drive,False,308,129,140,118,25.6644,600
+50302,2026,Subaru,Uncharted 20 inch AWD,Uncharted,Small Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,False,273,112,123,101,29.5015,650
+50303,2026,Subaru,Uncharted AWD,Uncharted,Small Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,False,287,117,127,106,29.0,650
+50039,2026,Tesla,Cybertruck AWD,Cybertruck,Standard Pickup Trucks 4WD,Truck,All-Wheel Drive,True,325,79,85,72,42.9059,950
+50460,2026,Tesla,Cybertruck Dual Motor AWD,Cybertruck,Standard Pickup Trucks 4WD,Truck,All-Wheel Drive,True,325,78,87,70,42.9469,950
+50249,2026,Tesla,Cybertruck Long Range (20in Cyber wheels),Cybertruck,Standard Pickup Trucks 2WD,Truck,Rear-Wheel Drive,True,335,78,89,67,43.3555,1000
+50036,2026,Tesla,Model 3 Performance,Model 3,Midsize Cars,Car,All-Wheel Drive,True,309,114,120,107,29.585,650
+50250,2026,Tesla,Model 3 Performance AWD,Model 3,Midsize Cars,Car,All-Wheel Drive,True,314,111,117,106,30.2452,700
+50037,2026,Tesla,Model 3 Premium AWD,Model 3,Midsize Cars,Car,All-Wheel Drive,True,346,128,133,122,26.3757,600
+50038,2026,Tesla,Model 3 Premium RWD,Model 3,Midsize Cars,Car,Rear-Wheel Drive,True,363,137,145,128,24.6398,550
+50251,2026,Tesla,Model 3 Standard RWD,Model 3,Midsize Cars,Car,Rear-Wheel Drive,True,321,139,147,130,24.3033,550
+49741,2026,Tesla,Model S,Model S,Large Cars,Car,All-Wheel Drive,True,410,124,132,116,27.1309,600
+49742,2026,Tesla,Model S Plaid,Model S,Large Cars,Car,All-Wheel Drive,True,368,110,114,105,30.587,700
+50252,2026,Tesla,Model S Plaid (21in wheels),Model S,Large Cars,Car,All-Wheel Drive,True,309,93,97,89,36.2115,800
+49745,2026,Tesla,Model X,Model X,Standard Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,True,352,105,110,99,32.2022,700
+49746,2026,Tesla,Model X Plaid,Model X,Standard Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,True,335,100,105,94,33.6949,750
+49744,2026,Tesla,Model Y Long Range AWD,Model Y,Small Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,True,327,123,130,115,27.4959,600
+49743,2026,Tesla,Model Y Long Range RWD,Model Y,Small Sport Utility Vehicle 2WD,SUV/Van,Rear-Wheel Drive,True,357,134,144,123,25.2252,550
+50253,2026,Tesla,Model Y Performance AWD,Model Y,Small Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,True,306,105,111,100,31.977,700
+50304,2026,Tesla,Model Y Standard AWD,Model Y,Small Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,True,294,127,133,120,26.499,600
+50040,2026,Tesla,Model Y Standard RWD (18in Wheels),Model Y,Small Sport Utility Vehicle 2WD,SUV/Van,Rear-Wheel Drive,True,321,138,148,129,24.3451,550
+50041,2026,Tesla,Model Y Standard RWD (19in Wheels),Model Y,Small Sport Utility Vehicle 2WD,SUV/Van,Rear-Wheel Drive,True,303,131,142,120,25.6907,600
+50307,2026,Toyota,C-HR AWD 18inch,C-HR,Small Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,False,287,117,127,107,29.0,650
+50308,2026,Toyota,C-HR AWD 20inch,C-HR,Small Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,False,273,112,122,102,29.5837,650
+50042,2026,Toyota,bZ (energy capacity 191 Ah),bZ,Small Sport Utility Vehicle 2WD,SUV/Van,Front-Wheel Drive,False,314,131,143,119,25.5044,550
+49983,2026,Toyota,bZ (energy capacity 200 Ah),bZ,Small Sport Utility Vehicle 2WD,SUV/Van,Front-Wheel Drive,False,236,130,144,117,25.8352,600
+49985,2026,Toyota,bZ AWD,bZ,Small Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,False,288,120,131,109,27.9956,650
+49986,2026,Toyota,bZ AWD LIMITED,bZ,Small Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,False,278,117,128,105,28.9223,650
+50043,2026,Toyota,bZ LIMITED (energy capacity 191 Ah),bZ,Small Sport Utility Vehicle 2WD,SUV/Van,Front-Wheel Drive,False,299,125,138,113,26.8632,600
+49984,2026,Toyota,bZ LIMITED (energy capacity 200 Ah),bZ,Small Sport Utility Vehicle 2WD,SUV/Van,Front-Wheel Drive,False,296,123,134,111,27.488,600
+50305,2026,Toyota,bZ Woodland AWD 235/60R18,bZ,Small Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,False,281,117,127,107,29.0,650
+50306,2026,Toyota,bZ Woodland AWD 235/65R18,bZ,Small Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,False,260,109,117,100,30.5844,700
+49987,2026,Volkswagen,ID.4,ID.4,Small Sport Utility Vehicle 2WD,SUV/Van,Rear-Wheel Drive,False,291,113,122,104,29.783,650
+49988,2026,Volkswagen,ID.4 AWD,ID.4,Small Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,False,263,102,108,96,32.9685,750
+49748,2026,Volvo,EC40,EC40,Small Sport Utility Vehicle 2WD,SUV/Van,Rear-Wheel Drive,False,298,106,118,95,31.6837,700
+49750,2026,Volvo,EC40 Twin,EC40,Small Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,False,268,97,105,88,34.8397,800
+49990,2026,Volvo,EX30 Cross Country (18 Inch Wheels),EX30,Small Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,False,203,89,95,83,37.8118,850
+49991,2026,Volvo,EX30 Cross Country (19 Inch Wheels),EX30,Small Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,False,227,99,106,92,34.0919,750
+49989,2026,Volvo,EX30 Single motor extended range,EX30,Small Sport Utility Vehicle 2WD,SUV/Van,Rear-Wheel Drive,False,261,116,127,104,29.1651,650
+49992,2026,Volvo,EX30 Twin Performance,EX30,Small Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,False,253,109,116,100,31.0632,700
+49747,2026,Volvo,EX40,EX40,Small Sport Utility Vehicle 2WD,SUV/Van,Rear-Wheel Drive,False,296,106,118,94,31.7016,700
+49749,2026,Volvo,EX40 Twin,EX40,Small Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,False,260,94,103,85,35.9765,800
+50254,2026,Volvo,EX90,EX90,Standard Sport Utility Vehicle 2WD,SUV/Van,Rear-Wheel Drive,False,276,92,97,86,36.8057,850
+50255,2026,Volvo,EX90 (21 Inch Wheels),EX90,Standard Sport Utility Vehicle 2WD,SUV/Van,Rear-Wheel Drive,False,291,98,104,91,34.4647,800
+50256,2026,Volvo,EX90 Twin Motor,EX90,Standard Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,False,298,86,90,82,39.1609,900
+50257,2026,Volvo,EX90 Twin Motor (21 Inch Wheels),EX90,Standard Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,False,305,88,92,84,38.3164,850
+50258,2026,Volvo,EX90 Twin Motor Performance,EX90,Standard Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,False,298,86,90,82,39.1609,900
+50259,2026,Volvo,EX90 Twin Motor Performance (21 Inch Wheels),EX90,Standard Sport Utility Vehicle 4WD,SUV/Van,All-Wheel Drive,False,305,88,92,84,38.3164,850
