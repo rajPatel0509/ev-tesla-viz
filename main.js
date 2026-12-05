@@ -135,6 +135,26 @@ d3.csv("data/ev_clean.csv", d3.autoType).then(raw => {
 
     drawAnnotation(rows, m, meta, t);
     updateCounts(rows);
+    updateHeadline(rows, m);
+  }
+
+  // Headline states what the current view shows (latest model year, 2026).
+  function updateHeadline(rows, m) {
+    const latest = rows.filter(d => d.year === 2026);
+    const tesla = latest.filter(d => d.isTesla), rivals = latest.filter(d => !d.isTesla);
+    const h = d3.select("#headline");
+    if (!tesla.length || !rivals.length) { h.text("Has the EV industry caught up to Tesla?"); return; }
+
+    const word = m === "rangeMi" ? "range" : "efficiency";
+    const rivalTop = d3.max(rivals, d => d[m]) > d3.max(tesla, d => d[m]);
+    const rivalAvg = d3.median(rivals, d => d[m]) >= d3.median(tesla, d => d[m]);
+
+    let text;
+    if (rivalTop && !rivalAvg) text = `Rivals now beat Tesla's best ${word}. They still don't beat its average.`;
+    else if (rivalTop && rivalAvg) text = `Rivals have caught Tesla on ${word}, at the top and on average.`;
+    else if (!rivalTop && !rivalAvg) text = `Tesla still leads on ${word}, at the top and on average.`;
+    else text = `Tesla has the single best ${word}, but the typical rival beats it.`;
+    h.text(text);
   }
 
   // The one call-out for each view, computed from the data (not hard-coded).
@@ -188,8 +208,9 @@ d3.csv("data/ev_clean.csv", d3.autoType).then(raw => {
 
   function updateCounts(rows) {
     const nT = rows.filter(d => d.isTesla).length;
+    const warn = nT > 0 && nT < 10 ? ` Only ${nT} Tesla trims here, so compare with care.` : "";
     d3.select("#counts").text(
-      `Showing ${rows.length.toLocaleString()} trims: ${nT} Tesla, ${(rows.length - nT).toLocaleString()} from other makers.`);
+      `Showing ${rows.length.toLocaleString()} trims: ${nT} Tesla, ${(rows.length - nT).toLocaleString()} from other makers.${warn}`);
   }
 
   // Details on demand + highlight every trim of the same model across years.
